@@ -1,0 +1,4 @@
+# The source book and the extraction work folder are large and can be rebuilt.
+Full.pdf
+build/
+__pycache__/

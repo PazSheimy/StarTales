@@ -1,0 +1,324 @@
+## Universe Tour | 🌌
+
+@ 1.1 | Telescopes Are Time Machines
+Light is super fast, but it still needs time to travel. The light from these two galaxies took hundreds of millions of years to reach us. So we see them as they looked long, long ago!
+! Looking far away = looking back in time.
+
+@ 1.5 | What Is a Light-Year?
+A light-year is not a time. It is a distance! It is how far light travels in one year: about 9.5 trillion kilometers. Light zips along at 300,000 kilometers every second.
+
+@ 1.6 | Our Home Base
+Earth is a ball about 13,000 kilometers wide. Water covers about two-thirds of it, which is why it looks so blue from space. So far, it is the only place we know that has life.
+
+@ 1.8 | Our Solar Family
+The Sun, eight planets, and some dwarf planets make up our solar system. In this picture the sizes are right, but the real distances between the planets are much, much bigger.
+! Sunlight takes about 8 minutes to reach Earth.
+
+@ 1.10 | We Live Inside a Galaxy
+That milky band across the night sky is our own galaxy, the Milky Way, seen from the inside. It holds 200 to 400 billion stars and is about 100,000 light-years across.
+
+@ 1.13 | Our Big Neighbor
+The Andromeda galaxy is the closest big spiral galaxy to us. Its light travels about 2.5 million years to get here. On a very dark night you can spot it without a telescope!
+! Only three galaxies beyond our own are bright enough to see without a telescope. Andromeda is one of them.
+
+@ 1.4 | A Star Nursery
+The Orion Nebula is a giant glowing cloud of gas and dust about 1,400 light-years away. Inside it, brand-new stars and planets are being made right now.
+
+@ 1.3 | Leftovers of an Exploded Star
+In the year 1054, people saw a star explode. For a short while it was bright enough to see in the daytime! The cloud left behind is called the Crab Nebula.
+! Exploding stars make many of the atoms that planets and people are built from.
+
+@ 1.15 | The Cosmic Calendar
+Squeeze the whole history of the universe (about 13.8 billion years) into one year. The Big Bang is January 1. Humans do not show up until the evening of December 31!
+
+@ 1.14 | Galaxies Come in Groups
+Every fuzzy blob in this picture is a whole galaxy with billions of stars. Galaxies like to hang out together in groups called clusters. This cluster is about 60 million light-years away.
+
+## Sky Watchers | 🔭
+
+@ 2.4 | Why Stars Draw Circles
+Leave a camera open all night and the stars draw circles in the sky. The stars are not really moving that way. Earth is spinning, and we are riding on it!
+
+@ 2.8 | Connect-the-Dots in the Sky
+Long ago, people imagined pictures in the stars and gave them names, like Orion the hunter. Today astronomers divide the whole sky into 88 official constellations, like countries on a map.
+
+@ 2.11 | Measuring Earth with a Shadow
+About 2,200 years ago, a Greek named Eratosthenes, who lived in Egypt, measured the size of Earth. He compared the Sun's angle in two faraway cities and did some clever math. His answer was surprisingly close!
+
+@ 2.13 | Planets That Go Backward?
+Sometimes Mars seems to stop and move backward in the sky. It is a trick! Earth moves faster and passes Mars, like a fast car passing a slow one.
+
+@ 2.12 | Earth Wobbles Like a Top
+Earth's axis slowly wobbles in a circle, like a spinning top. One wobble takes 26,000 years. That means the "North Star" changes over time.
+! In about 14,000 years, the bright star Vega will be close to the north pole of the sky.
+
+@ 2.17 | The Sun Takes Center Stage
+For over a thousand years, people thought everything circled Earth. In 1543 Nicolaus Copernicus said the Sun is in the middle and Earth is just one of the planets going around it.
+
+@ 2.19 | Galileo Looks Up
+In 1610 Galileo pointed a telescope at the sky. He saw mountains on the Moon, four moons circling Jupiter, and countless stars in the Milky Way. These clues showed Copernicus was right.
+
+@ 2.18 | Venus Has Phases Too
+Through a telescope, Venus changes shape like the Moon: full, half, and crescent. Galileo saw this, and it only makes sense if Venus goes around the Sun, not around Earth.
+
+@ 4.5 | Why We Have Seasons
+Seasons do not happen because Earth gets closer to the Sun. They happen because Earth is tilted by 23.5 degrees. When your half of Earth leans toward the Sun, you get summer.
+! Earth is actually closest to the Sun in January!
+
+@ 4.14 | Why the Moon Changes Shape
+The Sun always lights up half of the Moon. As the Moon circles Earth each month, we see different amounts of the bright half. Those are the Moon's phases.
+
+@ 4.15 | The Moon's Hidden Side
+The Moon spins exactly once each time it goes around Earth. Because of that, the same side always faces us. Nobody saw the far side until a spacecraft photographed it in 1959.
+
+@ 4.18 | The Moon Moves the Ocean
+The Moon's gravity pulls on Earth's oceans and makes two bulges of water. As Earth spins through them, the sea rises and falls. That is why most beaches get two high tides a day.
+! These two photos show the same spot in Canada's Bay of Fundy at high tide and at low tide.
+
+@ 4.23 | When Day Turns to Night
+In a total solar eclipse, the Moon slides exactly in front of the Sun. The sky goes dark and the Sun's ghostly outer atmosphere, the corona, appears.
+! The Sun is about 400 times wider than the Moon but also about 400 times farther away, so they look the same size!
+
+@ 4.4 | Proof That Earth Spins
+A Foucault pendulum is a heavy ball swinging on a long wire. All day long its swing seems to slowly turn. Really, the pendulum keeps its direction and Earth turns underneath it!
+
+@ 4.12 | A Stone Calendar
+Stonehenge in England was built thousands of years ago. Its giant stones line up with the Sun and Moon at special times of the year. Ancient people used the sky as their calendar.
+
+@vs 4.24 | Solar Eclipse vs. Lunar Eclipse
+A | ☀️ Solar eclipse | The Moon moves between the Sun and Earth and blocks the Sun. Only people standing in the Moon's shadow can see it.
+B | 🌕 Lunar eclipse | Earth moves between the Sun and Moon, and Earth's shadow covers the Moon. Everyone on the night side of Earth can see it.
+= Solar: the Moon blocks the Sun. Lunar: Earth's shadow hides the Moon.
+
+@vs 2.15 | Astronomy vs. Astrology
+A | 🔭 Astronomy | A science. Astronomers measure and test ideas about stars, planets, and galaxies.
+B | ♌ Astrology | An ancient belief that the planets decide your future. Careful tests show it does not work.
+= They sound alike, but only astronomy is science.
+
+## Gravity & Orbits | 🍎
+
+@ 3.4 | Orbits Are Ovals
+Johannes Kepler discovered that planets do not move in perfect circles. Their paths are slightly squashed circles called ellipses. You can draw one with two pins and a loop of string!
+
+@ 3.5 | Speeding Up Near the Sun
+A planet does not travel at one steady speed. It zooms faster when it is close to the Sun and slows down when it is far away. Kepler figured this out about 400 years ago.
+
+@ 3.6 | Newton's Big Idea
+Isaac Newton realized that the force that makes an apple fall is the same force that keeps the Moon circling Earth. He called it gravity. Everything with mass pulls on everything else!
+
+@ 3.7 | How Rockets Push
+For every action, there is an equal and opposite reaction. A rocket shoots hot gas down, and the gas pushes the rocket up. This works even in empty space.
+
+@ 3.8 | The Spinning Skater Trick
+When a spinning skater pulls in her arms, she spins faster. The same thing happens in space. When a giant cloud of gas shrinks, it spins faster and faster.
+
+@ 3.9 | Why Astronauts Float
+Astronauts are not floating because gravity is gone. They are falling! They and their spaceship fall around Earth together, so they feel weightless.
+
+@ 3.1 | Around the World in 90 Minutes
+The International Space Station speeds along at about 8 kilometers every second. It circles the whole Earth every 90 minutes.
+
+@ 3.11 | How to Stay in Orbit
+Throw a ball and it falls. Throw it at 8 kilometers per second and the ground curves away as fast as the ball falls. It never lands! That is an orbit.
+! To leave Earth completely you need about 11 kilometers per second.
+
+@ 3.14 | The Planet Found with Math
+Uranus was not moving quite the way it should. Two mathematicians guessed that an unseen planet was tugging on it, and they calculated where to look. In 1846, there was Neptune!
+
+@ 3.12 | Space Junk
+Lots of leftover pieces from old space missions still circle Earth. This picture shows the larger pieces of this space junk. NASA keeps track of where each one is.
+
+@vs 3.9 | Mass vs. Weight
+A | 🧱 Mass | How much "stuff" is in you. It is the same everywhere: on Earth, on the Moon, or floating in space.
+B | ⚖️ Weight | How hard gravity pulls on you. It changes depending on where you are.
+= On the Moon your mass is the same, but you weigh only one-sixth as much.
+
+## Light & Telescopes | 🌈
+
+@ 5.3 | Light Is a Wave
+Light travels in waves, a bit like ripples on a pond. The distance between two wave tops is called the wavelength. Different wavelengths of light look like different colors to our eyes.
+
+@ 5.9 | White Light Hides a Rainbow
+Shine sunlight through a glass prism and it spreads into a band of colors. White light is really all the colors mixed together! This band is called a spectrum.
+
+@ 5.13 | How Rainbows Happen
+Raindrops act like tiny prisms. Sunlight goes into each drop, bends, bounces, and comes out split into colors. The Sun must be behind you to see a rainbow.
+
+@ 5.6 | Light We Cannot See
+Visible light is only a tiny slice of all light. There are also radio waves, infrared, ultraviolet, X-rays, and gamma rays. Earth's air blocks many of them, so we send telescopes to space.
+
+@ 5.12 | Star Barcodes
+Every element, like hydrogen or iron, makes its own pattern of lines in a spectrum, like a barcode. By reading the lines in starlight, astronomers know what a star is made of without ever going there.
+
+@ 5.8 | Color Tells Temperature
+Hot things glow. As they get hotter, their color changes from red to yellow to blue-white. That is why red stars are the cooler ones and blue stars are the hottest.
+
+@ 5.22 | The Doppler Effect
+A siren sounds higher when it races toward you and lower when it moves away. Light does something similar! Light from things moving away looks redder, and light from things coming closer looks bluer.
+
+@ 5.14 | Atoms Are Mostly Empty
+Ernest Rutherford fired tiny particles at a thin sheet of gold. Most went straight through, but a few bounced back! That showed atoms are mostly empty space with a tiny, heavy center.
+
+@ 5.1 | The Sun in Secret Colors
+This is our Sun photographed in ultraviolet light, which our eyes cannot see. Computers add colors so we can look at it. It shows loops and storms that are invisible in normal light.
+
+@ 6.2 | One Sky, Many Views
+This is the same part of the sky seen in three kinds of light. Each kind shows something different: stars, hot gas, or cold dust. Astronomers use them all to get the full story.
+
+@ 6.9 | Bigger Mirror, Fainter Stars
+A telescope is a "light bucket." The wider its mirror, the more light it catches and the fainter the things it can see. The Keck telescope's mirror is 10 meters wide, made of 36 six-sided pieces.
+
+@ 6.12 | Why Telescopes Live on Mountains
+The best telescopes sit on high, dry mountains far from city lights. Up there the air is thin, still, and clear. Chile's Atacama Desert is one of the best spots on Earth.
+
+@ 6.13 | Taking the Twinkle Out
+Stars twinkle because moving air blurs their light. Some telescopes use a small bendy mirror that changes shape as often as 500 times a second to cancel the blur. This is called adaptive optics.
+
+@ 6.15 | Infrared Eyes
+Infrared light is heat light. It can pass through things that block normal light, like this plastic bag, or giant clouds of space dust. Infrared telescopes can peek at baby stars hidden inside.
+
+@ 6.20 | Dishes That Work as a Team
+Radio telescopes catch radio waves from space with big dishes. ALMA in Chile uses 66 dishes spread across the desert. Working together, they act like one giant telescope.
+
+@ 6.1 | Hubble: A Telescope in Space
+The Hubble Space Telescope was launched in 1990. It circles above Earth's blurry air, so its pictures are super sharp. Astronauts have flown up in a space shuttle to repair it.
+
+@ 6.25 | 10,000 Galaxies in a Speck of Sky
+Hubble stared at one tiny patch of sky for 11 days. The picture showed about 10,000 galaxies! Nearly every dot here is a galaxy full of billions of stars.
+! That patch of sky is only 1/100 the area of the full Moon.
+
+@ 6.27 | The Golden Mirror
+The James Webb Space Telescope launched on December 25, 2021. Its mirror is 6.5 meters wide. It was folded up for launch and unfolded in space. It was built to see very distant galaxies.
+
+@vs 6.5 | Refractor vs. Reflector
+A | 🔍 Refracting telescope | Uses a glass lens to bend light to a focus. Galileo's telescope worked this way.
+B | 🪞 Reflecting telescope | Uses a curved mirror to bounce light to a focus. Newton built the first one.
+= Lens or mirror? Most big telescopes today use mirrors.
+
+## Solar System | 🪐
+
+@ 7.3 | A Flat Family
+All eight planets circle the Sun in the same direction and in nearly the same flat plane, like marbles rolling on a plate. That is a big clue about how they were born.
+
+@ 7.17 | How the Solar System Was Born
+About 4.5 billion years ago there was a huge spinning cloud of gas and dust. The middle became the Sun. The leftover bits stuck together to make planets, moons, asteroids, and comets.
+
+@ 7.15 | Counting Craters
+Craters pile up over time. So a surface covered with craters is very old, and a smooth surface is younger. Scientists count craters to guess the age of a moon or planet.
+
+@ 7.16 | Rock Clocks
+Some atoms slowly change into other atoms at a steady rate. By measuring how many have changed, scientists can tell how old a rock is. That is how we know Earth and the Moon are about 4.5 billion years old.
+
+@ 7.2 | Footsteps on Another World
+The Moon is the only place beyond Earth that humans have visited. Between 1969 and 1972, twelve astronauts walked on it. Some even drove a moon car!
+
+@ 7.1 | A Selfie from Mars
+The Curiosity rover took this picture of itself on Mars in 2012. It is really 55 photos stitched together. Curiosity is a robot geologist about the size of a small car.
+
+@ 7.14 | A Comet Crashes into Jupiter
+In 1994 a comet broke into pieces and slammed into Jupiter. Each crash left a dark cloud, and some clouds were bigger than Earth! It showed that big impacts still happen.
+
+@ 7.6 | What Is a Dwarf Planet?
+Dwarf planets are small worlds that circle the Sun. Five are known so far: Pluto, Eris, Haumea, Makemake, and Ceres. Ceres lives in the asteroid belt. The other four are icy worlds on the far edge of the solar system.
+
+@vs 7.5 | Rocky Planets vs. Giant Planets
+A | 🌍 Rocky planets | Mercury, Venus, Earth, and Mars. Small, close to the Sun, made of rock and metal, with solid ground.
+B | 🪐 Giant planets | Jupiter, Saturn, Uranus, and Neptune. Huge, far from the Sun, made mostly of gas and liquid, with no solid ground.
+= Four small rocky worlds inside, four giants outside.
+
+## Earth & Moon | 🌍
+
+@ 8.2 | The Blue Marble
+Apollo 17 astronauts took this famous photo of Earth from space. It is one of the rare Apollo pictures that shows the full Earth lit by the Sun.
+
+@ 8.3 | Inside Earth
+Earth has layers like an onion: a thin rocky crust, a thick hot mantle, a liquid metal outer core, and a solid metal inner core. Scientists map them using earthquake waves.
+
+@ 8.5 | Earth's Invisible Shield
+Liquid metal moving in Earth's core makes a giant magnetic field. It reaches far into space and can trap tiny charged particles. The wind of particles from the Sun blows it into a long tail, like a wind sock.
+
+@ 8.7 | The Ground Is Moving
+Earth's crust is cracked into huge plates that slowly slide around. They move only 4 to 5 centimeters a year. Their bumping makes mountains, earthquakes, and volcanoes.
+
+@ 8.12 | An Ocean of Air
+Earth's air is about 78% nitrogen and 21% oxygen. It comes in layers. All our weather happens in the bottom layer, the troposphere.
+
+@ 8.17 | Earth's Blanket
+Gases like carbon dioxide trap some of the Sun's heat, like a blanket. This greenhouse effect keeps Earth warm enough for life. But adding too much of these gases makes the planet heat up.
+
+@ 8.21 | Meteor Crater
+About 50,000 years ago, a lump of iron about 40 meters wide hit Arizona. It blasted a hole more than a kilometer across. You can still visit it today!
+
+@ 8.22 | The Day the Dinosaurs Died
+About 65 million years ago, a space rock 10 to 15 kilometers wide hit what is now Mexico. It blasted a crater 200 kilometers across. The dinosaurs and many other creatures died out.
+
+@ 8.20 | The Tunguska Blast
+In 1908 a space rock exploded in the air above Siberia, in Russia. It knocked down and burned trees across hundreds of kilometers of forest. Luckily, nobody lived there, and no one was killed.
+
+@ 9.1 | Footprints That Last
+The Moon has no air, no wind, and no rain. So the footprints the astronauts left in the dust will stay there for millions of years.
+
+@ 9.2 | The Two Faces of the Moon
+The side of the Moon we see has big dark patches called maria. They are flat plains of old, cooled lava. The far side has almost none. It is nearly all craters!
+
+@ 9.14 | How to Make a Crater
+A space rock hits at super high speed and explodes. The blast digs a round hole 10 to 15 times wider than the rock itself and tosses material in all directions.
+! That is why craters are round, no matter what angle the rock comes from.
+
+@ 7.15 | Where Did the Moon Come From?
+The best idea: about 4.5 billion years ago, an object the size of Mars smashed into the young Earth. The crash threw rock into a ring around Earth, and the ring clumped together to make the Moon.
+
+@ 9.17 | The Moon Is Darker Than You Think
+In this photo from a spacecraft, the Moon passes in front of Earth. Look how dark it is! The Moon's surface reflects much less light than Earth with its white clouds. It only looks bright to us in the night sky.
+
+@ 9.22 | Speedy Mercury
+Mercury is the closest planet to the Sun and the fastest. One trip around the Sun takes only 88 days. With almost no air to hold heat, its days are scorching hot and its long nights get surprisingly cold.
+! The sunlit side can reach 430 °C.
+
+@ 9.20 | Mercury's Giant Metal Heart
+Mercury is small, but its metal core is huge, about as big as our whole Moon. Scientists think giant crashes long ago knocked away much of its rocky outside.
+
+## Mars & Venus | 🔴
+
+@ 10.2 | Venus: The Cloud-Wrapped Planet
+Venus is almost the same size as Earth, but thick clouds hide its surface completely. The clouds are not water. They are made of drops of acid!
+
+@ 10.11 | Hotter Than an Oven
+The surface of Venus is about 460 °C, hot enough to melt lead. Its thick air traps the Sun's heat and presses down 90 times harder than Earth's air. Robot landers called Venera took photos of the orange, rocky ground.
+
+@ 10.6 | Seeing Through the Clouds
+How do we map a planet hidden by clouds? With radar! Spacecraft bounce radio waves off the ground of Venus. The maps show volcanoes, mountains, and wide lava plains.
+
+@ 10.6 | A Backward Planet
+Venus spins the opposite way from most planets, and very slowly. It turns from east to west. Scientists measured its spin with radar.
+! One spin of Venus takes longer than its whole trip around the Sun.
+
+@ 10.13 | Why Is Mars Red?
+Mars is coated in fine red dust. The soil has iron in it, joined with oxygen. That is what makes the Red Planet red.
+
+@ 10.18 | The Biggest Volcano
+Olympus Mons on Mars is the largest volcano we know of in the solar system. It is three times higher than the tallest mountain on Earth, and its base would cover the whole state of Missouri.
+
+@ 10.19 | A Canyon as Wide as a Continent
+Valles Marineris on Mars is a system of canyons about 3,000 kilometers long and 8 kilometers deep. Earth's Grand Canyon would fit inside one of its side branches.
+
+@ 10.27 | Rivers That Dried Up
+Mars has dry riverbeds and channels carved by flowing water. Billions of years ago Mars was warmer and wetter. Today most of its water is frozen in the ground and at the poles.
+
+@ 10.25 | Ice Caps on Mars
+Mars has white caps at its poles, like Earth. They are made of water ice plus frozen carbon dioxide, also called dry ice. They grow in winter and shrink in summer.
+
+@ 10.23 | Dust Devils
+Little whirlwinds spin across Mars and scribble dark tracks on the ground. Sometimes dust storms grow so big they cover the entire planet.
+
+@ 10.31 | The "Face" on Mars
+In 1976 a photo showed a hill that looked like a face. Sharper pictures later showed it is just an ordinary hill. Our brains love to see faces in shadows!
+
+@ 10.4 | Canals That Never Were
+More than 100 years ago, Percival Lowell thought he saw canals on Mars built by Martians. It was an optical illusion. When the first spacecraft flew past in 1965, its photos showed craters, not canals.
+
+@ 10.32 | Flying on Another World
+A little helicopter named Ingenuity has flown on Mars! It works like a flying scout for a rover on the ground. The air on Mars is very thin, less than 1% of Earth's.
+
+@ 10.16 | Free Samples from Mars
+Big impacts on Mars can blast rocks into space. After millions of years, a few land on Earth as meteorites. Scientists can study pieces of Mars without leaving home!

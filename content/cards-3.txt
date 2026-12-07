@@ -1,0 +1,290 @@
+## Star Lives | 🌟
+
+@ 21.2 | Pillars of Gas and Dust
+These are towers of cold gas and dust in the Eagle Nebula. The tallest is about 1 light-year long. Hidden inside their tips, new stars are forming. Light from nearby hot stars is slowly wearing the pillars away.
+
+@ 21.8 | How a Star Is Born
+A star starts as a clump in a cold, dark cloud. Gravity pulls the clump tighter and tighter, and it heats up. When the center reaches about 10 million degrees, fusion switches on. A star is born!
+
+@ 21.9 | Baby Stars Blow Jets
+A baby star, called a protostar, shoots out two narrow jets of gas in opposite directions. The jets can stretch a light-year or more and light up the clouds they hit.
+
+@ 21.4 | The Orion Nursery
+The Orion Nebula is one of the best-studied star nurseries. It is about 1,500 light-years away, and about 2,200 young stars are found there. It sits about halfway down the sword that hangs from Orion's belt.
+
+@ 21.13 | Disks That Build Planets
+Many newborn stars are surrounded by a flat, spinning disk of gas and dust. Inside the disk, dust sticks together into pebbles, then rocks, then whole planets.
+
+@ 21.16 | Finding Planets by Their Tug
+A planet's gravity makes its star wobble a tiny bit. Astronomers can detect that wobble in the star's light. In 1995 this trick found the first planet around a Sun-like star.
+
+@ 21.19 | Finding Planets by Their Shadow
+When a planet passes in front of its star, the star dims just a little. The Kepler space telescope watched over 150,000 stars for these tiny dips and found thousands of planets.
+
+@ 21.18 | Hot Jupiters
+Some giant planets orbit amazingly close to their stars and are baked to over 1,000 degrees. A "year" on a hot Jupiter can last just a few days. Nobody expected planets like that!
+
+@ 21.21 | A Photo of Other Worlds
+Taking a picture of a planet around another star is very hard, because the star is so bright. Here astronomers used clever tricks to take away the star's light and caught four giant planets circling the star HR 8799.
+
+@ 21.27 | Planets Everywhere
+Astronomers have found about 5,000 planets around other stars, and they keep finding more. It looks like most stars have planets. Many are small and rocky like Earth.
+
+@ 22.2 | When a Star Runs Low on Fuel
+When a star like the Sun uses up the hydrogen in its core, it swells up and cools. It becomes a red giant, more than 100 times wider than before.
+! Billions of years from now, the Sun will do this too.
+
+@ 22.4 | Betelgeuse, the Red Supergiant
+Betelgeuse is the bright red star at the armpit of Orion, the hunter. It is so enormous that if it sat where the Sun is, it would swallow Mercury, Venus, Earth, and Mars. It is only 10 million years old, but it is already near the end of its life!
+
+@ 22.3 | Live Fast, Die Young
+Big stars burn their fuel much faster than small ones. The Sun will last about 10 billion years. A star 16 times heavier lasts only about 10 million years. Small red stars can last 200 billion years. That is longer than the universe has existed so far!
+
+@ 22.18 | Planetary Nebulae
+When a Sun-like star dies, it gently puffs its outer layers into space, making a glowing shell. These shells are called planetary nebulae, but they have nothing to do with planets!
+! They got the name because they looked round like planets in old telescopes.
+
+@ 22.20 | A Monster Star
+Eta Carinae is one of the heaviest stars we know, at least 100 times the mass of the Sun. It has thrown off these two giant clouds of gas. In 1843 it had the biggest outburst any star is known to have survived. It shines 4 million times brighter than the Sun.
+
+@ 23.1 | The Life Cycle of Stars
+Stars are born in clouds, shine for a long time, and then die. Small stars fade away gently. Big stars explode. The gas they give back to space helps make the next generation of stars.
+
+## Star Deaths | 💥
+
+@ 23.5 | White Dwarfs
+A white dwarf is the leftover core of a dead Sun-like star. It has about half as much mass as the Sun, squeezed into a ball the size of Earth.
+! One teaspoon of white dwarf would weigh more than a ton and a half!
+
+@ 23.6 | An Onion Made of Fire
+Before a giant star dies, its inside has layers like an onion. Each layer fuses a different element. At the center is iron. Iron cannot give energy by fusion, so the star is doomed.
+
+@ 23.7 | Supernova!
+When a massive star runs out of fuel, its core collapses in less than a second, and the rest of the star blasts outward. For a short time, that single star can shine as bright as a whole galaxy.
+
+@ 23.11 | The Supernova of 1987
+In February 1987, a star exploded in a small galaxy next door to ours. It could be seen without a telescope, even though it was about 160,000 light-years away.
+
+@ 23.14 | The Crab Nebula
+In 1054, astronomers in China recorded a "guest star." For a short time it was bright enough to see in the daytime. Today we see the cloud of gas that explosion left behind, with a spinning pulsar in the middle.
+
+@ 23.16 | Neutron Stars
+After a supernova, the star's core can be crushed into a neutron star. It has more mass than the Sun but is only about 20 kilometers wide, the size of a city.
+! To be packed as tightly as a neutron star, all the people in the world would have to be squeezed into one sugar cube!
+
+@ 23.15 | Pulsars: Space Lighthouses
+A pulsar is a spinning neutron star that sweeps beams of radio waves around like a lighthouse. Each time a beam passes Earth we get a "blip." Some pulsars spin hundreds of times a second!
+! Jocelyn Bell found the first one in 1967. As a joke, it was nicknamed LGM, for "Little Green Men."
+
+@ 23.20 | Gamma-Ray Bursts
+Gamma-ray bursts are among the biggest explosions in the universe. A burst can last less than a second or a few minutes. Some were so bright they could be seen from 8 billion light-years away! Luckily, they happen very far away.
+
+@ 23.8 | You Are Made of Star Stuff
+Many of the atoms in your body were made inside stars and scattered when those stars exploded. Gold and platinum are made when neutron stars crash together!
+
+@vs 23.10 | Nova vs. Supernova
+A | 🔆 Nova | A white dwarf steals gas from a partner star. The stolen gas builds up and flashes in a surface explosion. The star survives and can do it again.
+B | 💥 Supernova | A whole star is destroyed in one gigantic explosion that can shine about 10 billion times brighter than the Sun.
+= A nova is a flare-up. A supernova is the end of the star.
+
+@vs 23.9 | Two Kinds of Supernova
+A | ⚪ Type Ia | A white dwarf in a pair gains too much mass and blows itself apart completely. Nothing is left behind.
+B | 🔴 Type II | A giant star's core collapses. The outside explodes, and a neutron star or black hole is left behind.
+= One is an exploding white dwarf. The other is a collapsing giant star.
+
+@vs 23.1 | White Dwarf vs. Neutron Star vs. Black Hole
+A | ⚪ White dwarf | What is left when a small or medium star like the Sun dies. About the size of Earth.
+B | 🔵 Neutron star | What is left when a big star explodes. About the size of a city. If the leftover core is even heavier, it collapses into a black hole.
+= The heavier the star, the smaller and stranger its remains.
+
+@vs 27.11 | Supernova Remnant vs. Fermi Bubbles
+A | 💥 Supernova remnant | A glowing cloud left by one exploded star. One famous remnant is 14 light-years wide and still growing.
+B | 🫧 Fermi Bubbles | Two gigantic bubbles that glow in gamma rays, reaching 25,000 light-years above and below the center of the Milky Way. They may have formed a few million years ago when lots of matter fell into our galaxy's giant black hole.
+= One comes from a single star. The other comes from the heart of a whole galaxy.
+
+## Black Holes | 🕳️
+
+@ 24.1 | What Is a Black Hole?
+A black hole is a place where gravity is so strong that nothing can get out, not even light. That is why it is black. It forms when a very heavy star collapses at the end of its life.
+
+@ 24.12 | The Point of No Return
+Around every black hole there is an invisible boundary called the event horizon. Anything that crosses it can never come back.
+! To become a black hole, the Sun would have to be squeezed to just 6 kilometers wide. Earth would be the size of a grape!
+
+@ 24.16 | Black Holes Are Not Vacuum Cleaners
+Black holes do not suck everything in. From far away, their gravity is like any other object's. If a star turned into a black hole, a faraway planet circling it would keep going around almost the same as before.
+
+@ 24.1 | Spaghettification
+If you fell feet-first toward a small black hole, gravity would pull much harder on your feet than on your head. You would be stretched long and thin like spaghetti!
+
+@ 24.8 | Gravity Bends Space
+Albert Einstein showed that mass bends space and time, like a bowling ball on a trampoline. Anything that travels through bent space, even a beam of light, has its path changed.
+
+@ 24.10 | Starlight Takes a Curve
+Einstein said the Sun's gravity should bend light from stars behind it. In 1919, astronomers photographed stars during a solar eclipse. The stars had shifted, just about as much as he predicted!
+
+@ 24.11 | Time Runs Slower in Strong Gravity
+Clocks tick a tiny bit slower where gravity is stronger. Clocks on GPS satellites run faster than clocks on the ground. Without correcting for it, your map app would be wrong by kilometers each day.
+
+@ 24.4 | Einstein's Happiest Thought
+Einstein realized that a person falling freely does not feel their own weight. Falling and floating feel the same! This simple idea led him to a whole new theory of gravity.
+
+@ 24.17 | Catching Ripples in Space
+When two black holes crash together, they send out ripples in space itself, called gravitational waves. In 2015 the LIGO detectors felt them for the first time. Each detector has arms 4 kilometers long.
+! LIGO must measure a change 10,000 times smaller than a proton, one of the tiny bits inside an atom.
+
+@ 24.19 | How Do We Find Black Holes?
+We cannot see a black hole itself. But we can see stars orbiting something invisible, or gas glowing in X-rays as it swirls in. And now we can "hear" black holes merge with gravitational waves.
+
+@vs 27.8 | Star-Size vs. Supermassive Black Holes
+A | ⚫ Stellar black hole | Made when one giant star collapses. A few to a few dozen times the mass of the Sun.
+B | 🌀 Supermassive black hole | Millions or billions of times the mass of the Sun. One sits in the center of almost every large galaxy.
+= One is the ghost of a star. The other is the monster at a galaxy's heart.
+
+## Galaxies | 🌀
+
+@ 25.8 | Map of the Milky Way
+Our galaxy is shaped like a fried egg: a flat disk of stars with a bulge in the middle, all wrapped in a faint round halo. The Sun is in the disk, about 26,000 light-years from the center.
+
+@ 25.10 | Our Galaxy Has Arms
+Seen from above, the Milky Way would look like a pinwheel with a bar of stars across the middle. The spiral arms are where most new stars are born. We live in a small arm called the Orion Spur.
+
+@ 25.19 | The Galactic Year
+The Sun and its planets circle the center of the Milky Way at about 200 kilometers per second. Even so, one lap takes about 225 million years.
+! In its whole life, Earth has gone around the galaxy only about 20 times.
+
+@ 25.17 | The Monster in the Middle
+At the center of the Milky Way is a black hole as heavy as 4 million Suns. Astronomers proved it by watching stars whip around something invisible. Andrea Ghez won a Nobel Prize for that work.
+
+@ 27.11 | The Fermi Bubbles
+The Fermi space telescope found two huge bubbles glowing in gamma rays, above and below the center of our galaxy. Each one reaches about 25,000 light-years.
+! They may be a "burp" from our galaxy's black hole after a big meal millions of years ago.
+
+@ 25.22 | Our Galaxy Eats Its Neighbors
+The Milky Way is slowly pulling apart small galaxies that come too close and adding their stars to its own. Astronomers can see long streams of stars from past meals.
+
+@ 25.25 | A Crash in the Far Future
+The Andromeda galaxy is heading toward us. In a few billion years, the two galaxies will begin to merge into one giant galaxy. Stars are so far apart that almost none will actually hit each other.
+
+@ 26.2 | The Day the Universe Got Bigger
+In the 1920s, Edwin Hubble found a special kind of star in the Andromeda "nebula" and measured its distance. It was far outside the Milky Way. Our galaxy is just one of many!
+
+@ 26.10 | How Many Galaxies Are There?
+The universe we can observe holds more than 2 trillion galaxies. A typical galaxy has about 100 billion stars, and the biggest have a trillion or more.
+
+@ 26.17 | The Raisin Bread Universe
+The universe is expanding. Picture raisin bread rising in the oven: every raisin moves away from every other raisin. Galaxies are the raisins, and space is the dough.
+
+@ 26.15 | Farther Means Faster
+Edwin Hubble discovered that the farther away a galaxy is, the faster it is moving away from us. This rule is how we know the universe is growing.
+
+@ 27.2 | Quasars
+A quasar is the blazing center of a faraway galaxy. Gas falling toward a giant black hole gets so hot that it outshines all the galaxy's stars put together, from a region not much bigger than our solar system.
+
+@ 27.7 | A Jet Thousands of Light-Years Long
+The giant galaxy M87 shoots a jet of particles from its center at nearly the speed of light. It is powered by a black hole billions of times heavier than the Sun.
+! By 2019, radio telescopes all around Earth worked together to make the first picture of this black hole's shadow.
+
+@ 27.17 | A Black Hole Snacks on a Star
+If a star wanders too close to a giant black hole, gravity rips it apart. Some of the star's gas falls in and flares brightly. Astronomers have watched this happen.
+
+@ 28.7 | When Galaxies Collide
+Galaxies sometimes run into each other. Their gravity pulls out long tails of stars and squeezes gas clouds, setting off bursts of new star formation. A collision takes hundreds of millions of years.
+
+@ 28.14 | Our Galactic Neighborhood
+The Milky Way belongs to a small gang of galaxies called the Local Group. It has three big spirals (the Milky Way, Andromeda, and one called M33) and dozens of smaller galaxies.
+
+@ 28.24 | Nature's Magnifying Glass
+The gravity of a galaxy cluster bends light from galaxies far behind it, like a giant lens. This stretches the distant galaxies into arcs and makes them brighter, so we can study them.
+
+@ 28.21 | The Cosmic Web
+On the biggest scales, galaxies are not spread evenly. They line up in long threads and sheets around giant empty bubbles called voids. The universe looks a bit like a sponge!
+
+@ 28.23 | The Mystery of Dark Matter
+Stars at the edges of galaxies move too fast. There must be extra gravity from stuff we cannot see. Astronomers call it dark matter. It gives off no light, and nobody knows yet what it is.
+
+@ 28.6 | Baby Galaxies
+The most distant galaxies we can see look small, lumpy, and messy. We are seeing them as they were soon after they formed, when the universe was very young.
+
+@vs 26.6 | Spiral vs. Elliptical Galaxies
+A | 🌀 Spiral galaxy | A flat, spinning disk with arms. Full of gas, dust, and young blue stars. The Milky Way is one.
+B | 🥚 Elliptical galaxy | A smooth ball or egg shape with no arms. Mostly old reddish stars and very little gas for new ones.
+= Spirals are still making stars. Ellipticals have mostly stopped.
+
+@vs 27.2 | Quasar vs. Pulsar
+A | 🌟 Quasar | The super-bright center of a distant galaxy, powered by a giant black hole. Billions of light-years away.
+B | 📡 Pulsar | A tiny spinning neutron star that blinks like a lighthouse. Found inside our own galaxy.
+= The names sound alike, but a quasar is galaxy-sized power and a pulsar is a city-sized star.
+
+@vs 29.23 | Dark Matter vs. Dark Energy
+A | 🕸️ Dark matter | Invisible stuff whose gravity pulls and helps hold galaxies together.
+B | ⚡ Dark energy | A mysterious something that pushes and makes the universe expand faster and faster.
+= Dark matter pulls things together. Dark energy pushes space apart. Both are still mysteries!
+
+## Big Bang | 🎆
+
+@ 29.24 | The Story of the Universe
+The universe began about 13.8 billion years ago in a hot, dense state called the Big Bang. It has been expanding and cooling ever since. Stars, galaxies, and planets all formed along the way.
+
+@ 29.7 | Not an Explosion in Space
+The Big Bang was not a bomb going off in one place. Space itself started stretching, everywhere at once. That is why there is no "center" of the universe.
+
+@ 29.13 | The First Three Minutes
+When the universe was 3 minutes old, it was about 900 million degrees. The whole universe was working like the center of a star, making new elements. That is where the first helium came from. Nearly everything else was made later, inside stars.
+
+@ 29.16 | The Hiss That Won a Nobel Prize
+In the mid-1960s Arno Penzias and Robert Wilson kept hearing a faint hiss in their radio antenna. They took it apart to find the cause. They even found pigeons living inside it, and pigeon droppings! The hiss was leftover heat from the Big Bang.
+
+@ 29.18 | The Universe's Baby Picture
+This map shows the oldest light we can see. It was released when the universe was only about 380,000 years old. The tiny warm and cool spots later grew into galaxies.
+
+@ 29.21 | What Is the Universe Made Of?
+Everything we can see (stars, planets, people) is only about 5% of the universe. About 27% is dark matter, and about 68% is dark energy.
+! That means 95% of the universe is still a mystery!
+
+@ 29.4 | Speeding Up
+Astronomers expected gravity to slow the expansion of the universe. In 1998, exploding stars in distant galaxies showed the opposite: the expansion is getting faster!
+
+@ 29.26 | A Super-Fast Growth Spurt
+Many scientists think that in its very first moment, the universe blew up in size unbelievably quickly. It is like a tiny balloon suddenly becoming huge. This idea is called inflation.
+
+@ 29.11 | The Priest Who Imagined the Beginning
+Georges Lemaître was a Belgian priest and scientist. In 1927 he suggested that the universe is expanding. He imagined that everything started as one great lump he called the "primeval atom," which broke into many pieces.
+
+@ 29.5 | The Oldest Stars
+The oldest stars we know are in globular clusters. They are 12 to 13 billion years old. That matches the age of the universe we get from its expansion. Two different methods, one answer!
+
+## Life in Space | 👽
+
+@ 30.4 | Ingredients for Life
+Life on Earth is built from elements like carbon, oxygen, and nitrogen, plus water. Those ingredients are common all over the universe, in space clouds, comets, and meteorites.
+
+@ 30.5 | Earth's Oldest Fossils
+These layered rocks, called stromatolites, were built by mats of tiny living things. Some are about 3.5 billion years old. Life started on Earth very early.
+
+@ 30.7 | Life in Extreme Places
+The bright colors around this hot spring come from tiny microbes that love heat. Life on Earth survives in boiling-hot water, acid, freezing cold, and very salty water. Maybe it can survive on other worlds too.
+
+@ 30.11 | An Ancient Lake on Mars
+The Curiosity rover drilled into this rock on Mars. It is mudstone, made at the bottom of a lake billions of years ago. That lake had water that microbes could have lived in.
+
+@ 30.13 | Ocean Worlds
+Some of the best places to look for life are icy moons like Europa and Enceladus. Under their frozen shells, they hide oceans of liquid water.
+
+@ 21.26 | The Goldilocks Zone
+Around every star there is a zone that is not too hot and not too cold, where a planet could have liquid water on its surface. Astronomers call it the habitable zone. Earth is in the Sun's.
+
+@ 30.16 | The Pale Blue Dot
+The Voyager 1 spacecraft looked back from 4 billion miles (more than 6 billion kilometers) away and photographed Earth. Our whole world is less than one tiny dot in the picture.
+
+@ 30.18 | Messages in a Bottle
+The Pioneer and Voyager spacecraft are leaving the solar system. They carry plaques and golden records with pictures, music, and greetings from Earth, just in case someone finds them.
+
+@ 30.19 | Listening for Aliens
+In 1960 Frank Drake aimed a radio telescope at two nearby stars to listen for signals from other civilizations. He found nothing, but he showed that such a search can be done. Bigger searches have followed. No clear sign of life beyond Earth has been found yet.
+
+@ 30.21 | How Many Civilizations?
+The Drake equation is a way to estimate how many civilizations might be out there. You multiply things like how fast new stars form, how many stars have planets, and the chance that life begins. We have to guess at many of the numbers!
+
+@ 30.17 | Sniffing Alien Air
+When a planet passes in front of its star, a little starlight shines through its air. Gases such as oxygen leave fingerprints in that light. One day this may show us a living planet.

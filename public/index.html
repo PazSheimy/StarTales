@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b1026">
+<meta name="description" content="Scroll and learn astronomy in bite-sized cards.">
+<title>Star Tales – bite-sized astronomy</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔭</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="bar">
+    <h1>🔭 Star Tales</h1>
+    <span id="count" class="count" title="Cards you have discovered"></span>
+    <button id="aboutBtn" class="icon" aria-label="About this app">ℹ️</button>
+  </div>
+  <nav id="chips" class="chips" aria-label="Topics"></nav>
+</header>
+
+<main id="feed" class="feed" tabindex="0" aria-label="Astronomy cards"></main>
+
+<div class="arrows" aria-hidden="true">
+  <button id="up" tabindex="-1">▲</button>
+  <button id="down" tabindex="-1">▼</button>
+</div>
+
+<dialog id="about">
+  <h2>About Star Tales</h2>
+  <p>Swipe up to discover the universe one small card at a time. Tap ❤️ to save a card and 🔊 to hear it read aloud. Your saved cards and progress stay on this device only.</p>
+  <p>The pictures and facts come from the free textbook
+    <a href="https://openstax.org/details/books/astronomy" target="_blank" rel="noopener"><em>Astronomy</em> by OpenStax</a>
+    (LibreTexts edition), licensed
+    <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>.
+    The text was shortened and rewritten for young readers. Each picture's credit is shown on its card.</p>
+  <p><button id="resetBtn" class="pill">Reset my progress</button></p>
+  <form method="dialog"><button class="pill primary">Back to space 🚀</button></form>
+</dialog>
+
+<script src="app.js"></script>
+</body>
+</html>
