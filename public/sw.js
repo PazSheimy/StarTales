@@ -1,6 +1,6 @@
 // Offline support: the app and every picture you have already seen keep working without internet.
-const CACHE = "startales-v1";
-const SHELL = ["./", "index.html", "style.css", "app.js", "cards.json", "manifest.webmanifest", "icon-192.png"];
+const CACHE = "startales-v2";
+const SHELL = ["./", "index.html", "style.css", "app.js", "cards.json", "cards-es.json", "manifest.webmanifest", "icon-192.png"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(SHELL)).then(() => self.skipWaiting()));

@@ -20,14 +20,15 @@
 <header class="top">
   <div class="bar">
     <h1>🔭 Star Tales</h1>
-    <span id="count" class="count" title="Cards you have discovered"></span>
-    <button id="installBtn" class="pill small" hidden>📲 Install</button>
-    <button id="aboutBtn" class="icon" aria-label="About this app">ℹ️</button>
+    <span id="count" class="count"></span>
+    <button id="installBtn" class="pill small" data-t="install" hidden>📲 Install</button>
+    <button id="langBtn" class="pill small lang">ES</button>
+    <button id="aboutBtn" class="icon" aria-label="About">ℹ️</button>
   </div>
   <nav id="chips" class="chips" aria-label="Topics"></nav>
 </header>
 
-<main id="feed" class="feed" tabindex="0" aria-label="Astronomy cards"></main>
+<main id="feed" class="feed" tabindex="0"></main>
 
 <div class="arrows" aria-hidden="true">
   <button id="up" tabindex="-1">▲</button>
@@ -35,27 +36,23 @@
 </div>
 
 <dialog id="about">
-  <h2>About Star Tales</h2>
-  <p>Swipe up to discover the universe one small card at a time. Tap ❤️ to save a card and 🔊 to hear it read aloud. Your saved cards and progress stay on this device only.</p>
-  <p>The pictures and facts come from the free textbook
-    <a href="https://openstax.org/details/books/astronomy" target="_blank" rel="noopener"><em>Astronomy</em> by OpenStax</a>
-    (LibreTexts edition), licensed
-    <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>.
-    The text was shortened and rewritten for young readers. Each picture's credit is shown on its card.</p>
-  <p><button id="resetBtn" class="pill">Reset my progress</button></p>
-  <form method="dialog"><button class="pill primary">Back to space 🚀</button></form>
+  <h2 data-t="aboutTitle"></h2>
+  <p data-t="about1"></p>
+  <p data-t="about2"></p>
+  <p><button id="resetBtn" class="pill" data-t="reset"></button></p>
+  <form method="dialog"><button class="pill primary" data-t="back"></button></form>
 </dialog>
 
 <dialog id="installHelp">
-  <h2>Put Star Tales on your home screen</h2>
-  <p>On an iPhone or iPad:</p>
+  <h2 data-t="helpTitle"></h2>
+  <p data-t="helpIntro"></p>
   <ol>
-    <li>Tap the <strong>Share</strong> button (the square with an arrow pointing up).</li>
-    <li>Scroll down and tap <strong>Add to Home Screen</strong>.</li>
-    <li>Tap <strong>Add</strong>.</li>
+    <li data-t="help1"></li>
+    <li data-t="help2"></li>
+    <li data-t="help3"></li>
   </ol>
-  <p>Star Tales will then open from its own icon, like any other app.</p>
-  <form method="dialog"><button class="pill primary">Got it</button></form>
+  <p data-t="helpEnd"></p>
+  <form method="dialog"><button class="pill primary" data-t="gotIt"></button></form>
 </dialog>
 
 <script src="app.js"></script>

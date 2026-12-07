@@ -29,6 +29,13 @@ The cards are plain text in `content/cards-*.txt` (the format is explained at th
 python tools/build_cards.py
 ```
 
+### Spanish
+
+The app has an EN/ES switch. The Spanish cards live in `content/es/cards-*.txt`: the same
+cards, in the same order, with the same figure numbers. When you add or change an English
+card, make the same change in the Spanish file, then run the build again (it stops with a
+message if the two languages do not match).
+
 To re-extract the pictures from the book (only needed once, takes about 5 minutes):
 
 ```

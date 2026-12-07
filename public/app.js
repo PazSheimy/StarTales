@@ -15,6 +15,55 @@ const store = {
 const liked = new Set(store.get("startales.liked", []));
 const seen = new Set(store.get("startales.seen", []));
 
+// ---------- languages ----------
+const TEXT = {
+  en: {
+    file: "cards.json", voice: "en-US", other: "ES", otherLabel: "Ver en español",
+    tagline: "bite-sized astronomy",
+    mix: "🚀 Mix", vs: "⚖️ What's the difference?", saved: "❤️ Saved",
+    save: "🤍 Save", savedBtn: "❤️ Saved", listen: "🔊 Listen", stop: "⏹ Stop",
+    share: "📤 Share", copied: "✅ Link copied", install: "📲 Install",
+    shareText: (title) => `🔭 ${title} – an astronomy card from Star Tales`,
+    idea: "What scientists think", picture: "Picture", book: "Book", section: "section",
+    swipe: "⬆ Swipe up for more",
+    emptyTitle: "Nothing saved yet", emptyText: "Tap “Save” on any card you love and it will show up here.",
+    errorTitle: "Houston, we have a problem", errorText: "The cards could not be loaded. Check your internet connection and try again.",
+    aboutTitle: "About Star Tales",
+    about1: "Swipe up to discover the universe one small card at a time. Tap ❤️ to save a card, 🔊 to hear it read aloud and 📤 to share it. Your saved cards and progress stay on this device only.",
+    about2: "The pictures and facts come from the free textbook <a href=\"https://openstax.org/details/books/astronomy\" target=\"_blank\" rel=\"noopener\"><em>Astronomy</em> by OpenStax</a> (LibreTexts edition), licensed <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>. The text was shortened and rewritten for young readers. Each picture's credit is shown on its card.",
+    reset: "Reset my progress", back: "Back to space 🚀",
+    helpTitle: "Put Star Tales on your home screen", helpIntro: "On an iPhone or iPad:",
+    help1: "Tap the <strong>Share</strong> button (the square with an arrow pointing up).",
+    help2: "Scroll down and tap <strong>Add to Home Screen</strong>.",
+    help3: "Tap <strong>Add</strong>.",
+    helpEnd: "Star Tales will then open from its own icon, like any other app.", gotIt: "Got it",
+  },
+  es: {
+    file: "cards-es.json", voice: "es-MX", other: "EN", otherLabel: "View in English",
+    tagline: "astronomía en bocaditos",
+    mix: "🚀 Mezcla", vs: "⚖️ ¿Cuál es la diferencia?", saved: "❤️ Guardadas",
+    save: "🤍 Guardar", savedBtn: "❤️ Guardada", listen: "🔊 Escuchar", stop: "⏹ Parar",
+    share: "📤 Compartir", copied: "✅ Enlace copiado", install: "📲 Instalar",
+    shareText: (title) => `🔭 ${title} – una tarjeta de astronomía de Star Tales`,
+    idea: "Lo que piensan los científicos", picture: "Imagen", book: "Libro", section: "sección",
+    swipe: "⬆ Desliza hacia arriba para ver más",
+    emptyTitle: "Aún no has guardado nada", emptyText: "Toca “Guardar” en cualquier tarjeta que te guste y aparecerá aquí.",
+    errorTitle: "Houston, tenemos un problema", errorText: "No se pudieron cargar las tarjetas. Revisa tu conexión a internet e inténtalo de nuevo.",
+    aboutTitle: "Acerca de Star Tales",
+    about1: "Desliza hacia arriba para descubrir el universo, una tarjeta a la vez. Toca ❤️ para guardar una tarjeta, 🔊 para escucharla y 📤 para compartirla. Tus tarjetas guardadas y tu progreso se quedan solo en este dispositivo.",
+    about2: "Las imágenes y los datos vienen del libro de texto gratuito <a href=\"https://openstax.org/details/books/astronomy\" target=\"_blank\" rel=\"noopener\"><em>Astronomy</em> de OpenStax</a> (edición de LibreTexts), con licencia <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>. El texto fue resumido, reescrito para lectores jóvenes y traducido al español. El crédito de cada imagen aparece en su tarjeta.",
+    reset: "Reiniciar mi progreso", back: "Volver al espacio 🚀",
+    helpTitle: "Pon Star Tales en tu pantalla de inicio", helpIntro: "En un iPhone o iPad:",
+    help1: "Toca el botón <strong>Compartir</strong> (el cuadrado con una flecha hacia arriba).",
+    help2: "Baja y toca <strong>Agregar a inicio</strong>.",
+    help3: "Toca <strong>Agregar</strong>.",
+    helpEnd: "Star Tales se abrirá desde su propio ícono, como cualquier otra app.", gotIt: "Entendido",
+  },
+};
+let lang = store.get("startales.lang", null) || ((navigator.language || "en").toLowerCase().startsWith("es") ? "es" : "en");
+if (!TEXT[lang]) lang = "en";
+let T = TEXT[lang];
+
 let data = { topics: [], cards: [] };
 let filter = "all";
 let speakingId = null;
@@ -57,7 +106,7 @@ function cardSpeech(card) {
     if (card.sum) parts.push(card.sum);
   } else {
     parts.push(card.text);
-    if (card.idea) parts.push("What scientists think. " + card.idea);
+    if (card.idea) parts.push(T.idea + ". " + card.idea);
     if (card.wow) parts.push(card.wow);
   }
   return parts.join(". ");
@@ -66,7 +115,7 @@ function cardSpeech(card) {
 function stopSpeaking() {
   if ("speechSynthesis" in window) speechSynthesis.cancel();
   speakingId = null;
-  document.querySelectorAll(".listen.on").forEach((b) => { b.classList.remove("on"); b.textContent = "🔊 Listen"; });
+  document.querySelectorAll(".listen.on").forEach((b) => { b.classList.remove("on"); b.textContent = T.listen; });
 }
 
 function toggleSpeak(card, button) {
@@ -74,12 +123,12 @@ function toggleSpeak(card, button) {
   stopSpeaking();
   if (wasThis) return;
   const u = new SpeechSynthesisUtterance(cardSpeech(card));
-  u.lang = "en-US";
+  u.lang = T.voice;
   u.rate = 0.95;
   u.onend = u.onerror = () => { if (speakingId === card.id) stopSpeaking(); };
   speakingId = card.id;
   button.classList.add("on");
-  button.textContent = "⏹ Stop";
+  button.textContent = T.stop;
   speechSynthesis.speak(u);
 }
 
@@ -88,7 +137,7 @@ async function shareCard(card, button) {
   const url = new URL(location.href);
   url.hash = "";
   url.search = "?c=" + card.id;
-  const text = "🔭 " + card.title + " – an astronomy card from Star Tales";
+  const text = T.shareText(card.title);
   if (navigator.share) {
     try { await navigator.share({ title: "Star Tales", text, url: url.href }); } catch { /* closed the share sheet */ }
     return;
@@ -105,8 +154,8 @@ async function shareCard(card, button) {
     document.execCommand("copy");
     box.remove();
   }
-  button.textContent = "✅ Link copied";
-  setTimeout(() => { button.textContent = "📤 Share"; }, 2000);
+  button.textContent = T.copied;
+  setTimeout(() => { button.textContent = T.share; }, 2000);
 }
 
 // ---------- building a card ----------
@@ -126,7 +175,7 @@ function buildCard(card, isFirst) {
   media.append(img);
 
   const body = el("div", "body");
-  body.append(el("div", "tag", card.type === "vs" ? "⚖️ What's the difference?" : `${topic.emoji} ${topic.name}`));
+  body.append(el("div", "tag", card.type === "vs" ? T.vs : `${topic.emoji} ${topic.name}`));
   body.append(el("h2", "", card.title));
   if (card.type === "vs") {
     card.sides.forEach((s) => {
@@ -137,34 +186,41 @@ function buildCard(card, isFirst) {
     if (card.sum) body.append(el("p", "sum", card.sum));
   } else {
     body.append(el("p", "", card.text));
-    if (card.idea) body.append(el("p", "idea", card.idea));
+    if (card.idea) {
+      const idea = el("p", "idea", card.idea);
+      idea.dataset.label = "🔬 " + T.idea + ": ";
+      body.append(idea);
+    }
     if (card.wow) body.append(el("p", "wow", card.wow));
   }
 
   const actions = el("div", "actions");
-  const like = el("button", "pill like" + (liked.has(card.id) ? " on" : ""), liked.has(card.id) ? "❤️ Saved" : "🤍 Save");
+  const like = el("button", "pill like" + (liked.has(card.id) ? " on" : ""), liked.has(card.id) ? T.savedBtn : T.save);
   like.setAttribute("aria-pressed", liked.has(card.id));
   like.onclick = () => {
     const on = !liked.has(card.id);
     on ? liked.add(card.id) : liked.delete(card.id);
     store.set("startales.liked", [...liked]);
     like.classList.toggle("on", on);
-    like.textContent = on ? "❤️ Saved" : "🤍 Save";
+    like.textContent = on ? T.savedBtn : T.save;
     like.setAttribute("aria-pressed", on);
   };
   actions.append(like);
   if ("speechSynthesis" in window) {
-    const listen = el("button", "pill listen", "🔊 Listen");
+    const listen = el("button", "pill listen", T.listen);
     listen.onclick = () => toggleSpeak(card, listen);
     actions.append(listen);
   }
-  const share = el("button", "pill share", "📤 Share");
+  const share = el("button", "pill share", T.share);
   share.onclick = () => shareCard(card, share);
   actions.append(share);
-  const credit = (el("div", "credit", "Picture: " + (card.credit ? card.credit.replace(/^credit[^:]*:\s*/, "") : "OpenStax Astronomy") + " · Book: Fig. " + card.fig + ", section " + card.sec));
+
+  let who = card.credit ? card.credit.replace(/^credit[^:]*:\s*/, "") : "OpenStax Astronomy";
+  if (lang === "es") who = who.replace(/modification of work by/g, "modificación del trabajo de");
+  const credit = el("div", "credit", `${T.picture}: ${who} · ${T.book}: Fig. ${card.fig}, ${T.section} ${card.sec}`);
 
   node.append(media, body, actions, credit);
-  if (isFirst) node.append(el("div", "hint", "⬆ Swipe up for more"));
+  if (isFirst) node.append(el("div", "hint", T.swipe));
   return node;
 }
 
@@ -189,16 +245,18 @@ function updateCount() {
 }
 
 // ---------- rendering ----------
+function messageCard(emoji, title, text) {
+  const card = el("section", "card empty");
+  card.append(el("div", "big", emoji), el("h2", "", title), el("p", "", text));
+  return card;
+}
+
 function render() {
   stopSpeaking();
   watcher.disconnect();
   feed.replaceChildren();
   const cards = pickCards();
-  if (!cards.length) {
-    const empty = el("section", "card empty");
-    empty.append(el("div", "big", "🤍"), el("h2", "", "Nothing saved yet"), el("p", "", "Tap “Save” on any card you love and it will show up here."));
-    feed.append(empty);
-  }
+  if (!cards.length) feed.append(messageCard("🤍", T.emptyTitle, T.emptyText));
   cards.forEach((card, i) => {
     const node = buildCard(card, i === 0);
     feed.append(node);
@@ -210,9 +268,9 @@ function render() {
 function renderChips() {
   const chips = $("#chips");
   const items = [
-    { id: "all", label: "🚀 Mix" },
-    { id: "vs", label: "⚖️ What's the difference?" },
-    { id: "saved", label: "❤️ Saved" },
+    { id: "all", label: T.mix },
+    { id: "vs", label: T.vs },
+    { id: "saved", label: T.saved },
     ...data.topics.map((t) => ({ id: t.id, label: `${t.emoji} ${t.name}` })),
   ];
   chips.replaceChildren(...items.map((item) => {
@@ -227,6 +285,30 @@ function renderChips() {
   }));
 }
 
+// Fixed words on the page (top bar and the two pop-up windows).
+function renderPageText() {
+  document.documentElement.lang = lang;
+  document.title = "Star Tales – " + T.tagline;
+  document.querySelectorAll("[data-t]").forEach((node) => { node.innerHTML = T[node.dataset.t]; });
+  const langBtn = $("#langBtn");
+  langBtn.textContent = T.other;
+  langBtn.setAttribute("aria-label", T.otherLabel);
+  langBtn.title = T.otherLabel;
+}
+
+async function load() {
+  renderPageText();
+  try {
+    data = await (await fetch(T.file)).json();
+  } catch {
+    feed.replaceChildren(messageCard("🛰️", T.errorTitle, T.errorText));
+    return;
+  }
+  renderChips();
+  updateCount();
+  render();
+}
+
 // ---------- controls ----------
 function step(dir) {
   feed.scrollBy({ top: dir * feed.clientHeight, behavior: "smooth" });
@@ -234,7 +316,7 @@ function step(dir) {
 $("#up").onclick = () => step(-1);
 $("#down").onclick = () => step(1);
 document.addEventListener("keydown", (e) => {
-  if ($("#about").open) return;
+  if (document.querySelector("dialog[open]")) return;
   if (["ArrowDown", "PageDown", " "].includes(e.key)) { e.preventDefault(); step(1); }
   if (["ArrowUp", "PageUp"].includes(e.key)) { e.preventDefault(); step(-1); }
 });
@@ -245,6 +327,15 @@ $("#resetBtn").onclick = () => {
   updateCount();
   render();
   $("#about").close();
+};
+$("#langBtn").onclick = () => {
+  const current = feed.querySelector(".card[data-id]") && [...feed.querySelectorAll(".card[data-id]")]
+    .find((c) => c.getBoundingClientRect().top >= -10);
+  if (current && filter === "all") startId = current.dataset.id; // stay on the same card
+  lang = lang === "en" ? "es" : "en";
+  T = TEXT[lang];
+  store.set("startales.lang", lang);
+  load();
 };
 window.addEventListener("pagehide", stopSpeaking);
 
@@ -270,16 +361,4 @@ installBtn.onclick = async () => {
 };
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
 
-fetch("cards.json")
-  .then((r) => r.json())
-  .then((json) => {
-    data = json;
-    renderChips();
-    updateCount();
-    render();
-  })
-  .catch(() => {
-    const empty = el("section", "card empty");
-    empty.append(el("div", "big", "🛰️"), el("h2", "", "Houston, we have a problem"), el("p", "", "The cards could not be loaded. Open the app through a web server (see the README)."));
-    feed.append(empty);
-  });
+load();

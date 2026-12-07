@@ -88,7 +88,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
   background: rgba(79,216,255,.1); border-left: 4px solid var(--a);
   border-radius: 10px; padding: 8px 12px;
 }
-.idea::before { content: "🔬 What scientists think: "; font-weight: 700; color: var(--a); }
+.idea::before { content: attr(data-label); font-weight: 700; color: var(--a); }
 
 .side { background: var(--panel); border-radius: 14px; padding: 10px 12px; border-left: 5px solid var(--a); }
 .side + .side { border-left-color: var(--b); margin-top: 8px; }
@@ -97,6 +97,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .sum { margin-top: 8px; font-weight: 700; color: var(--accent); }
 .sum::before { content: "👉 "; }
 
+.pill.small.lang { background: var(--panel); color: var(--ink); border-color: #2c376e; }
 .actions { display: flex; align-items: center; gap: 8px; flex: none; flex-wrap: wrap; }
 .actions .pill { padding: 8px 12px; }
 .pill {
