@@ -6,6 +6,13 @@
 <meta name="theme-color" content="#0b1026">
 <meta name="description" content="Scroll and learn astronomy in bite-sized cards.">
 <title>Star Tales – bite-sized astronomy</title>
+<meta property="og:title" content="Star Tales">
+<meta property="og:description" content="Scroll and learn astronomy in bite-sized cards.">
+<meta property="og:image" content="https://pazsheimy.github.io/StarTales/icon-512.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Star Tales">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔭</text></svg>">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -14,6 +21,7 @@
   <div class="bar">
     <h1>🔭 Star Tales</h1>
     <span id="count" class="count" title="Cards you have discovered"></span>
+    <button id="installBtn" class="pill small" hidden>📲 Install</button>
     <button id="aboutBtn" class="icon" aria-label="About this app">ℹ️</button>
   </div>
   <nav id="chips" class="chips" aria-label="Topics"></nav>
@@ -36,6 +44,18 @@
     The text was shortened and rewritten for young readers. Each picture's credit is shown on its card.</p>
   <p><button id="resetBtn" class="pill">Reset my progress</button></p>
   <form method="dialog"><button class="pill primary">Back to space 🚀</button></form>
+</dialog>
+
+<dialog id="installHelp">
+  <h2>Put Star Tales on your home screen</h2>
+  <p>On an iPhone or iPad:</p>
+  <ol>
+    <li>Tap the <strong>Share</strong> button (the square with an arrow pointing up).</li>
+    <li>Scroll down and tap <strong>Add to Home Screen</strong>.</li>
+    <li>Tap <strong>Add</strong>.</li>
+  </ol>
+  <p>Star Tales will then open from its own icon, like any other app.</p>
+  <form method="dialog"><button class="pill primary">Got it</button></form>
 </dialog>
 
 <script src="app.js"></script>

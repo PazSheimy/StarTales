@@ -19,6 +19,7 @@ Card file format (blank line between cards):
 import glob
 import json
 import os
+import re
 import shutil
 import sys
 
@@ -47,7 +48,10 @@ for path in sorted(glob.glob(os.path.join(ROOT, "content", "cards-*.txt"))):
             elif line.startswith("@"):
                 head, title = [p.strip() for p in line.split("|", 1)]
                 kind, fig = head.split()
-                card = {"id": f"c{len(cards) + 1}", "topic": topic["id"],
+                slug = re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")
+                if any(c["id"] == slug for c in cards):
+                    errors.append(f"{where}: two cards are called '{title}'")
+                card = {"id": slug, "topic": topic["id"],
                         "type": "vs" if kind == "@vs" else "fact", "title": title}
                 f = figs.get(fig)
                 if f is None:

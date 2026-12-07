@@ -98,7 +98,7 @@
  ],
  "cards": [
   {
-   "id": "c1",
+   "id": "telescopes-are-time-machines",
    "topic": 0,
    "type": "fact",
    "title": "Telescopes Are Time Machines",
@@ -113,7 +113,7 @@
    "wow": "Looking far away = looking back in time."
   },
   {
-   "id": "c2",
+   "id": "what-is-a-light-year",
    "topic": 0,
    "type": "fact",
    "title": "What Is a Light-Year?",
@@ -127,7 +127,7 @@
    "text": "A light-year is not a time. It is a distance! It is how far light travels in one year: about 9.5 trillion kilometers. Light zips along at 300,000 kilometers every second."
   },
   {
-   "id": "c3",
+   "id": "our-home-base",
    "topic": 0,
    "type": "fact",
    "title": "Our Home Base",
@@ -141,7 +141,7 @@
    "text": "Earth is a ball about 13,000 kilometers wide. Water covers about two-thirds of it, which is why it looks so blue from space. So far, it is the only place we know that has life."
   },
   {
-   "id": "c4",
+   "id": "our-solar-family",
    "topic": 0,
    "type": "fact",
    "title": "Our Solar Family",
@@ -156,7 +156,7 @@
    "wow": "Sunlight takes about 8 minutes to reach Earth."
   },
   {
-   "id": "c5",
+   "id": "we-live-inside-a-galaxy",
    "topic": 0,
    "type": "fact",
    "title": "We Live Inside a Galaxy",
@@ -170,7 +170,7 @@
    "text": "That milky band across the night sky is our own galaxy, the Milky Way, seen from the inside. It holds 200 to 400 billion stars and is about 100,000 light-years across."
   },
   {
-   "id": "c6",
+   "id": "our-big-neighbor",
    "topic": 0,
    "type": "fact",
    "title": "Our Big Neighbor",
@@ -185,7 +185,7 @@
    "wow": "Only three galaxies beyond our own are bright enough to see without a telescope. Andromeda is one of them."
   },
   {
-   "id": "c7",
+   "id": "a-star-nursery",
    "topic": 0,
    "type": "fact",
    "title": "A Star Nursery",
@@ -199,7 +199,7 @@
    "text": "The Orion Nebula is a giant glowing cloud of gas and dust about 1,400 light-years away. Inside it, brand-new stars and planets are being made right now."
   },
   {
-   "id": "c8",
+   "id": "leftovers-of-an-exploded-star",
    "topic": 0,
    "type": "fact",
    "title": "Leftovers of an Exploded Star",
@@ -214,7 +214,7 @@
    "wow": "Exploding stars make many of the atoms that planets and people are built from."
   },
   {
-   "id": "c9",
+   "id": "the-cosmic-calendar",
    "topic": 0,
    "type": "fact",
    "title": "The Cosmic Calendar",
@@ -228,7 +228,7 @@
    "text": "Squeeze the whole history of the universe (about 13.8 billion years) into one year. The Big Bang is January 1. Humans do not show up until the evening of December 31!"
   },
   {
-   "id": "c10",
+   "id": "galaxies-come-in-groups",
    "topic": 0,
    "type": "fact",
    "title": "Galaxies Come in Groups",
@@ -242,7 +242,7 @@
    "text": "Every fuzzy blob in this picture is a whole galaxy with billions of stars. Galaxies like to hang out together in groups called clusters. This cluster is about 60 million light-years away."
   },
   {
-   "id": "c11",
+   "id": "why-stars-draw-circles",
    "topic": 1,
    "type": "fact",
    "title": "Why Stars Draw Circles",
@@ -256,7 +256,7 @@
    "text": "Leave a camera open all night and the stars draw circles in the sky. The stars are not really moving that way. Earth is spinning, and we are riding on it!"
   },
   {
-   "id": "c12",
+   "id": "connect-the-dots-in-the-sky",
    "topic": 1,
    "type": "fact",
    "title": "Connect-the-Dots in the Sky",
@@ -270,7 +270,7 @@
    "text": "Long ago, people imagined pictures in the stars and gave them names, like Orion the hunter. Today astronomers divide the whole sky into 88 official constellations, like countries on a map."
   },
   {
-   "id": "c13",
+   "id": "measuring-earth-with-a-shadow",
    "topic": 1,
    "type": "fact",
    "title": "Measuring Earth with a Shadow",
@@ -284,7 +284,7 @@
    "text": "About 2,200 years ago, a Greek named Eratosthenes, who lived in Egypt, measured the size of Earth. He compared the Sun's angle in two faraway cities and did some clever math. His answer was surprisingly close!"
   },
   {
-   "id": "c14",
+   "id": "planets-that-go-backward",
    "topic": 1,
    "type": "fact",
    "title": "Planets That Go Backward?",
@@ -298,7 +298,7 @@
    "text": "Sometimes Mars seems to stop and move backward in the sky. It is a trick! Earth moves faster and passes Mars, like a fast car passing a slow one."
   },
   {
-   "id": "c15",
+   "id": "earth-wobbles-like-a-top",
    "topic": 1,
    "type": "fact",
    "title": "Earth Wobbles Like a Top",
@@ -313,7 +313,7 @@
    "wow": "In about 14,000 years, the bright star Vega will be close to the north pole of the sky."
   },
   {
-   "id": "c16",
+   "id": "the-sun-takes-center-stage",
    "topic": 1,
    "type": "fact",
    "title": "The Sun Takes Center Stage",
@@ -327,7 +327,7 @@
    "text": "For over a thousand years, people thought everything circled Earth. In 1543 Nicolaus Copernicus said the Sun is in the middle and Earth is just one of the planets going around it."
   },
   {
-   "id": "c17",
+   "id": "galileo-looks-up",
    "topic": 1,
    "type": "fact",
    "title": "Galileo Looks Up",
@@ -341,7 +341,7 @@
    "text": "In 1610 Galileo pointed a telescope at the sky. He saw mountains on the Moon, four moons circling Jupiter, and countless stars in the Milky Way. These clues showed Copernicus was right."
   },
   {
-   "id": "c18",
+   "id": "venus-has-phases-too",
    "topic": 1,
    "type": "fact",
    "title": "Venus Has Phases Too",
@@ -355,7 +355,7 @@
    "text": "Through a telescope, Venus changes shape like the Moon: full, half, and crescent. Galileo saw this, and it only makes sense if Venus goes around the Sun, not around Earth."
   },
   {
-   "id": "c19",
+   "id": "why-we-have-seasons",
    "topic": 1,
    "type": "fact",
    "title": "Why We Have Seasons",
@@ -370,7 +370,7 @@
    "wow": "Earth is actually closest to the Sun in January!"
   },
   {
-   "id": "c20",
+   "id": "why-the-moon-changes-shape",
    "topic": 1,
    "type": "fact",
    "title": "Why the Moon Changes Shape",
@@ -384,7 +384,7 @@
    "text": "The Sun always lights up half of the Moon. As the Moon circles Earth each month, we see different amounts of the bright half. Those are the Moon's phases."
   },
   {
-   "id": "c21",
+   "id": "the-moon-s-hidden-side",
    "topic": 1,
    "type": "fact",
    "title": "The Moon's Hidden Side",
@@ -398,7 +398,7 @@
    "text": "The Moon spins exactly once each time it goes around Earth. Because of that, the same side always faces us. Nobody saw the far side until a spacecraft photographed it in 1959."
   },
   {
-   "id": "c22",
+   "id": "the-moon-moves-the-ocean",
    "topic": 1,
    "type": "fact",
    "title": "The Moon Moves the Ocean",
@@ -413,7 +413,7 @@
    "wow": "These two photos show the same spot in Canada's Bay of Fundy at high tide and at low tide."
   },
   {
-   "id": "c23",
+   "id": "when-day-turns-to-night",
    "topic": 1,
    "type": "fact",
    "title": "When Day Turns to Night",
@@ -428,7 +428,7 @@
    "wow": "The Sun is about 400 times wider than the Moon but also about 400 times farther away, so they look the same size!"
   },
   {
-   "id": "c24",
+   "id": "proof-that-earth-spins",
    "topic": 1,
    "type": "fact",
    "title": "Proof That Earth Spins",
@@ -442,7 +442,7 @@
    "text": "A Foucault pendulum is a heavy ball swinging on a long wire. All day long its swing seems to slowly turn. Really, the pendulum keeps its direction and Earth turns underneath it!"
   },
   {
-   "id": "c25",
+   "id": "a-stone-calendar",
    "topic": 1,
    "type": "fact",
    "title": "A Stone Calendar",
@@ -456,7 +456,7 @@
    "text": "Stonehenge in England was built thousands of years ago. Its giant stones line up with the Sun and Moon at special times of the year. Ancient people used the sky as their calendar."
   },
   {
-   "id": "c26",
+   "id": "solar-eclipse-vs-lunar-eclipse",
    "topic": 1,
    "type": "vs",
    "title": "Solar Eclipse vs. Lunar Eclipse",
@@ -480,7 +480,7 @@
    "sum": "Solar: the Moon blocks the Sun. Lunar: Earth's shadow hides the Moon."
   },
   {
-   "id": "c27",
+   "id": "astronomy-vs-astrology",
    "topic": 1,
    "type": "vs",
    "title": "Astronomy vs. Astrology",
@@ -504,7 +504,7 @@
    "sum": "They sound alike, but only astronomy is science."
   },
   {
-   "id": "c28",
+   "id": "orbits-are-ovals",
    "topic": 2,
    "type": "fact",
    "title": "Orbits Are Ovals",
@@ -518,7 +518,7 @@
    "text": "Johannes Kepler discovered that planets do not move in perfect circles. Their paths are slightly squashed circles called ellipses. You can draw one with two pins and a loop of string!"
   },
   {
-   "id": "c29",
+   "id": "speeding-up-near-the-sun",
    "topic": 2,
    "type": "fact",
    "title": "Speeding Up Near the Sun",
@@ -532,7 +532,7 @@
    "text": "A planet does not travel at one steady speed. It zooms faster when it is close to the Sun and slows down when it is far away. Kepler figured this out about 400 years ago."
   },
   {
-   "id": "c30",
+   "id": "newton-s-big-idea",
    "topic": 2,
    "type": "fact",
    "title": "Newton's Big Idea",
@@ -546,7 +546,7 @@
    "text": "Isaac Newton realized that the force that makes an apple fall is the same force that keeps the Moon circling Earth. He called it gravity. Everything with mass pulls on everything else!"
   },
   {
-   "id": "c31",
+   "id": "how-rockets-push",
    "topic": 2,
    "type": "fact",
    "title": "How Rockets Push",
@@ -560,7 +560,7 @@
    "text": "For every action, there is an equal and opposite reaction. A rocket shoots hot gas down, and the gas pushes the rocket up. This works even in empty space."
   },
   {
-   "id": "c32",
+   "id": "the-spinning-skater-trick",
    "topic": 2,
    "type": "fact",
    "title": "The Spinning Skater Trick",
@@ -574,7 +574,7 @@
    "text": "When a spinning skater pulls in her arms, she spins faster. The same thing happens in space. When a giant cloud of gas shrinks, it spins faster and faster."
   },
   {
-   "id": "c33",
+   "id": "why-astronauts-float",
    "topic": 2,
    "type": "fact",
    "title": "Why Astronauts Float",
@@ -588,7 +588,7 @@
    "text": "Astronauts are not floating because gravity is gone. They are falling! They and their spaceship fall around Earth together, so they feel weightless."
   },
   {
-   "id": "c34",
+   "id": "around-the-world-in-90-minutes",
    "topic": 2,
    "type": "fact",
    "title": "Around the World in 90 Minutes",
@@ -602,7 +602,7 @@
    "text": "The International Space Station speeds along at about 8 kilometers every second. It circles the whole Earth every 90 minutes."
   },
   {
-   "id": "c35",
+   "id": "how-to-stay-in-orbit",
    "topic": 2,
    "type": "fact",
    "title": "How to Stay in Orbit",
@@ -617,7 +617,7 @@
    "wow": "To leave Earth completely you need about 11 kilometers per second."
   },
   {
-   "id": "c36",
+   "id": "the-planet-found-with-math",
    "topic": 2,
    "type": "fact",
    "title": "The Planet Found with Math",
@@ -631,7 +631,7 @@
    "text": "Uranus was not moving quite the way it should. Two mathematicians guessed that an unseen planet was tugging on it, and they calculated where to look. In 1846, there was Neptune!"
   },
   {
-   "id": "c37",
+   "id": "space-junk",
    "topic": 2,
    "type": "fact",
    "title": "Space Junk",
@@ -645,7 +645,7 @@
    "text": "Lots of leftover pieces from old space missions still circle Earth. This picture shows the larger pieces of this space junk. NASA keeps track of where each one is."
   },
   {
-   "id": "c38",
+   "id": "mass-vs-weight",
    "topic": 2,
    "type": "vs",
    "title": "Mass vs. Weight",
@@ -669,7 +669,7 @@
    "sum": "On the Moon your mass is the same, but you weigh only one-sixth as much."
   },
   {
-   "id": "c39",
+   "id": "light-is-a-wave",
    "topic": 3,
    "type": "fact",
    "title": "Light Is a Wave",
@@ -683,7 +683,7 @@
    "text": "Light travels in waves, a bit like ripples on a pond. The distance between two wave tops is called the wavelength. Different wavelengths of light look like different colors to our eyes."
   },
   {
-   "id": "c40",
+   "id": "white-light-hides-a-rainbow",
    "topic": 3,
    "type": "fact",
    "title": "White Light Hides a Rainbow",
@@ -697,7 +697,7 @@
    "text": "Shine sunlight through a glass prism and it spreads into a band of colors. White light is really all the colors mixed together! This band is called a spectrum."
   },
   {
-   "id": "c41",
+   "id": "how-rainbows-happen",
    "topic": 3,
    "type": "fact",
    "title": "How Rainbows Happen",
@@ -711,7 +711,7 @@
    "text": "Raindrops act like tiny prisms. Sunlight goes into each drop, bends, bounces, and comes out split into colors. The Sun must be behind you to see a rainbow."
   },
   {
-   "id": "c42",
+   "id": "light-we-cannot-see",
    "topic": 3,
    "type": "fact",
    "title": "Light We Cannot See",
@@ -725,7 +725,7 @@
    "text": "Visible light is only a tiny slice of all light. There are also radio waves, infrared, ultraviolet, X-rays, and gamma rays. Earth's air blocks many of them, so we send telescopes to space."
   },
   {
-   "id": "c43",
+   "id": "star-barcodes",
    "topic": 3,
    "type": "fact",
    "title": "Star Barcodes",
@@ -739,7 +739,7 @@
    "text": "Every element, like hydrogen or iron, makes its own pattern of lines in a spectrum, like a barcode. By reading the lines in starlight, astronomers know what a star is made of without ever going there."
   },
   {
-   "id": "c44",
+   "id": "color-tells-temperature",
    "topic": 3,
    "type": "fact",
    "title": "Color Tells Temperature",
@@ -753,7 +753,7 @@
    "text": "Hot things glow. As they get hotter, their color changes from red to yellow to blue-white. That is why red stars are the cooler ones and blue stars are the hottest."
   },
   {
-   "id": "c45",
+   "id": "the-doppler-effect",
    "topic": 3,
    "type": "fact",
    "title": "The Doppler Effect",
@@ -767,7 +767,7 @@
    "text": "A siren sounds higher when it races toward you and lower when it moves away. Light does something similar! Light from things moving away looks redder, and light from things coming closer looks bluer."
   },
   {
-   "id": "c46",
+   "id": "atoms-are-mostly-empty",
    "topic": 3,
    "type": "fact",
    "title": "Atoms Are Mostly Empty",
@@ -781,7 +781,7 @@
    "text": "Ernest Rutherford fired tiny particles at a thin sheet of gold. Most went straight through, but a few bounced back! That showed atoms are mostly empty space with a tiny, heavy center."
   },
   {
-   "id": "c47",
+   "id": "the-sun-in-secret-colors",
    "topic": 3,
    "type": "fact",
    "title": "The Sun in Secret Colors",
@@ -795,7 +795,7 @@
    "text": "This is our Sun photographed in ultraviolet light, which our eyes cannot see. Computers add colors so we can look at it. It shows loops and storms that are invisible in normal light."
   },
   {
-   "id": "c48",
+   "id": "one-sky-many-views",
    "topic": 3,
    "type": "fact",
    "title": "One Sky, Many Views",
@@ -809,7 +809,7 @@
    "text": "This is the same part of the sky seen in three kinds of light. Each kind shows something different: stars, hot gas, or cold dust. Astronomers use them all to get the full story."
   },
   {
-   "id": "c49",
+   "id": "bigger-mirror-fainter-stars",
    "topic": 3,
    "type": "fact",
    "title": "Bigger Mirror, Fainter Stars",
@@ -823,7 +823,7 @@
    "text": "A telescope is a \"light bucket.\" The wider its mirror, the more light it catches and the fainter the things it can see. The Keck telescope's mirror is 10 meters wide, made of 36 six-sided pieces."
   },
   {
-   "id": "c50",
+   "id": "why-telescopes-live-on-mountains",
    "topic": 3,
    "type": "fact",
    "title": "Why Telescopes Live on Mountains",
@@ -837,7 +837,7 @@
    "text": "The best telescopes sit on high, dry mountains far from city lights. Up there the air is thin, still, and clear. Chile's Atacama Desert is one of the best spots on Earth."
   },
   {
-   "id": "c51",
+   "id": "taking-the-twinkle-out",
    "topic": 3,
    "type": "fact",
    "title": "Taking the Twinkle Out",
@@ -851,7 +851,7 @@
    "text": "Stars twinkle because moving air blurs their light. Some telescopes use a small bendy mirror that changes shape as often as 500 times a second to cancel the blur. This is called adaptive optics."
   },
   {
-   "id": "c52",
+   "id": "infrared-eyes",
    "topic": 3,
    "type": "fact",
    "title": "Infrared Eyes",
@@ -865,7 +865,7 @@
    "text": "Infrared light is heat light. It can pass through things that block normal light, like this plastic bag, or giant clouds of space dust. Infrared telescopes can peek at baby stars hidden inside."
   },
   {
-   "id": "c53",
+   "id": "dishes-that-work-as-a-team",
    "topic": 3,
    "type": "fact",
    "title": "Dishes That Work as a Team",
@@ -879,7 +879,7 @@
    "text": "Radio telescopes catch radio waves from space with big dishes. ALMA in Chile uses 66 dishes spread across the desert. Working together, they act like one giant telescope."
   },
   {
-   "id": "c54",
+   "id": "hubble-a-telescope-in-space",
    "topic": 3,
    "type": "fact",
    "title": "Hubble: A Telescope in Space",
@@ -893,7 +893,7 @@
    "text": "The Hubble Space Telescope was launched in 1990. It circles above Earth's blurry air, so its pictures are super sharp. Astronauts have flown up in a space shuttle to repair it."
   },
   {
-   "id": "c55",
+   "id": "10-000-galaxies-in-a-speck-of-sky",
    "topic": 3,
    "type": "fact",
    "title": "10,000 Galaxies in a Speck of Sky",
@@ -908,7 +908,7 @@
    "wow": "That patch of sky is only 1/100 the area of the full Moon."
   },
   {
-   "id": "c56",
+   "id": "the-golden-mirror",
    "topic": 3,
    "type": "fact",
    "title": "The Golden Mirror",
@@ -922,7 +922,7 @@
    "text": "The James Webb Space Telescope launched on December 25, 2021. Its mirror is 6.5 meters wide. It was folded up for launch and unfolded in space. It was built to see very distant galaxies."
   },
   {
-   "id": "c57",
+   "id": "refractor-vs-reflector",
    "topic": 3,
    "type": "vs",
    "title": "Refractor vs. Reflector",
@@ -946,7 +946,7 @@
    "sum": "Lens or mirror? Most big telescopes today use mirrors."
   },
   {
-   "id": "c58",
+   "id": "a-flat-family",
    "topic": 4,
    "type": "fact",
    "title": "A Flat Family",
@@ -960,7 +960,7 @@
    "text": "All eight planets circle the Sun in the same direction and in nearly the same flat plane, like marbles rolling on a plate. That is a big clue about how they were born."
   },
   {
-   "id": "c59",
+   "id": "how-the-solar-system-was-born",
    "topic": 4,
    "type": "fact",
    "title": "How the Solar System Was Born",
@@ -974,7 +974,7 @@
    "text": "About 4.5 billion years ago there was a huge spinning cloud of gas and dust. The middle became the Sun. The leftover bits stuck together to make planets, moons, asteroids, and comets."
   },
   {
-   "id": "c60",
+   "id": "counting-craters",
    "topic": 4,
    "type": "fact",
    "title": "Counting Craters",
@@ -988,7 +988,7 @@
    "text": "Craters pile up over time. So a surface covered with craters is very old, and a smooth surface is younger. Scientists count craters to guess the age of a moon or planet."
   },
   {
-   "id": "c61",
+   "id": "rock-clocks",
    "topic": 4,
    "type": "fact",
    "title": "Rock Clocks",
@@ -1002,7 +1002,7 @@
    "text": "Some atoms slowly change into other atoms at a steady rate. By measuring how many have changed, scientists can tell how old a rock is. That is how we know Earth and the Moon are about 4.5 billion years old."
   },
   {
-   "id": "c62",
+   "id": "footsteps-on-another-world",
    "topic": 4,
    "type": "fact",
    "title": "Footsteps on Another World",
@@ -1016,7 +1016,7 @@
    "text": "The Moon is the only place beyond Earth that humans have visited. Between 1969 and 1972, twelve astronauts walked on it. Some even drove a moon car!"
   },
   {
-   "id": "c63",
+   "id": "a-selfie-from-mars",
    "topic": 4,
    "type": "fact",
    "title": "A Selfie from Mars",
@@ -1030,7 +1030,7 @@
    "text": "The Curiosity rover took this picture of itself on Mars in 2012. It is really 55 photos stitched together. Curiosity is a robot geologist about the size of a small car."
   },
   {
-   "id": "c64",
+   "id": "a-comet-crashes-into-jupiter",
    "topic": 4,
    "type": "fact",
    "title": "A Comet Crashes into Jupiter",
@@ -1044,7 +1044,7 @@
    "text": "In 1994 a comet broke into pieces and slammed into Jupiter. Each crash left a dark cloud, and some clouds were bigger than Earth! It showed that big impacts still happen."
   },
   {
-   "id": "c65",
+   "id": "what-is-a-dwarf-planet",
    "topic": 4,
    "type": "fact",
    "title": "What Is a Dwarf Planet?",
@@ -1058,7 +1058,7 @@
    "text": "Dwarf planets are small worlds that circle the Sun. Five are known so far: Pluto, Eris, Haumea, Makemake, and Ceres. Ceres lives in the asteroid belt. The other four are icy worlds on the far edge of the solar system."
   },
   {
-   "id": "c66",
+   "id": "rocky-planets-vs-giant-planets",
    "topic": 4,
    "type": "vs",
    "title": "Rocky Planets vs. Giant Planets",
@@ -1082,7 +1082,7 @@
    "sum": "Four small rocky worlds inside, four giants outside."
   },
   {
-   "id": "c67",
+   "id": "the-blue-marble",
    "topic": 5,
    "type": "fact",
    "title": "The Blue Marble",
@@ -1096,7 +1096,7 @@
    "text": "Apollo 17 astronauts took this famous photo of Earth from space. It is one of the rare Apollo pictures that shows the full Earth lit by the Sun."
   },
   {
-   "id": "c68",
+   "id": "inside-earth",
    "topic": 5,
    "type": "fact",
    "title": "Inside Earth",
@@ -1110,7 +1110,7 @@
    "text": "Earth has layers like an onion: a thin rocky crust, a thick hot mantle, a liquid metal outer core, and a solid metal inner core. Scientists map them using earthquake waves."
   },
   {
-   "id": "c69",
+   "id": "earth-s-invisible-shield",
    "topic": 5,
    "type": "fact",
    "title": "Earth's Invisible Shield",
@@ -1124,7 +1124,7 @@
    "text": "Liquid metal moving in Earth's core makes a giant magnetic field. It reaches far into space and can trap tiny charged particles. The wind of particles from the Sun blows it into a long tail, like a wind sock."
   },
   {
-   "id": "c70",
+   "id": "the-ground-is-moving",
    "topic": 5,
    "type": "fact",
    "title": "The Ground Is Moving",
@@ -1138,7 +1138,7 @@
    "text": "Earth's crust is cracked into huge plates that slowly slide around. They move only 4 to 5 centimeters a year. Their bumping makes mountains, earthquakes, and volcanoes."
   },
   {
-   "id": "c71",
+   "id": "an-ocean-of-air",
    "topic": 5,
    "type": "fact",
    "title": "An Ocean of Air",
@@ -1152,7 +1152,7 @@
    "text": "Earth's air is about 78% nitrogen and 21% oxygen. It comes in layers. All our weather happens in the bottom layer, the troposphere."
   },
   {
-   "id": "c72",
+   "id": "earth-s-blanket",
    "topic": 5,
    "type": "fact",
    "title": "Earth's Blanket",
@@ -1166,7 +1166,7 @@
    "text": "Gases like carbon dioxide trap some of the Sun's heat, like a blanket. This greenhouse effect keeps Earth warm enough for life. But adding too much of these gases makes the planet heat up."
   },
   {
-   "id": "c73",
+   "id": "meteor-crater",
    "topic": 5,
    "type": "fact",
    "title": "Meteor Crater",
@@ -1180,7 +1180,7 @@
    "text": "About 50,000 years ago, a lump of iron about 40 meters wide hit Arizona. It blasted a hole more than a kilometer across. You can still visit it today!"
   },
   {
-   "id": "c74",
+   "id": "the-day-the-dinosaurs-died",
    "topic": 5,
    "type": "fact",
    "title": "The Day the Dinosaurs Died",
@@ -1194,7 +1194,7 @@
    "text": "About 65 million years ago, a space rock 10 to 15 kilometers wide hit what is now Mexico. It blasted a crater 200 kilometers across. The dinosaurs and many other creatures died out."
   },
   {
-   "id": "c75",
+   "id": "the-tunguska-blast",
    "topic": 5,
    "type": "fact",
    "title": "The Tunguska Blast",
@@ -1208,7 +1208,7 @@
    "text": "In 1908 a space rock exploded in the air above Siberia, in Russia. It knocked down and burned trees across hundreds of kilometers of forest. Luckily, nobody lived there, and no one was killed."
   },
   {
-   "id": "c76",
+   "id": "footprints-that-last",
    "topic": 5,
    "type": "fact",
    "title": "Footprints That Last",
@@ -1222,7 +1222,7 @@
    "text": "The Moon has no air, no wind, and no rain. So the footprints the astronauts left in the dust will stay there for millions of years."
   },
   {
-   "id": "c77",
+   "id": "the-two-faces-of-the-moon",
    "topic": 5,
    "type": "fact",
    "title": "The Two Faces of the Moon",
@@ -1236,7 +1236,7 @@
    "text": "The side of the Moon we see has big dark patches called maria. They are flat plains of old, cooled lava. The far side has almost none. It is nearly all craters!"
   },
   {
-   "id": "c78",
+   "id": "how-to-make-a-crater",
    "topic": 5,
    "type": "fact",
    "title": "How to Make a Crater",
@@ -1251,7 +1251,7 @@
    "wow": "That is why craters are round, no matter what angle the rock comes from."
   },
   {
-   "id": "c79",
+   "id": "where-did-the-moon-come-from",
    "topic": 5,
    "type": "fact",
    "title": "Where Did the Moon Come From?",
@@ -1265,7 +1265,7 @@
    "text": "The best idea: about 4.5 billion years ago, an object the size of Mars smashed into the young Earth. The crash threw rock into a ring around Earth, and the ring clumped together to make the Moon."
   },
   {
-   "id": "c80",
+   "id": "the-moon-is-darker-than-you-think",
    "topic": 5,
    "type": "fact",
    "title": "The Moon Is Darker Than You Think",
@@ -1279,7 +1279,7 @@
    "text": "In this photo from a spacecraft, the Moon passes in front of Earth. Look how dark it is! The Moon's surface reflects much less light than Earth with its white clouds. It only looks bright to us in the night sky."
   },
   {
-   "id": "c81",
+   "id": "speedy-mercury",
    "topic": 5,
    "type": "fact",
    "title": "Speedy Mercury",
@@ -1294,7 +1294,7 @@
    "wow": "The sunlit side can reach 430 °C."
   },
   {
-   "id": "c82",
+   "id": "mercury-s-giant-metal-heart",
    "topic": 5,
    "type": "fact",
    "title": "Mercury's Giant Metal Heart",
@@ -1308,7 +1308,7 @@
    "text": "Mercury is small, but its metal core is huge, about as big as our whole Moon. Scientists think giant crashes long ago knocked away much of its rocky outside."
   },
   {
-   "id": "c83",
+   "id": "venus-the-cloud-wrapped-planet",
    "topic": 6,
    "type": "fact",
    "title": "Venus: The Cloud-Wrapped Planet",
@@ -1322,7 +1322,7 @@
    "text": "Venus is almost the same size as Earth, but thick clouds hide its surface completely. The clouds are not water. They are made of drops of acid!"
   },
   {
-   "id": "c84",
+   "id": "hotter-than-an-oven",
    "topic": 6,
    "type": "fact",
    "title": "Hotter Than an Oven",
@@ -1336,7 +1336,7 @@
    "text": "The surface of Venus is about 460 °C, hot enough to melt lead. Its thick air traps the Sun's heat and presses down 90 times harder than Earth's air. Robot landers called Venera took photos of the orange, rocky ground."
   },
   {
-   "id": "c85",
+   "id": "seeing-through-the-clouds",
    "topic": 6,
    "type": "fact",
    "title": "Seeing Through the Clouds",
@@ -1350,7 +1350,7 @@
    "text": "How do we map a planet hidden by clouds? With radar! Spacecraft bounce radio waves off the ground of Venus. The maps show volcanoes, mountains, and wide lava plains."
   },
   {
-   "id": "c86",
+   "id": "a-backward-planet",
    "topic": 6,
    "type": "fact",
    "title": "A Backward Planet",
@@ -1365,7 +1365,7 @@
    "wow": "One spin of Venus takes longer than its whole trip around the Sun."
   },
   {
-   "id": "c87",
+   "id": "why-is-mars-red",
    "topic": 6,
    "type": "fact",
    "title": "Why Is Mars Red?",
@@ -1379,7 +1379,7 @@
    "text": "Mars is coated in fine red dust. The soil has iron in it, joined with oxygen. That is what makes the Red Planet red."
   },
   {
-   "id": "c88",
+   "id": "the-biggest-volcano",
    "topic": 6,
    "type": "fact",
    "title": "The Biggest Volcano",
@@ -1393,7 +1393,7 @@
    "text": "Olympus Mons on Mars is the largest volcano we know of in the solar system. It is three times higher than the tallest mountain on Earth, and its base would cover the whole state of Missouri."
   },
   {
-   "id": "c89",
+   "id": "a-canyon-as-wide-as-a-continent",
    "topic": 6,
    "type": "fact",
    "title": "A Canyon as Wide as a Continent",
@@ -1407,7 +1407,7 @@
    "text": "Valles Marineris on Mars is a system of canyons about 3,000 kilometers long and 8 kilometers deep. Earth's Grand Canyon would fit inside one of its side branches."
   },
   {
-   "id": "c90",
+   "id": "rivers-that-dried-up",
    "topic": 6,
    "type": "fact",
    "title": "Rivers That Dried Up",
@@ -1421,7 +1421,7 @@
    "text": "Mars has dry riverbeds and channels carved by flowing water. Billions of years ago Mars was warmer and wetter. Today most of its water is frozen in the ground and at the poles."
   },
   {
-   "id": "c91",
+   "id": "ice-caps-on-mars",
    "topic": 6,
    "type": "fact",
    "title": "Ice Caps on Mars",
@@ -1435,7 +1435,7 @@
    "text": "Mars has white caps at its poles, like Earth. They are made of water ice plus frozen carbon dioxide, also called dry ice. They grow in winter and shrink in summer."
   },
   {
-   "id": "c92",
+   "id": "dust-devils",
    "topic": 6,
    "type": "fact",
    "title": "Dust Devils",
@@ -1449,7 +1449,7 @@
    "text": "Little whirlwinds spin across Mars and scribble dark tracks on the ground. Sometimes dust storms grow so big they cover the entire planet."
   },
   {
-   "id": "c93",
+   "id": "the-face-on-mars",
    "topic": 6,
    "type": "fact",
    "title": "The \"Face\" on Mars",
@@ -1463,7 +1463,7 @@
    "text": "In 1976 a photo showed a hill that looked like a face. Sharper pictures later showed it is just an ordinary hill. Our brains love to see faces in shadows!"
   },
   {
-   "id": "c94",
+   "id": "canals-that-never-were",
    "topic": 6,
    "type": "fact",
    "title": "Canals That Never Were",
@@ -1477,7 +1477,7 @@
    "text": "More than 100 years ago, Percival Lowell thought he saw canals on Mars built by Martians. It was an optical illusion. When the first spacecraft flew past in 1965, its photos showed craters, not canals."
   },
   {
-   "id": "c95",
+   "id": "flying-on-another-world",
    "topic": 6,
    "type": "fact",
    "title": "Flying on Another World",
@@ -1491,7 +1491,7 @@
    "text": "A little helicopter named Ingenuity has flown on Mars! It works like a flying scout for a rover on the ground. The air on Mars is very thin, less than 1% of Earth's."
   },
   {
-   "id": "c96",
+   "id": "free-samples-from-mars",
    "topic": 6,
    "type": "fact",
    "title": "Free Samples from Mars",
@@ -1505,7 +1505,7 @@
    "text": "Big impacts on Mars can blast rocks into space. After millions of years, a few land on Earth as meteorites. Scientists can study pieces of Mars without leaving home!"
   },
   {
-   "id": "c97",
+   "id": "jupiter-king-of-the-planets",
    "topic": 7,
    "type": "fact",
    "title": "Jupiter, King of the Planets",
@@ -1519,7 +1519,7 @@
    "text": "Jupiter is the biggest planet. It is heavier than all the other planets put together, and more than 1,000 Earths could fit inside it. A day there lasts only about 10 hours!"
   },
   {
-   "id": "c98",
+   "id": "a-storm-bigger-than-earth",
    "topic": 7,
    "type": "fact",
    "title": "A Storm Bigger Than Earth",
@@ -1533,7 +1533,7 @@
    "text": "Jupiter's Great Red Spot is a giant spinning storm. People have watched it through telescopes for more than 300 years, and it is still going. It is wider than our whole planet."
   },
   {
-   "id": "c99",
+   "id": "no-ground-to-stand-on",
    "topic": 7,
    "type": "fact",
    "title": "No Ground to Stand On",
@@ -1547,7 +1547,7 @@
    "text": "The giant planets have no solid surface. If you dropped in, you would sink through thicker and thicker gas until it squeezed into liquid. Deep inside Jupiter, hydrogen is crushed so hard it acts like metal."
   },
   {
-   "id": "c100",
+   "id": "diving-into-jupiter",
    "topic": 7,
    "type": "fact",
    "title": "Diving into Jupiter",
@@ -1561,7 +1561,7 @@
    "text": "In 1995 a probe from the Galileo spacecraft parachuted into Jupiter's clouds. It sent back data for about an hour. Then its parachute melted, and the probe was vaporized by the heat."
   },
   {
-   "id": "c101",
+   "id": "saturn-could-float",
    "topic": 7,
    "type": "fact",
    "title": "Saturn Could Float",
@@ -1575,7 +1575,7 @@
    "text": "Saturn is the second-biggest planet, but it is very light for its size. It is less dense than water. If you had a bathtub big enough, Saturn would float in it!"
   },
   {
-   "id": "c102",
+   "id": "saturn-s-six-sided-storm",
    "topic": 7,
    "type": "fact",
    "title": "Saturn's Six-Sided Storm",
@@ -1589,7 +1589,7 @@
    "text": "At Saturn's north pole, the clouds form a giant hexagon, a shape with six sides. Each side is longer than Earth is wide. Nobody is completely sure why it forms."
   },
   {
-   "id": "c103",
+   "id": "earth-from-saturn",
    "topic": 7,
    "type": "fact",
    "title": "Earth from Saturn",
@@ -1603,7 +1603,7 @@
    "text": "The Cassini spacecraft took this photo at Saturn in 2013. That tiny dot below the rings is Earth, 1.4 billion kilometers away. Everyone you know is on that dot!"
   },
   {
-   "id": "c104",
+   "id": "the-sideways-planet",
    "topic": 7,
    "type": "fact",
    "title": "The Sideways Planet",
@@ -1617,7 +1617,7 @@
    "text": "Uranus is tipped over on its side. It rolls around the Sun like a ball instead of spinning like a top. Each season there lasts about 21 Earth years."
   },
   {
-   "id": "c105",
+   "id": "windy-neptune",
    "topic": 7,
    "type": "fact",
    "title": "Windy Neptune",
@@ -1631,7 +1631,7 @@
    "text": "Neptune is the farthest planet from the Sun. Its winds reach 2,100 kilometers per hour, even faster than the fastest winds on Saturn. Its pale blue color comes from sunlight scattering in its air, like Earth's blue sky."
   },
   {
-   "id": "c106",
+   "id": "jupiter-s-stripes",
    "topic": 7,
    "type": "fact",
    "title": "Jupiter's Stripes",
@@ -1645,7 +1645,7 @@
    "text": "Jupiter's stripes are bands of clouds blowing in opposite directions. The light bands and dark bands are clouds at different heights, made of different frozen chemicals."
   },
   {
-   "id": "c107",
+   "id": "gas-giants-vs-ice-giants",
    "topic": 7,
    "type": "vs",
    "title": "Gas Giants vs. Ice Giants",
@@ -1669,7 +1669,7 @@
    "sum": "All four are giants, but they are made of different things."
   },
   {
-   "id": "c108",
+   "id": "so-many-moons",
    "topic": 8,
    "type": "fact",
    "title": "So Many Moons",
@@ -1683,7 +1683,7 @@
    "text": "Earth has one moon, but Jupiter has 79 known moons and Saturn has at least 82! Some moons are tiny captured rocks. Others are whole worlds with volcanoes, oceans, or thick air."
   },
   {
-   "id": "c109",
+   "id": "io-the-volcano-moon",
    "topic": 8,
    "type": "fact",
    "title": "Io: The Volcano Moon",
@@ -1697,7 +1697,7 @@
    "text": "Jupiter's moon Io has more active volcanoes than any other world we know. Jupiter's strong gravity squeezes and stretches Io, which heats its insides until it erupts."
   },
   {
-   "id": "c110",
+   "id": "europa-s-hidden-ocean",
    "topic": 8,
    "type": "fact",
    "title": "Europa's Hidden Ocean",
@@ -1712,7 +1712,7 @@
    "wow": "Besides Earth, Europa may be the only place in the solar system with really large amounts of liquid water."
   },
   {
-   "id": "c111",
+   "id": "the-biggest-moon",
    "topic": 8,
    "type": "fact",
    "title": "The Biggest Moon",
@@ -1726,7 +1726,7 @@
    "text": "Jupiter's moon Ganymede is the largest moon in the solar system. It is even bigger than the planet Mercury!"
   },
   {
-   "id": "c112",
+   "id": "titan-s-lakes",
    "topic": 8,
    "type": "fact",
    "title": "Titan's Lakes",
@@ -1741,7 +1741,7 @@
    "wow": "Besides Earth, Titan is the only world we know with lakes on its surface."
   },
   {
-   "id": "c113",
+   "id": "the-fountains-of-enceladus",
    "topic": 8,
    "type": "fact",
    "title": "The Fountains of Enceladus",
@@ -1755,7 +1755,7 @@
    "text": "Saturn's little moon Enceladus shoots jets of water vapor and ice into space from cracks near its south pole. That means there is liquid water hiding under its icy shell."
   },
   {
-   "id": "c114",
+   "id": "triton-the-backward-moon",
    "topic": 8,
    "type": "fact",
    "title": "Triton, the Backward Moon",
@@ -1769,7 +1769,7 @@
    "text": "Neptune's big moon Triton circles its planet backward. It was probably captured long ago. Even though it is incredibly cold, it has geysers that shoot dark plumes high above the ice."
   },
   {
-   "id": "c115",
+   "id": "what-are-saturn-s-rings",
    "topic": 8,
    "type": "fact",
    "title": "What Are Saturn's Rings?",
@@ -1784,7 +1784,7 @@
    "wow": "The main rings are 70,000 kilometers wide, but only about 20 meters thick."
   },
   {
-   "id": "c116",
+   "id": "rings-everywhere",
    "topic": 8,
    "type": "fact",
    "title": "Rings Everywhere",
@@ -1798,7 +1798,7 @@
    "text": "Saturn is not the only planet with rings. Jupiter, Uranus, and Neptune have them too. Theirs are thin and dark, so they are much harder to see."
   },
   {
-   "id": "c117",
+   "id": "shepherd-moons",
    "topic": 8,
    "type": "fact",
    "title": "Shepherd Moons",
@@ -1812,7 +1812,7 @@
    "text": "Some of Saturn's rings are kept neat by small moons that circle beside them. Their gravity herds the ring pieces like sheepdogs herding sheep."
   },
   {
-   "id": "c118",
+   "id": "pluto-up-close",
    "topic": 8,
    "type": "fact",
    "title": "Pluto Up Close",
@@ -1826,7 +1826,7 @@
    "text": "In 2015 the New Horizons spacecraft flew past Pluto after a trip of more than nine years. It found mountains of ice and a huge, bright plain of frozen nitrogen called the Sputnik Plains."
   },
   {
-   "id": "c119",
+   "id": "finding-pluto",
    "topic": 8,
    "type": "fact",
    "title": "Finding Pluto",
@@ -1841,7 +1841,7 @@
    "wow": "Pluto is named for the Roman god of the underworld, who lived in faraway darkness, just like the planet."
   },
   {
-   "id": "c120",
+   "id": "pluto-s-partner",
    "topic": 8,
    "type": "fact",
    "title": "Pluto's Partner",
@@ -1855,7 +1855,7 @@
    "text": "Pluto's biggest moon, Charon, is about half as wide as Pluto itself. The two circle each other like dancers, always keeping the same faces toward one another."
   },
   {
-   "id": "c121",
+   "id": "the-asteroid-belt",
    "topic": 9,
    "type": "fact",
    "title": "The Asteroid Belt",
@@ -1870,7 +1870,7 @@
    "wow": "Asteroids in the belt are usually several million kilometers apart."
   },
   {
-   "id": "c122",
+   "id": "ceres-and-vesta",
    "topic": 9,
    "type": "fact",
    "title": "Ceres and Vesta",
@@ -1884,7 +1884,7 @@
    "text": "Ceres is the biggest object in the asteroid belt, about 940 kilometers wide. It is round, so it also counts as a dwarf planet. The Dawn spacecraft visited both Vesta and Ceres."
   },
   {
-   "id": "c123",
+   "id": "an-asteroid-with-a-moon",
    "topic": 9,
    "type": "fact",
    "title": "An Asteroid with a Moon",
@@ -1898,7 +1898,7 @@
    "text": "In 1993 the Galileo spacecraft flew past the asteroid Ida and found a surprise: a tiny moon of its own, named Dactyl. Since then, many more asteroids with moons have been found."
   },
   {
-   "id": "c124",
+   "id": "a-flying-pile-of-rubble",
    "topic": 9,
    "type": "fact",
    "title": "A Flying Pile of Rubble",
@@ -1912,7 +1912,7 @@
    "text": "The asteroid Itokawa is not one solid rock. It is a heap of boulders and rocks held together by weak gravity. A Japanese spacecraft called Hayabusa picked up a few of its grains and brought them back to Earth."
   },
   {
-   "id": "c125",
+   "id": "anatomy-of-a-comet",
    "topic": 9,
    "type": "fact",
    "title": "Anatomy of a Comet",
@@ -1927,7 +1927,7 @@
    "wow": "Comets are often called \"dirty snowballs.\""
   },
   {
-   "id": "c126",
+   "id": "which-way-does-the-tail-point",
    "topic": 9,
    "type": "fact",
    "title": "Which Way Does the Tail Point?",
@@ -1941,7 +1941,7 @@
    "text": "A comet's tail does not trail behind it like smoke from a train. The Sun's light and wind push it, so the tail always points away from the Sun."
   },
   {
-   "id": "c127",
+   "id": "halley-s-comet",
    "topic": 9,
    "type": "fact",
    "title": "Halley's Comet",
@@ -1956,7 +1956,7 @@
    "wow": "Its next visit will be in 2061. How old will you be?"
   },
   {
-   "id": "c128",
+   "id": "landing-on-a-comet",
    "topic": 9,
    "type": "fact",
    "title": "Landing on a Comet",
@@ -1970,7 +1970,7 @@
    "text": "The Rosetta spacecraft traveled alongside a comet called 67P for two years. In 2014 it dropped a small lander onto the surface. The comet has a strange shape: two lumps joined by a thin neck!"
   },
   {
-   "id": "c129",
+   "id": "where-comets-come-from",
    "topic": 9,
    "type": "fact",
    "title": "Where Comets Come From",
@@ -1984,7 +1984,7 @@
    "text": "Far beyond the planets there is a giant cloud of about a trillion icy bodies, called the Oort cloud. Astronomer Jan Oort worked out that it must be there. Sometimes one falls inward and becomes a comet."
   },
   {
-   "id": "c130",
+   "id": "could-one-hit-us",
    "topic": 9,
    "type": "fact",
    "title": "Could One Hit Us?",
@@ -1998,7 +1998,7 @@
    "text": "Small space rocks hit Earth all the time and burn up. Big ones are very rare. Astronomers search the sky for them and have already found almost all the really big ones near Earth. None of the ones found is heading our way."
   },
   {
-   "id": "c131",
+   "id": "shooting-stars-are-not-stars",
    "topic": 9,
    "type": "fact",
    "title": "Shooting Stars Are Not Stars",
@@ -2013,7 +2013,7 @@
    "wow": "The Perseid shower comes every August."
   },
   {
-   "id": "c132",
+   "id": "rocks-from-space",
    "topic": 9,
    "type": "fact",
    "title": "Rocks from Space",
@@ -2027,7 +2027,7 @@
    "text": "A meteorite is a space rock that lands on the ground. There are three main kinds: stony, iron, and a mix of both. Most are leftovers from when the solar system formed."
   },
   {
-   "id": "c133",
+   "id": "hunting-meteorites-on-ice",
    "topic": 9,
    "type": "fact",
    "title": "Hunting Meteorites on Ice",
@@ -2041,7 +2041,7 @@
    "text": "One of the best places to find meteorites is Antarctica. Dark rocks are easy to spot on white ice. Scientists have collected more than ten thousand of them there."
   },
   {
-   "id": "c134",
+   "id": "a-meteorite-full-of-surprises",
    "topic": 9,
    "type": "fact",
    "title": "A Meteorite Full of Surprises",
@@ -2055,7 +2055,7 @@
    "text": "The Murchison meteorite fell in Australia in 1969. Inside it, scientists found amino acids, which are building blocks of life. So some of life's ingredients form in space!"
   },
   {
-   "id": "c135",
+   "id": "a-baby-solar-system",
    "topic": 9,
    "type": "fact",
    "title": "A Baby Solar System",
@@ -2069,7 +2069,7 @@
    "text": "This is a real picture of a young star called HL Tau with a disk of dust around it. The dark rings are probably gaps cleared by newborn planets. Our solar system once looked like this."
   },
   {
-   "id": "c136",
+   "id": "asteroid-vs-comet",
    "topic": 9,
    "type": "vs",
    "title": "Asteroid vs. Comet",
@@ -2093,7 +2093,7 @@
    "sum": "Asteroids are rocky. Comets are icy and grow tails."
   },
   {
-   "id": "c137",
+   "id": "meteor-vs-meteorite",
    "topic": 9,
    "type": "vs",
    "title": "Meteor vs. Meteorite",
@@ -2117,7 +2117,7 @@
    "sum": "A meteor burns up in the sky. A meteorite lands on the ground."
   },
   {
-   "id": "c138",
+   "id": "how-big-is-the-sun",
    "topic": 10,
    "type": "fact",
    "title": "How Big Is the Sun?",
@@ -2132,7 +2132,7 @@
    "wow": "The Sun holds 99.8% of all the mass in the solar system."
   },
   {
-   "id": "c139",
+   "id": "layers-of-the-sun",
    "topic": 10,
    "type": "fact",
    "title": "Layers of the Sun",
@@ -2146,7 +2146,7 @@
    "text": "The Sun has no solid surface. It is a ball of hot gas with layers: a core where energy is made, zones that carry the energy out, the glowing \"surface\" we see, and a thin outer atmosphere."
   },
   {
-   "id": "c140",
+   "id": "the-bubbling-surface",
    "topic": 10,
    "type": "fact",
    "title": "The Bubbling Surface",
@@ -2160,7 +2160,7 @@
    "text": "Up close, the Sun's surface looks like a pot of boiling soup. Hot gas rises in the bright middle of each cell and sinks at the dark edges. Each cell is 700 to 1,000 kilometers wide, about as wide as Texas."
   },
   {
-   "id": "c141",
+   "id": "sunspots",
    "topic": 10,
    "type": "fact",
    "title": "Sunspots",
@@ -2174,7 +2174,7 @@
    "text": "Sunspots are darker patches on the Sun. They are not really dark, just cooler than the gas around them. Many sunspots are bigger than Earth."
   },
   {
-   "id": "c142",
+   "id": "the-sun-s-11-year-beat",
    "topic": 10,
    "type": "fact",
    "title": "The Sun's 11-Year Beat",
@@ -2188,7 +2188,7 @@
    "text": "The number of sunspots rises and falls about every 11 years. When there are lots of spots, the Sun is more active, with more storms and flares."
   },
   {
-   "id": "c143",
+   "id": "loops-of-fire",
    "topic": 10,
    "type": "fact",
    "title": "Loops of Fire",
@@ -2202,7 +2202,7 @@
    "text": "Prominences are giant loops of glowing gas that rise above the Sun's edge. They usually start near sunspots. Some reach more than a million kilometers high. Earth would be completely lost inside one!"
   },
   {
-   "id": "c144",
+   "id": "storms-from-the-sun",
    "topic": 10,
    "type": "fact",
    "title": "Storms from the Sun",
@@ -2216,7 +2216,7 @@
    "text": "Sometimes the Sun blasts out a huge cloud of hot gas called a coronal mass ejection. If one reaches Earth, it can disturb satellites, radios, and even power lines."
   },
   {
-   "id": "c145",
+   "id": "northern-and-southern-lights",
    "topic": 10,
    "type": "fact",
    "title": "Northern and Southern Lights",
@@ -2230,7 +2230,7 @@
    "text": "The Sun sends out a steady stream of tiny particles. When they hit the air near Earth's poles, the sky glows with colorful curtains of light. These are auroras."
   },
   {
-   "id": "c146",
+   "id": "the-corona-mystery",
    "topic": 10,
    "type": "fact",
    "title": "The Corona Mystery",
@@ -2244,7 +2244,7 @@
    "text": "The Sun's surface is about 5,500 °C. But its thin outer atmosphere, the corona, is millions of degrees! Scientists are still working out exactly how it gets so hot."
   },
   {
-   "id": "c147",
+   "id": "she-found-what-stars-are-made-of",
    "topic": 10,
    "type": "fact",
    "title": "She Found What Stars Are Made Of",
@@ -2258,7 +2258,7 @@
    "text": "In 1925 a young astronomer named Cecilia Payne discovered that the Sun and stars are made mostly of hydrogen and helium. The idea was so surprising that she was talked into thinking she must be wrong. Three years later, other studies proved she was right."
   },
   {
-   "id": "c148",
+   "id": "how-the-sun-shines",
    "topic": 10,
    "type": "fact",
    "title": "How the Sun Shines",
@@ -2273,7 +2273,7 @@
    "wow": "Every second, the Sun turns about 4 million tons of matter into energy."
   },
   {
-   "id": "c149",
+   "id": "light-s-long-trip-out",
    "topic": 10,
    "type": "fact",
    "title": "Light's Long Trip Out",
@@ -2287,7 +2287,7 @@
    "text": "Light made in the Sun's core cannot fly straight out. It bumps into atoms and zigzags for more than 100,000 years before reaching the surface. Then it takes just 8 minutes to reach Earth!"
   },
   {
-   "id": "c150",
+   "id": "a-giant-balancing-act",
    "topic": 10,
    "type": "fact",
    "title": "A Giant Balancing Act",
@@ -2301,7 +2301,7 @@
    "text": "Gravity tries to squeeze the Sun smaller. Hot gas pushes back outward. The two are perfectly balanced, so the Sun stays the same size for billions of years."
   },
   {
-   "id": "c151",
+   "id": "ghost-particles",
    "topic": 10,
    "type": "fact",
    "title": "Ghost Particles",
@@ -2316,7 +2316,7 @@
    "wow": "Every second, 35 million billion of them pass through each square meter of Earth, and through you too. You feel nothing."
   },
   {
-   "id": "c152",
+   "id": "the-sun-rings-like-a-bell",
    "topic": 10,
    "type": "fact",
    "title": "The Sun Rings Like a Bell",
@@ -2330,7 +2330,7 @@
    "text": "The Sun's surface gently moves up and down as sound waves bounce around inside it. By studying these wiggles, scientists can \"see\" inside the Sun, the way doctors use ultrasound."
   },
   {
-   "id": "c153",
+   "id": "how-long-will-the-sun-last",
    "topic": 10,
    "type": "fact",
    "title": "How Long Will the Sun Last?",
@@ -2344,7 +2344,7 @@
    "text": "The Sun is about 4.5 billion years old. It has enough hydrogen fuel to keep shining for billions of years more. It is about halfway through this long, steady part of its life."
   },
   {
-   "id": "c154",
+   "id": "stars-come-in-colors",
    "topic": 11,
    "type": "fact",
    "title": "Stars Come in Colors",
@@ -2358,7 +2358,7 @@
    "text": "Look closely and you will see that stars are not all white. Blue stars are the hottest. Yellow stars like the Sun are in the middle. Red stars are the coolest."
   },
   {
-   "id": "c155",
+   "id": "the-star-alphabet",
    "topic": 11,
    "type": "fact",
    "title": "The Star Alphabet",
@@ -2373,7 +2373,7 @@
    "wow": "A silly sentence helps you remember: \"Oh Be A Fine Guy/Girl, Kiss Me!\""
   },
   {
-   "id": "c156",
+   "id": "the-woman-who-sorted-the-stars",
    "topic": 11,
    "type": "fact",
    "title": "The Woman Who Sorted the Stars",
@@ -2387,7 +2387,7 @@
    "text": "Annie Jump Cannon created the star alphabet we still use. She sorted hundreds of thousands of stars by hand, sometimes three stars a minute!"
   },
   {
-   "id": "c157",
+   "id": "the-big-dipper-is-changing",
    "topic": 11,
    "type": "fact",
    "title": "The Big Dipper Is Changing",
@@ -2401,7 +2401,7 @@
    "text": "Stars look fixed, but they are all moving through space. Their positions change so slowly that we do not notice in a whole lifetime. In 100,000 years the Big Dipper will have a different shape."
   },
   {
-   "id": "c158",
+   "id": "our-nearest-star-neighbors",
    "topic": 11,
    "type": "fact",
    "title": "Our Nearest Star Neighbors",
@@ -2415,7 +2415,7 @@
    "text": "The closest star to the Sun is Proxima Centauri, about 4.2 light-years away. Most nearby stars are small, dim, red stars that we cannot see without a telescope."
   },
   {
-   "id": "c159",
+   "id": "stars-with-partners",
    "topic": 11,
    "type": "fact",
    "title": "Stars with Partners",
@@ -2429,7 +2429,7 @@
    "text": "About half of all stars have a partner. Two stars that circle each other are called a binary star. By watching them, astronomers can weigh the stars."
   },
   {
-   "id": "c160",
+   "id": "the-family-portrait-of-stars",
    "topic": 11,
    "type": "fact",
    "title": "The Family Portrait of Stars",
@@ -2443,7 +2443,7 @@
    "text": "The H-R diagram is a chart of stars by temperature and brightness. About 90% of stars fall along one band called the main sequence. Giants sit above it and white dwarfs below."
   },
   {
-   "id": "c161",
+   "id": "giants-and-dwarfs",
    "topic": 11,
    "type": "fact",
    "title": "Giants and Dwarfs",
@@ -2457,7 +2457,7 @@
    "text": "Stars come in wildly different sizes. Some supergiants are so big that, if one sat where the Sun is, it would reach out past Mars. White dwarfs are only about as big as Earth."
   },
   {
-   "id": "c162",
+   "id": "the-thumb-trick",
    "topic": 11,
    "type": "fact",
    "title": "The Thumb Trick",
@@ -2471,7 +2471,7 @@
    "text": "Hold up your thumb and look with one eye, then the other. Your thumb seems to jump! Nearby stars do the same when Earth moves around the Sun. Measuring the jump tells us their distance. It is called parallax."
   },
   {
-   "id": "c163",
+   "id": "the-star-ruler",
    "topic": 11,
    "type": "fact",
    "title": "The Star Ruler",
@@ -2485,7 +2485,7 @@
    "text": "Henrietta Leavitt studied stars that brighten and dim in a steady rhythm. She found that the slower the rhythm, the brighter the star truly is. Her discovery lets astronomers measure distances to other galaxies."
   },
   {
-   "id": "c164",
+   "id": "a-ball-of-stars",
    "topic": 11,
    "type": "fact",
    "title": "A Ball of Stars",
@@ -2499,7 +2499,7 @@
    "text": "A globular cluster is a tight ball of hundreds of thousands of very old stars, all held together by gravity. About 150 of them circle our galaxy."
   },
   {
-   "id": "c165",
+   "id": "space-is-not-empty",
    "topic": 11,
    "type": "fact",
    "title": "Space Is Not Empty",
@@ -2513,7 +2513,7 @@
    "text": "The space between stars holds thin gas and tiny grains of dust. It is emptier than the best vacuum we can make on Earth. But space is so huge that it adds up to enough to build new stars."
   },
   {
-   "id": "c166",
+   "id": "a-hole-in-the-sky",
    "topic": 11,
    "type": "fact",
    "title": "A Hole in the Sky?",
@@ -2527,7 +2527,7 @@
    "text": "This looks like a hole with no stars, but it is not. It is a dark cloud of dust blocking the light of the stars behind it. Clouds like this are where new stars are born."
   },
   {
-   "id": "c167",
+   "id": "the-horsehead-nebula",
    "topic": 11,
    "type": "fact",
    "title": "The Horsehead Nebula",
@@ -2541,7 +2541,7 @@
    "text": "This famous dark cloud in Orion is shaped like a horse's head. In normal light it is a dark shadow. In infrared light, the dark dust glows brightly, because nearby stars warm it up."
   },
   {
-   "id": "c168",
+   "id": "why-this-nebula-is-blue",
    "topic": 11,
    "type": "fact",
    "title": "Why This Nebula Is Blue",
@@ -2555,7 +2555,7 @@
    "text": "The dust around the Pleiades star cluster glows blue. Tiny dust grains bounce blue light around more than red light. It is the same reason our sky is blue!"
   },
   {
-   "id": "c169",
+   "id": "the-great-space-recycling",
    "topic": 11,
    "type": "fact",
    "title": "The Great Space Recycling",
@@ -2569,7 +2569,7 @@
    "text": "When stars die, they blow gas and dust back into space. That material mixes into clouds and is used to make new stars and planets. The atoms in you have been recycled through stars!"
   },
   {
-   "id": "c170",
+   "id": "how-bright-it-looks-vs-how-bright-it-is",
    "topic": 11,
    "type": "vs",
    "title": "How Bright It Looks vs. How Bright It Is",
@@ -2593,7 +2593,7 @@
    "sum": "A flashlight in your face can look brighter than a lighthouse far away."
   },
   {
-   "id": "c171",
+   "id": "star-vs-brown-dwarf-vs-planet",
    "topic": 11,
    "type": "vs",
    "title": "Star vs. Brown Dwarf vs. Planet",
@@ -2617,7 +2617,7 @@
    "sum": "Stars shine by fusion, brown dwarfs almost made it, and planets never tried."
   },
   {
-   "id": "c172",
+   "id": "open-cluster-vs-globular-cluster",
    "topic": 11,
    "type": "vs",
    "title": "Open Cluster vs. Globular Cluster",
@@ -2641,7 +2641,7 @@
    "sum": "Open clusters are young and loose. Globular clusters are old and crowded."
   },
   {
-   "id": "c173",
+   "id": "pillars-of-gas-and-dust",
    "topic": 12,
    "type": "fact",
    "title": "Pillars of Gas and Dust",
@@ -2655,7 +2655,7 @@
    "text": "These are towers of cold gas and dust in the Eagle Nebula. The tallest is about 1 light-year long. Hidden inside their tips, new stars are forming. Light from nearby hot stars is slowly wearing the pillars away."
   },
   {
-   "id": "c174",
+   "id": "how-a-star-is-born",
    "topic": 12,
    "type": "fact",
    "title": "How a Star Is Born",
@@ -2669,7 +2669,7 @@
    "text": "A star starts as a clump in a cold, dark cloud. Gravity pulls the clump tighter and tighter, and it heats up. When the center reaches about 10 million degrees, fusion switches on. A star is born!"
   },
   {
-   "id": "c175",
+   "id": "baby-stars-blow-jets",
    "topic": 12,
    "type": "fact",
    "title": "Baby Stars Blow Jets",
@@ -2683,7 +2683,7 @@
    "text": "A baby star, called a protostar, shoots out two narrow jets of gas in opposite directions. The jets can stretch a light-year or more and light up the clouds they hit."
   },
   {
-   "id": "c176",
+   "id": "the-orion-nursery",
    "topic": 12,
    "type": "fact",
    "title": "The Orion Nursery",
@@ -2697,7 +2697,7 @@
    "text": "The Orion Nebula is one of the best-studied star nurseries. It is about 1,500 light-years away, and about 2,200 young stars are found there. It sits about halfway down the sword that hangs from Orion's belt."
   },
   {
-   "id": "c177",
+   "id": "disks-that-build-planets",
    "topic": 12,
    "type": "fact",
    "title": "Disks That Build Planets",
@@ -2711,7 +2711,7 @@
    "text": "Many newborn stars are surrounded by a flat, spinning disk of gas and dust. Inside the disk, dust sticks together into pebbles, then rocks, then whole planets."
   },
   {
-   "id": "c178",
+   "id": "finding-planets-by-their-tug",
    "topic": 12,
    "type": "fact",
    "title": "Finding Planets by Their Tug",
@@ -2725,7 +2725,7 @@
    "text": "A planet's gravity makes its star wobble a tiny bit. Astronomers can detect that wobble in the star's light. In 1995 this trick found the first planet around a Sun-like star."
   },
   {
-   "id": "c179",
+   "id": "finding-planets-by-their-shadow",
    "topic": 12,
    "type": "fact",
    "title": "Finding Planets by Their Shadow",
@@ -2739,7 +2739,7 @@
    "text": "When a planet passes in front of its star, the star dims just a little. The Kepler space telescope watched over 150,000 stars for these tiny dips and found thousands of planets."
   },
   {
-   "id": "c180",
+   "id": "hot-jupiters",
    "topic": 12,
    "type": "fact",
    "title": "Hot Jupiters",
@@ -2753,7 +2753,7 @@
    "text": "Some giant planets orbit amazingly close to their stars and are baked to over 1,000 degrees. A \"year\" on a hot Jupiter can last just a few days. Nobody expected planets like that!"
   },
   {
-   "id": "c181",
+   "id": "a-photo-of-other-worlds",
    "topic": 12,
    "type": "fact",
    "title": "A Photo of Other Worlds",
@@ -2767,7 +2767,7 @@
    "text": "Taking a picture of a planet around another star is very hard, because the star is so bright. Here astronomers used clever tricks to take away the star's light and caught four giant planets circling the star HR 8799."
   },
   {
-   "id": "c182",
+   "id": "planets-everywhere",
    "topic": 12,
    "type": "fact",
    "title": "Planets Everywhere",
@@ -2781,7 +2781,7 @@
    "text": "Astronomers have found about 5,000 planets around other stars, and they keep finding more. It looks like most stars have planets. Many are small and rocky like Earth."
   },
   {
-   "id": "c183",
+   "id": "when-a-star-runs-low-on-fuel",
    "topic": 12,
    "type": "fact",
    "title": "When a Star Runs Low on Fuel",
@@ -2796,7 +2796,7 @@
    "wow": "Billions of years from now, the Sun will do this too."
   },
   {
-   "id": "c184",
+   "id": "betelgeuse-the-red-supergiant",
    "topic": 12,
    "type": "fact",
    "title": "Betelgeuse, the Red Supergiant",
@@ -2810,7 +2810,7 @@
    "text": "Betelgeuse is the bright red star at the armpit of Orion, the hunter. It is so enormous that if it sat where the Sun is, it would swallow Mercury, Venus, Earth, and Mars. It is only 10 million years old, but it is already near the end of its life!"
   },
   {
-   "id": "c185",
+   "id": "live-fast-die-young",
    "topic": 12,
    "type": "fact",
    "title": "Live Fast, Die Young",
@@ -2824,7 +2824,7 @@
    "text": "Big stars burn their fuel much faster than small ones. The Sun will last about 10 billion years. A star 16 times heavier lasts only about 10 million years. Small red stars can last 200 billion years. That is longer than the universe has existed so far!"
   },
   {
-   "id": "c186",
+   "id": "planetary-nebulae",
    "topic": 12,
    "type": "fact",
    "title": "Planetary Nebulae",
@@ -2839,7 +2839,7 @@
    "wow": "They got the name because they looked round like planets in old telescopes."
   },
   {
-   "id": "c187",
+   "id": "a-monster-star",
    "topic": 12,
    "type": "fact",
    "title": "A Monster Star",
@@ -2853,7 +2853,7 @@
    "text": "Eta Carinae is one of the heaviest stars we know, at least 100 times the mass of the Sun. It has thrown off these two giant clouds of gas. In 1843 it had the biggest outburst any star is known to have survived. It shines 4 million times brighter than the Sun."
   },
   {
-   "id": "c188",
+   "id": "the-life-cycle-of-stars",
    "topic": 12,
    "type": "fact",
    "title": "The Life Cycle of Stars",
@@ -2867,7 +2867,7 @@
    "text": "Stars are born in clouds, shine for a long time, and then die. Small stars fade away gently. Big stars explode. The gas they give back to space helps make the next generation of stars."
   },
   {
-   "id": "c189",
+   "id": "white-dwarfs",
    "topic": 13,
    "type": "fact",
    "title": "White Dwarfs",
@@ -2882,7 +2882,7 @@
    "wow": "One teaspoon of white dwarf would weigh more than a ton and a half!"
   },
   {
-   "id": "c190",
+   "id": "an-onion-made-of-fire",
    "topic": 13,
    "type": "fact",
    "title": "An Onion Made of Fire",
@@ -2896,7 +2896,7 @@
    "text": "Before a giant star dies, its inside has layers like an onion. Each layer fuses a different element. At the center is iron. Iron cannot give energy by fusion, so the star is doomed."
   },
   {
-   "id": "c191",
+   "id": "supernova",
    "topic": 13,
    "type": "fact",
    "title": "Supernova!",
@@ -2910,7 +2910,7 @@
    "text": "When a massive star runs out of fuel, its core collapses in less than a second, and the rest of the star blasts outward. For a short time, that single star can shine as bright as a whole galaxy."
   },
   {
-   "id": "c192",
+   "id": "the-supernova-of-1987",
    "topic": 13,
    "type": "fact",
    "title": "The Supernova of 1987",
@@ -2924,7 +2924,7 @@
    "text": "In February 1987, a star exploded in a small galaxy next door to ours. It could be seen without a telescope, even though it was about 160,000 light-years away."
   },
   {
-   "id": "c193",
+   "id": "the-crab-nebula",
    "topic": 13,
    "type": "fact",
    "title": "The Crab Nebula",
@@ -2938,7 +2938,7 @@
    "text": "In 1054, astronomers in China recorded a \"guest star.\" For a short time it was bright enough to see in the daytime. Today we see the cloud of gas that explosion left behind, with a spinning pulsar in the middle."
   },
   {
-   "id": "c194",
+   "id": "neutron-stars",
    "topic": 13,
    "type": "fact",
    "title": "Neutron Stars",
@@ -2953,7 +2953,7 @@
    "wow": "To be packed as tightly as a neutron star, all the people in the world would have to be squeezed into one sugar cube!"
   },
   {
-   "id": "c195",
+   "id": "pulsars-space-lighthouses",
    "topic": 13,
    "type": "fact",
    "title": "Pulsars: Space Lighthouses",
@@ -2968,7 +2968,7 @@
    "wow": "Jocelyn Bell found the first one in 1967. As a joke, it was nicknamed LGM, for \"Little Green Men.\""
   },
   {
-   "id": "c196",
+   "id": "gamma-ray-bursts",
    "topic": 13,
    "type": "fact",
    "title": "Gamma-Ray Bursts",
@@ -2982,7 +2982,7 @@
    "text": "Gamma-ray bursts are among the biggest explosions in the universe. A burst can last less than a second or a few minutes. Some were so bright they could be seen from 8 billion light-years away! Luckily, they happen very far away."
   },
   {
-   "id": "c197",
+   "id": "you-are-made-of-star-stuff",
    "topic": 13,
    "type": "fact",
    "title": "You Are Made of Star Stuff",
@@ -2996,7 +2996,7 @@
    "text": "Many of the atoms in your body were made inside stars and scattered when those stars exploded. Gold and platinum are made when neutron stars crash together!"
   },
   {
-   "id": "c198",
+   "id": "nova-vs-supernova",
    "topic": 13,
    "type": "vs",
    "title": "Nova vs. Supernova",
@@ -3020,7 +3020,7 @@
    "sum": "A nova is a flare-up. A supernova is the end of the star."
   },
   {
-   "id": "c199",
+   "id": "two-kinds-of-supernova",
    "topic": 13,
    "type": "vs",
    "title": "Two Kinds of Supernova",
@@ -3044,7 +3044,7 @@
    "sum": "One is an exploding white dwarf. The other is a collapsing giant star."
   },
   {
-   "id": "c200",
+   "id": "white-dwarf-vs-neutron-star-vs-black-hole",
    "topic": 13,
    "type": "vs",
    "title": "White Dwarf vs. Neutron Star vs. Black Hole",
@@ -3068,7 +3068,7 @@
    "sum": "The heavier the star, the smaller and stranger its remains."
   },
   {
-   "id": "c201",
+   "id": "supernova-remnant-vs-fermi-bubbles",
    "topic": 13,
    "type": "vs",
    "title": "Supernova Remnant vs. Fermi Bubbles",
@@ -3092,7 +3092,7 @@
    "sum": "One comes from a single star. The other comes from the heart of a whole galaxy."
   },
   {
-   "id": "c202",
+   "id": "what-is-a-black-hole",
    "topic": 14,
    "type": "fact",
    "title": "What Is a Black Hole?",
@@ -3106,7 +3106,7 @@
    "text": "A black hole is a place where gravity is so strong that nothing can get out, not even light. That is why it is black. It forms when a very heavy star collapses at the end of its life."
   },
   {
-   "id": "c203",
+   "id": "the-point-of-no-return",
    "topic": 14,
    "type": "fact",
    "title": "The Point of No Return",
@@ -3121,7 +3121,7 @@
    "wow": "To become a black hole, the Sun would have to be squeezed to just 6 kilometers wide. Earth would be the size of a grape!"
   },
   {
-   "id": "c204",
+   "id": "black-holes-are-not-vacuum-cleaners",
    "topic": 14,
    "type": "fact",
    "title": "Black Holes Are Not Vacuum Cleaners",
@@ -3135,7 +3135,7 @@
    "text": "Black holes do not suck everything in. From far away, their gravity is like any other object's. If a star turned into a black hole, a faraway planet circling it would keep going around almost the same as before."
   },
   {
-   "id": "c205",
+   "id": "spaghettification",
    "topic": 14,
    "type": "fact",
    "title": "Spaghettification",
@@ -3149,7 +3149,7 @@
    "text": "If you fell feet-first toward a small black hole, gravity would pull much harder on your feet than on your head. You would be stretched long and thin like spaghetti!"
   },
   {
-   "id": "c206",
+   "id": "gravity-bends-space",
    "topic": 14,
    "type": "fact",
    "title": "Gravity Bends Space",
@@ -3163,7 +3163,7 @@
    "text": "Albert Einstein showed that mass bends space and time, like a bowling ball on a trampoline. Anything that travels through bent space, even a beam of light, has its path changed."
   },
   {
-   "id": "c207",
+   "id": "starlight-takes-a-curve",
    "topic": 14,
    "type": "fact",
    "title": "Starlight Takes a Curve",
@@ -3177,7 +3177,7 @@
    "text": "Einstein said the Sun's gravity should bend light from stars behind it. In 1919, astronomers photographed stars during a solar eclipse. The stars had shifted, just about as much as he predicted!"
   },
   {
-   "id": "c208",
+   "id": "time-runs-slower-in-strong-gravity",
    "topic": 14,
    "type": "fact",
    "title": "Time Runs Slower in Strong Gravity",
@@ -3191,7 +3191,7 @@
    "text": "Clocks tick a tiny bit slower where gravity is stronger. Clocks on GPS satellites run faster than clocks on the ground. Without correcting for it, your map app would be wrong by kilometers each day."
   },
   {
-   "id": "c209",
+   "id": "einstein-s-happiest-thought",
    "topic": 14,
    "type": "fact",
    "title": "Einstein's Happiest Thought",
@@ -3205,7 +3205,7 @@
    "text": "Einstein realized that a person falling freely does not feel their own weight. Falling and floating feel the same! This simple idea led him to a whole new theory of gravity."
   },
   {
-   "id": "c210",
+   "id": "catching-ripples-in-space",
    "topic": 14,
    "type": "fact",
    "title": "Catching Ripples in Space",
@@ -3220,7 +3220,7 @@
    "wow": "LIGO must measure a change 10,000 times smaller than a proton, one of the tiny bits inside an atom."
   },
   {
-   "id": "c211",
+   "id": "how-do-we-find-black-holes",
    "topic": 14,
    "type": "fact",
    "title": "How Do We Find Black Holes?",
@@ -3234,7 +3234,7 @@
    "text": "We cannot see a black hole itself. But we can see stars orbiting something invisible, or gas glowing in X-rays as it swirls in. And now we can \"hear\" black holes merge with gravitational waves."
   },
   {
-   "id": "c212",
+   "id": "star-size-vs-supermassive-black-holes",
    "topic": 14,
    "type": "vs",
    "title": "Star-Size vs. Supermassive Black Holes",
@@ -3258,7 +3258,7 @@
    "sum": "One is the ghost of a star. The other is the monster at a galaxy's heart."
   },
   {
-   "id": "c213",
+   "id": "map-of-the-milky-way",
    "topic": 15,
    "type": "fact",
    "title": "Map of the Milky Way",
@@ -3272,7 +3272,7 @@
    "text": "Our galaxy is shaped like a fried egg: a flat disk of stars with a bulge in the middle, all wrapped in a faint round halo. The Sun is in the disk, about 26,000 light-years from the center."
   },
   {
-   "id": "c214",
+   "id": "our-galaxy-has-arms",
    "topic": 15,
    "type": "fact",
    "title": "Our Galaxy Has Arms",
@@ -3286,7 +3286,7 @@
    "text": "Seen from above, the Milky Way would look like a pinwheel with a bar of stars across the middle. The spiral arms are where most new stars are born. We live in a small arm called the Orion Spur."
   },
   {
-   "id": "c215",
+   "id": "the-galactic-year",
    "topic": 15,
    "type": "fact",
    "title": "The Galactic Year",
@@ -3301,7 +3301,7 @@
    "wow": "In its whole life, Earth has gone around the galaxy only about 20 times."
   },
   {
-   "id": "c216",
+   "id": "the-monster-in-the-middle",
    "topic": 15,
    "type": "fact",
    "title": "The Monster in the Middle",
@@ -3315,7 +3315,7 @@
    "text": "At the center of the Milky Way is a black hole as heavy as 4 million Suns. Astronomers proved it by watching stars whip around something invisible. Andrea Ghez won a Nobel Prize for that work."
   },
   {
-   "id": "c217",
+   "id": "the-fermi-bubbles",
    "topic": 15,
    "type": "fact",
    "title": "The Fermi Bubbles",
@@ -3330,7 +3330,7 @@
    "wow": "They may be a \"burp\" from our galaxy's black hole after a big meal millions of years ago."
   },
   {
-   "id": "c218",
+   "id": "our-galaxy-eats-its-neighbors",
    "topic": 15,
    "type": "fact",
    "title": "Our Galaxy Eats Its Neighbors",
@@ -3344,7 +3344,7 @@
    "text": "The Milky Way is slowly pulling apart small galaxies that come too close and adding their stars to its own. Astronomers can see long streams of stars from past meals."
   },
   {
-   "id": "c219",
+   "id": "a-crash-in-the-far-future",
    "topic": 15,
    "type": "fact",
    "title": "A Crash in the Far Future",
@@ -3358,7 +3358,7 @@
    "text": "The Andromeda galaxy is heading toward us. In a few billion years, the two galaxies will begin to merge into one giant galaxy. Stars are so far apart that almost none will actually hit each other."
   },
   {
-   "id": "c220",
+   "id": "the-day-the-universe-got-bigger",
    "topic": 15,
    "type": "fact",
    "title": "The Day the Universe Got Bigger",
@@ -3372,7 +3372,7 @@
    "text": "In the 1920s, Edwin Hubble found a special kind of star in the Andromeda \"nebula\" and measured its distance. It was far outside the Milky Way. Our galaxy is just one of many!"
   },
   {
-   "id": "c221",
+   "id": "how-many-galaxies-are-there",
    "topic": 15,
    "type": "fact",
    "title": "How Many Galaxies Are There?",
@@ -3386,7 +3386,7 @@
    "text": "The universe we can observe holds more than 2 trillion galaxies. A typical galaxy has about 100 billion stars, and the biggest have a trillion or more."
   },
   {
-   "id": "c222",
+   "id": "the-raisin-bread-universe",
    "topic": 15,
    "type": "fact",
    "title": "The Raisin Bread Universe",
@@ -3400,7 +3400,7 @@
    "text": "The universe is expanding. Picture raisin bread rising in the oven: every raisin moves away from every other raisin. Galaxies are the raisins, and space is the dough."
   },
   {
-   "id": "c223",
+   "id": "farther-means-faster",
    "topic": 15,
    "type": "fact",
    "title": "Farther Means Faster",
@@ -3414,7 +3414,7 @@
    "text": "Edwin Hubble discovered that the farther away a galaxy is, the faster it is moving away from us. This rule is how we know the universe is growing."
   },
   {
-   "id": "c224",
+   "id": "quasars",
    "topic": 15,
    "type": "fact",
    "title": "Quasars",
@@ -3428,7 +3428,7 @@
    "text": "A quasar is the blazing center of a faraway galaxy. Gas falling toward a giant black hole gets so hot that it outshines all the galaxy's stars put together, from a region not much bigger than our solar system."
   },
   {
-   "id": "c225",
+   "id": "a-jet-thousands-of-light-years-long",
    "topic": 15,
    "type": "fact",
    "title": "A Jet Thousands of Light-Years Long",
@@ -3443,7 +3443,7 @@
    "wow": "By 2019, radio telescopes all around Earth worked together to make the first picture of this black hole's shadow."
   },
   {
-   "id": "c226",
+   "id": "a-black-hole-snacks-on-a-star",
    "topic": 15,
    "type": "fact",
    "title": "A Black Hole Snacks on a Star",
@@ -3457,7 +3457,7 @@
    "text": "If a star wanders too close to a giant black hole, gravity rips it apart. Some of the star's gas falls in and flares brightly. Astronomers have watched this happen."
   },
   {
-   "id": "c227",
+   "id": "when-galaxies-collide",
    "topic": 15,
    "type": "fact",
    "title": "When Galaxies Collide",
@@ -3471,7 +3471,7 @@
    "text": "Galaxies sometimes run into each other. Their gravity pulls out long tails of stars and squeezes gas clouds, setting off bursts of new star formation. A collision takes hundreds of millions of years."
   },
   {
-   "id": "c228",
+   "id": "our-galactic-neighborhood",
    "topic": 15,
    "type": "fact",
    "title": "Our Galactic Neighborhood",
@@ -3485,7 +3485,7 @@
    "text": "The Milky Way belongs to a small gang of galaxies called the Local Group. It has three big spirals (the Milky Way, Andromeda, and one called M33) and dozens of smaller galaxies."
   },
   {
-   "id": "c229",
+   "id": "nature-s-magnifying-glass",
    "topic": 15,
    "type": "fact",
    "title": "Nature's Magnifying Glass",
@@ -3499,7 +3499,7 @@
    "text": "The gravity of a galaxy cluster bends light from galaxies far behind it, like a giant lens. This stretches the distant galaxies into arcs and makes them brighter, so we can study them."
   },
   {
-   "id": "c230",
+   "id": "the-cosmic-web",
    "topic": 15,
    "type": "fact",
    "title": "The Cosmic Web",
@@ -3513,7 +3513,7 @@
    "text": "On the biggest scales, galaxies are not spread evenly. They line up in long threads and sheets around giant empty bubbles called voids. The universe looks a bit like a sponge!"
   },
   {
-   "id": "c231",
+   "id": "the-mystery-of-dark-matter",
    "topic": 15,
    "type": "fact",
    "title": "The Mystery of Dark Matter",
@@ -3527,7 +3527,7 @@
    "text": "Stars at the edges of galaxies move too fast. There must be extra gravity from stuff we cannot see. Astronomers call it dark matter. It gives off no light, and nobody knows yet what it is."
   },
   {
-   "id": "c232",
+   "id": "baby-galaxies",
    "topic": 15,
    "type": "fact",
    "title": "Baby Galaxies",
@@ -3541,7 +3541,7 @@
    "text": "The most distant galaxies we can see look small, lumpy, and messy. We are seeing them as they were soon after they formed, when the universe was very young."
   },
   {
-   "id": "c233",
+   "id": "spiral-vs-elliptical-galaxies",
    "topic": 15,
    "type": "vs",
    "title": "Spiral vs. Elliptical Galaxies",
@@ -3565,7 +3565,7 @@
    "sum": "Spirals are still making stars. Ellipticals have mostly stopped."
   },
   {
-   "id": "c234",
+   "id": "quasar-vs-pulsar",
    "topic": 15,
    "type": "vs",
    "title": "Quasar vs. Pulsar",
@@ -3589,7 +3589,7 @@
    "sum": "The names sound alike, but a quasar is galaxy-sized power and a pulsar is a city-sized star."
   },
   {
-   "id": "c235",
+   "id": "dark-matter-vs-dark-energy",
    "topic": 15,
    "type": "vs",
    "title": "Dark Matter vs. Dark Energy",
@@ -3613,7 +3613,7 @@
    "sum": "Dark matter pulls things together. Dark energy pushes space apart. Both are still mysteries!"
   },
   {
-   "id": "c236",
+   "id": "the-story-of-the-universe",
    "topic": 16,
    "type": "fact",
    "title": "The Story of the Universe",
@@ -3627,7 +3627,7 @@
    "text": "The universe began about 13.8 billion years ago in a hot, dense state called the Big Bang. It has been expanding and cooling ever since. Stars, galaxies, and planets all formed along the way."
   },
   {
-   "id": "c237",
+   "id": "not-an-explosion-in-space",
    "topic": 16,
    "type": "fact",
    "title": "Not an Explosion in Space",
@@ -3641,7 +3641,7 @@
    "text": "The Big Bang was not a bomb going off in one place. Space itself started stretching, everywhere at once. That is why there is no \"center\" of the universe."
   },
   {
-   "id": "c238",
+   "id": "the-first-three-minutes",
    "topic": 16,
    "type": "fact",
    "title": "The First Three Minutes",
@@ -3655,7 +3655,7 @@
    "text": "When the universe was 3 minutes old, it was about 900 million degrees. The whole universe was working like the center of a star, making new elements. That is where the first helium came from. Nearly everything else was made later, inside stars."
   },
   {
-   "id": "c239",
+   "id": "the-hiss-that-won-a-nobel-prize",
    "topic": 16,
    "type": "fact",
    "title": "The Hiss That Won a Nobel Prize",
@@ -3669,7 +3669,7 @@
    "text": "In the mid-1960s Arno Penzias and Robert Wilson kept hearing a faint hiss in their radio antenna. They took it apart to find the cause. They even found pigeons living inside it, and pigeon droppings! The hiss was leftover heat from the Big Bang."
   },
   {
-   "id": "c240",
+   "id": "the-universe-s-baby-picture",
    "topic": 16,
    "type": "fact",
    "title": "The Universe's Baby Picture",
@@ -3683,7 +3683,7 @@
    "text": "This map shows the oldest light we can see. It was released when the universe was only about 380,000 years old. The tiny warm and cool spots later grew into galaxies."
   },
   {
-   "id": "c241",
+   "id": "what-is-the-universe-made-of",
    "topic": 16,
    "type": "fact",
    "title": "What Is the Universe Made Of?",
@@ -3698,7 +3698,7 @@
    "wow": "That means 95% of the universe is still a mystery!"
   },
   {
-   "id": "c242",
+   "id": "speeding-up",
    "topic": 16,
    "type": "fact",
    "title": "Speeding Up",
@@ -3712,7 +3712,7 @@
    "text": "Astronomers expected gravity to slow the expansion of the universe. In 1998, exploding stars in distant galaxies showed the opposite: the expansion is getting faster!"
   },
   {
-   "id": "c243",
+   "id": "a-super-fast-growth-spurt",
    "topic": 16,
    "type": "fact",
    "title": "A Super-Fast Growth Spurt",
@@ -3726,7 +3726,7 @@
    "text": "Many scientists think that in its very first moment, the universe blew up in size unbelievably quickly. It is like a tiny balloon suddenly becoming huge. This idea is called inflation."
   },
   {
-   "id": "c244",
+   "id": "the-priest-who-imagined-the-beginning",
    "topic": 16,
    "type": "fact",
    "title": "The Priest Who Imagined the Beginning",
@@ -3740,7 +3740,7 @@
    "text": "Georges Lemaître was a Belgian priest and scientist. In 1927 he suggested that the universe is expanding. He imagined that everything started as one great lump he called the \"primeval atom,\" which broke into many pieces."
   },
   {
-   "id": "c245",
+   "id": "the-oldest-stars",
    "topic": 16,
    "type": "fact",
    "title": "The Oldest Stars",
@@ -3754,7 +3754,7 @@
    "text": "The oldest stars we know are in globular clusters. They are 12 to 13 billion years old. That matches the age of the universe we get from its expansion. Two different methods, one answer!"
   },
   {
-   "id": "c246",
+   "id": "ingredients-for-life",
    "topic": 17,
    "type": "fact",
    "title": "Ingredients for Life",
@@ -3768,7 +3768,7 @@
    "text": "Life on Earth is built from elements like carbon, oxygen, and nitrogen, plus water. Those ingredients are common all over the universe, in space clouds, comets, and meteorites."
   },
   {
-   "id": "c247",
+   "id": "earth-s-oldest-fossils",
    "topic": 17,
    "type": "fact",
    "title": "Earth's Oldest Fossils",
@@ -3782,7 +3782,7 @@
    "text": "These layered rocks, called stromatolites, were built by mats of tiny living things. Some are about 3.5 billion years old. Life started on Earth very early."
   },
   {
-   "id": "c248",
+   "id": "life-in-extreme-places",
    "topic": 17,
    "type": "fact",
    "title": "Life in Extreme Places",
@@ -3796,7 +3796,7 @@
    "text": "The bright colors around this hot spring come from tiny microbes that love heat. Life on Earth survives in boiling-hot water, acid, freezing cold, and very salty water. Maybe it can survive on other worlds too."
   },
   {
-   "id": "c249",
+   "id": "an-ancient-lake-on-mars",
    "topic": 17,
    "type": "fact",
    "title": "An Ancient Lake on Mars",
@@ -3810,7 +3810,7 @@
    "text": "The Curiosity rover drilled into this rock on Mars. It is mudstone, made at the bottom of a lake billions of years ago. That lake had water that microbes could have lived in."
   },
   {
-   "id": "c250",
+   "id": "ocean-worlds",
    "topic": 17,
    "type": "fact",
    "title": "Ocean Worlds",
@@ -3824,7 +3824,7 @@
    "text": "Some of the best places to look for life are icy moons like Europa and Enceladus. Under their frozen shells, they hide oceans of liquid water."
   },
   {
-   "id": "c251",
+   "id": "the-goldilocks-zone",
    "topic": 17,
    "type": "fact",
    "title": "The Goldilocks Zone",
@@ -3838,7 +3838,7 @@
    "text": "Around every star there is a zone that is not too hot and not too cold, where a planet could have liquid water on its surface. Astronomers call it the habitable zone. Earth is in the Sun's."
   },
   {
-   "id": "c252",
+   "id": "the-pale-blue-dot",
    "topic": 17,
    "type": "fact",
    "title": "The Pale Blue Dot",
@@ -3852,7 +3852,7 @@
    "text": "The Voyager 1 spacecraft looked back from 4 billion miles (more than 6 billion kilometers) away and photographed Earth. Our whole world is less than one tiny dot in the picture."
   },
   {
-   "id": "c253",
+   "id": "messages-in-a-bottle",
    "topic": 17,
    "type": "fact",
    "title": "Messages in a Bottle",
@@ -3866,7 +3866,7 @@
    "text": "The Pioneer and Voyager spacecraft are leaving the solar system. They carry plaques and golden records with pictures, music, and greetings from Earth, just in case someone finds them."
   },
   {
-   "id": "c254",
+   "id": "listening-for-aliens",
    "topic": 17,
    "type": "fact",
    "title": "Listening for Aliens",
@@ -3880,7 +3880,7 @@
    "text": "In 1960 Frank Drake aimed a radio telescope at two nearby stars to listen for signals from other civilizations. He found nothing, but he showed that such a search can be done. Bigger searches have followed. No clear sign of life beyond Earth has been found yet."
   },
   {
-   "id": "c255",
+   "id": "how-many-civilizations",
    "topic": 17,
    "type": "fact",
    "title": "How Many Civilizations?",
@@ -3894,7 +3894,7 @@
    "text": "The Drake equation is a way to estimate how many civilizations might be out there. You multiply things like how fast new stars form, how many stars have planets, and the chance that life begins. We have to guess at many of the numbers!"
   },
   {
-   "id": "c256",
+   "id": "sniffing-alien-air",
    "topic": 17,
    "type": "fact",
    "title": "Sniffing Alien Air",
@@ -3908,7 +3908,7 @@
    "text": "When a planet passes in front of its star, a little starlight shines through its air. Gases such as oxygen leave fingerprints in that light. One day this may show us a living planet."
   },
   {
-   "id": "c257",
+   "id": "what-is-dark-matter",
    "topic": 18,
    "type": "fact",
    "title": "What Is Dark Matter?",
@@ -3923,7 +3923,7 @@
    "idea": "It cannot be ordinary stars, gas, or dust. Scientists have ruled those out. One idea is that it is a strange new kind of tiny particle that has never been detected on Earth. Experiments are looking for it right now."
   },
   {
-   "id": "c258",
+   "id": "what-is-dark-energy",
    "topic": 18,
    "type": "fact",
    "title": "What Is Dark Energy?",
@@ -3938,7 +3938,7 @@
    "idea": "One idea is that it is an energy that belongs to \"empty\" space itself. Scientists have tried to calculate how strong that energy should be, but so far the numbers do not work out."
   },
   {
-   "id": "c259",
+   "id": "four-ideas-about-the-moon",
    "topic": 18,
    "type": "fact",
    "title": "Four Ideas About the Moon",
@@ -3953,7 +3953,7 @@
    "idea": "The fourth idea fits best: long ago, an object about the size of Mars smashed into Earth. The crash threw a huge amount of material into space, and it came together to make the Moon."
   },
   {
-   "id": "c260",
+   "id": "why-does-venus-spin-backward",
    "topic": 18,
    "type": "fact",
    "title": "Why Does Venus Spin Backward?",
@@ -3968,7 +3968,7 @@
    "idea": "Their best guess: when the solar system was forming, Venus may have been hit by one or more extremely powerful collisions."
   },
   {
-   "id": "c261",
+   "id": "where-is-everybody",
    "topic": 18,
    "type": "fact",
    "title": "Where Is Everybody?",
@@ -3983,7 +3983,7 @@
    "idea": "There are many ideas. Maybe life is common but intelligent life is rare. Maybe civilizations have not had enough time yet. Maybe signals are passing us that we cannot detect. Maybe advanced beings choose not to disturb us. We do not know yet."
   },
   {
-   "id": "c262",
+   "id": "where-did-earth-s-water-come-from",
    "topic": 18,
    "type": "fact",
    "title": "Where Did Earth's Water Come From?",
@@ -3998,7 +3998,7 @@
    "idea": "There are two main ideas. The water may have been locked inside the rocky material that came together to form Earth. Or it may have been brought later by asteroids and comets crashing into the young planet. Maybe both happened!"
   },
   {
-   "id": "c263",
+   "id": "how-did-giant-black-holes-grow",
    "topic": 18,
    "type": "fact",
    "title": "How Did Giant Black Holes Grow?",
@@ -4013,7 +4013,7 @@
    "idea": "One idea: a black hole born from a big star, in a crowded cluster full of dense gas, could swallow gas very quickly. Calculations suggest it could reach billions of times the mass of the Sun by the time the universe was a billion years old. Scientists are still exploring other ideas."
   },
   {
-   "id": "c264",
+   "id": "solved-the-missing-neutrinos",
    "topic": 18,
    "type": "fact",
    "title": "Solved: The Missing Neutrinos",
@@ -4028,7 +4028,7 @@
    "idea": "Mystery solved! There are three types of neutrinos. They change from one type to another on their way to Earth, and the first experiments could catch only one type. Davis shared a Nobel Prize in 2002."
   },
   {
-   "id": "c265",
+   "id": "the-mystery-flashes",
    "topic": 18,
    "type": "fact",
    "title": "The Mystery Flashes",
@@ -4043,7 +4043,7 @@
    "idea": "Today scientists think there is more than one cause. In one kind, the core of a massive star collapses into a black hole and shoots out two bright beams. The short flashes come from two neutron stars crashing together."
   },
   {
-   "id": "c266",
+   "id": "are-there-other-universes",
    "topic": 18,
    "type": "fact",
    "title": "Are There Other Universes?",
@@ -4058,7 +4058,7 @@
    "idea": "Some scientists speculate that our universe is just one of countless universes, each with its own laws of nature. This idea is called the multiverse. It is only an idea so far."
   },
   {
-   "id": "c267",
+   "id": "a-lucky-leftover",
    "topic": 18,
    "type": "fact",
    "title": "A Lucky Leftover",

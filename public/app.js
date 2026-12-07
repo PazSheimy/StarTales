@@ -18,6 +18,7 @@ const seen = new Set(store.get("startales.seen", []));
 let data = { topics: [], cards: [] };
 let filter = "all";
 let speakingId = null;
+let startId = new URLSearchParams(location.search).get("c"); // card opened from a shared link
 
 function el(tag, cls, text) {
   const node = document.createElement(tag);
@@ -41,7 +42,10 @@ function pickCards() {
   if (filter === "saved") return all.filter((c) => liked.has(c.id));
   if (filter === "vs") return all.filter((c) => c.type === "vs");
   if (filter !== "all") return all.filter((c) => c.topic === filter); // book order
-  // Mix: cards you have not seen yet come first.
+  // Mix: cards you have not seen yet come first (a shared card goes to the very top).
+  const first = all.find((c) => c.id === startId);
+  startId = null;
+  if (first) return [first, ...shuffle(all.filter((c) => c !== first))];
   return [...shuffle(all.filter((c) => !seen.has(c.id))), ...shuffle(all.filter((c) => seen.has(c.id)))];
 }
 
@@ -77,6 +81,32 @@ function toggleSpeak(card, button) {
   button.classList.add("on");
   button.textContent = "⏹ Stop";
   speechSynthesis.speak(u);
+}
+
+// ---------- sharing ----------
+async function shareCard(card, button) {
+  const url = new URL(location.href);
+  url.hash = "";
+  url.search = "?c=" + card.id;
+  const text = "🔭 " + card.title + " – an astronomy card from Star Tales";
+  if (navigator.share) {
+    try { await navigator.share({ title: "Star Tales", text, url: url.href }); } catch { /* closed the share sheet */ }
+    return;
+  }
+  // Computers without a share sheet: copy the link instead.
+  const message = text + " " + url.href;
+  try {
+    await navigator.clipboard.writeText(message);
+  } catch {
+    const box = el("textarea");
+    box.value = message;
+    document.body.append(box);
+    box.select();
+    document.execCommand("copy");
+    box.remove();
+  }
+  button.textContent = "✅ Link copied";
+  setTimeout(() => { button.textContent = "📤 Share"; }, 2000);
 }
 
 // ---------- building a card ----------
@@ -128,9 +158,12 @@ function buildCard(card, isFirst) {
     listen.onclick = () => toggleSpeak(card, listen);
     actions.append(listen);
   }
-  actions.append(el("div", "credit", "Picture: " + (card.credit ? card.credit.replace(/^credit[^:]*:\s*/, "") : "OpenStax Astronomy") + " · Book: Fig. " + card.fig + ", section " + card.sec));
+  const share = el("button", "pill share", "📤 Share");
+  share.onclick = () => shareCard(card, share);
+  actions.append(share);
+  const credit = (el("div", "credit", "Picture: " + (card.credit ? card.credit.replace(/^credit[^:]*:\s*/, "") : "OpenStax Astronomy") + " · Book: Fig. " + card.fig + ", section " + card.sec));
 
-  node.append(media, body, actions);
+  node.append(media, body, actions, credit);
   if (isFirst) node.append(el("div", "hint", "⬆ Swipe up for more"));
   return node;
 }
@@ -214,6 +247,28 @@ $("#resetBtn").onclick = () => {
   $("#about").close();
 };
 window.addEventListener("pagehide", stopSpeaking);
+
+// ---------- install on the home screen ----------
+const installBtn = $("#installBtn");
+const installed = matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
+const isApple = /iphone|ipad|ipod/i.test(navigator.userAgent) ||
+  (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+let installEvent = null;
+if (!installed && isApple) installBtn.hidden = false; // iPhone: the button shows the steps
+window.addEventListener("beforeinstallprompt", (e) => { // Android / Chrome: one-tap install
+  e.preventDefault();
+  installEvent = e;
+  if (!installed) installBtn.hidden = false;
+});
+window.addEventListener("appinstalled", () => { installBtn.hidden = true; });
+installBtn.onclick = async () => {
+  if (!installEvent) { $("#installHelp").showModal(); return; }
+  installEvent.prompt();
+  const choice = await installEvent.userChoice;
+  installEvent = null;
+  if (choice.outcome === "accepted") installBtn.hidden = true;
+};
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
 
 fetch("cards.json")
   .then((r) => r.json())
