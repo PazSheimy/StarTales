@@ -254,6 +254,240 @@ A | 🔭 Astronomía | Una ciencia. Los astrónomos miden y ponen a prueba ideas
 B | ♌ Astrología | Una creencia antigua que dice que los planetas deciden tu futuro. Las pruebas cuidadosas muestran que no funciona.
 = Suenan parecido, pero solo la astronomía es ciencia.
 
+@ 25.1 | Cuando el cielo era parte de la vida diaria
+Hoy en día, pocas personas pasan mucho tiempo mirando el cielo de noche. En la antigüedad, antes de que existiera la luz eléctrica, las estrellas y los planetas eran una parte importante de la vida diaria de todos. Las civilizaciones antiguas de todo el mundo se fijaron en las luces del cielo y trataron de entenderlas.
+
+@ 2.3 | El cielo parece una bola que gira
+Observa el cielo durante horas y verás que las estrellas salen por el este, cruzan el cielo y se ponen por el oeste. Los primeros griegos imaginaron el cielo como una gran esfera que giraba a nuestro alrededor. La llamamos esfera celeste. Hoy sabemos que no es el cielo el que gira. Es la Tierra, que da una vuelta sobre su eje cada 24 horas.
+! Algunos griegos pensaban que la esfera estaba hecha de cristal transparente, con las estrellas incrustadas en ella como joyas diminutas.
+
+@ 2.2 | Cenit y horizonte
+En una noche despejada, el cielo parece una gran cúpula hueca, y tú estás en el centro. La parte más alta de la cúpula, el punto que queda justo encima de tu cabeza, se llama cenit. El lugar donde la cúpula se junta con la Tierra se llama horizonte.
+
+@ 4.1 | No somos el centro
+Nuestros sentidos nos hacen pensar que la Tierra es el centro del universo y que el cielo gira a su alrededor. Esta idea, con la Tierra en el centro, se llama geocéntrica. Casi todo el mundo creyó en ella hasta el Renacimiento europeo. Parece sencilla y lógica. Sin embargo, resulta que está equivocada.
+
+@ 2.2 | Un teatro para las estrellas
+En realidad, las estrellas no están en una cúpula. Están a distancias muy diferentes de nosotros en el espacio. Pero hablar de la cúpula del cielo sigue siendo útil para no perdernos. Incluso existe un teatro especial, llamado planetario, donde se proyecta una copia de las estrellas y los planetas sobre una cúpula blanca.
+
+@ 14.4 | Las estrellas fugaces son polvo
+Durante una noche, las estrellas mantienen sus lugares unas junto a otras mientras el cielo gira. Solo los meteoros, esas breves "estrellas fugaces" que aparecen de pronto y brillan unos pocos segundos, pasan rápidamente junto a los demás objetos del cielo.
+! Los meteoros no son estrellas para nada. Son pequeños trozos de polvo cósmico que se queman al chocar con la atmósfera de la Tierra.
+
+@ 2.4 | Polos y ecuador en el cielo
+Imagina una línea que atraviesa la Tierra y une el Polo Norte con el Polo Sur. Ese es el eje de la Tierra. Alarga la línea hasta el cielo, y los dos puntos a los que llega son el polo celeste norte y el polo celeste sur. El cielo parece girar alrededor de ellos. A medio camino entre los dos está el ecuador celeste.
+
+@vs 2.5 | El cielo en el Polo Norte vs. el cielo en el ecuador
+A | 🧊 En el Polo Norte | El polo celeste norte está justo encima de tu cabeza. Las estrellas dan vueltas a su alrededor, y ninguna sale ni se pone. Solo puedes ver, siempre, la mitad norte del cielo.
+B | 🌴 En el ecuador | Los polos celestes quedan sobre el horizonte. Todas las estrellas salen y se ponen. Suben en línea recta por el este y bajan en línea recta por el oeste.
+= El cielo que gira se ve diferente según el lugar de la Tierra donde estés.
+
+@ 2.5 | Estrellas que nunca se ponen
+Entre el polo y el ecuador, el polo celeste norte queda a cierta altura en el cielo del norte. Su altura sobre el horizonte es igual a tu latitud. En San Francisco, a 38° norte, está a 38° sobre el horizonte norte. Las estrellas que están lo bastante cerca de él nunca se ponen.
+! Para la gente de Estados Unidos continental, el Carro, el Carro Menor y Casiopea nunca se ponen.
+
+@ 2.12 | La estrella que no se mueve de su sitio
+En este momento resulta que hay una estrella muy cerca del polo celeste norte. Se llama Polaris, la estrella polar. Es la estrella que menos se mueve mientras el cielo del norte gira cada día.
+! Algunas tribus indígenas de Norteamérica la llamaban "el broche del cielo".
+
+@ 9.16 | Mide el cielo con tu meñique
+Los astrónomos miden qué tan separadas se ven las cosas en el cielo usando ángulos. Un círculo completo tiene 360°, así que la cúpula del cielo mide 180° desde un horizonte hasta el horizonte opuesto. La Luna llena mide alrededor de medio grado de ancho.
+! Eso es más o menos el ancho de tu dedo más pequeño cuando estiras el brazo.
+
+@ 16.1 | ¿Adónde van las estrellas durante el día?
+¡A ninguna parte! Las estrellas siguen dando vueltas durante el día, pero el brillo del Sol hace que sea difícil verlas. Las moléculas de nuestra atmósfera dispersan la luz del Sol. Esa luz llena nuestro cielo y esconde las estrellas.
+! Eso sí, la Luna se puede ver a menudo a plena luz del día.
+
+@ 2.6 | El camino del Sol entre las estrellas
+El Sol hace algo más que salir y ponerse. Cada día se mueve alrededor de 1° hacia el este en comparación con las estrellas. El camino que parece recorrer por el cielo cada año se llama eclíptica. En realidad, es la Tierra la que gira alrededor del Sol.
+! Es como caminar alrededor de una fogata por la noche: las llamas parecen pasar por delante de cada una de las personas sentadas alrededor del fuego, una tras otra.
+
+@ 2.7 | La Tierra está inclinada
+El eje de la Tierra está inclinado alrededor de 23.5°. Debido a esta inclinación, el camino anual del Sol no sigue el ecuador celeste. Por eso el Sol se mueve hacia el norte y hacia el sur en el cielo a medida que cambian las estaciones.
+! Estar inclinado no es nada raro. Urano y Plutón están tan inclinados que giran alrededor del Sol "de lado".
+
+@ 2.13 | Planeta significa errante
+Los griegos de hace 2000 años notaron que había dos tipos de luces en el cielo. Las estrellas fijas mantienen los mismos dibujos durante muchas generaciones. Las estrellas errantes, o planetas, cambian lentamente de posición de un día a otro.
+! La palabra "planeta" significa "errante" en griego antiguo.
+
+@ 2.6 | Por qué la semana tiene siete días
+Los antiguos contaron siete objetos que se mueven por su cuenta en el cielo: el Sol, la Luna y cinco planetas que podían ver a simple vista. A estos siete objetos les dedicaron una unidad de tiempo: la semana.
+! Por eso la semana tiene 7 días.
+
+@ 4.14 | La errante más veloz
+La Luna es la vecina más cercana de la Tierra en el espacio, y por eso parece ser la que se mueve más rápido de los astros errantes. Completa una vuelta por el cielo en alrededor de un mes. Cada día se mueve unos 12°, que es 24 veces su propio ancho en el cielo.
+
+@ 2.6 | El cinturón del zodiaco
+El Sol, la Luna y los planetas se encuentran siempre en un cinturón estrecho del cielo, de 18 grados de ancho, con la eclíptica en el centro. Se llama zodiaco. Esto ocurre porque los caminos de los planetas alrededor del Sol, y el camino de la Luna alrededor de la Tierra, están todos casi en el mismo plano.
+! "Zodiaco" tiene la misma raíz que "zoológico". Muchos dibujos de estrellas del cinturón les recordaban a los antiguos algunos animales, como un pez o una cabra.
+
+@ 2.1 | ¿Cuántas estrellas puedes ver?
+Sin nubes en el cielo y sin nada que te tape la vista, podrías ver alrededor de 3000 estrellas solo con tus ojos. Un telescopio revela millones más, que son demasiado débiles para verlas a simple vista.
+
+@ 25.9 | Cada cultura dibujó su propio cielo
+Para orientarse entre tantas estrellas, los pueblos antiguos eligieron grupos de estrellas que formaban dibujos conocidos. Cada civilización encontró los suyos. Los antiguos chinos, egipcios y griegos, entre otros, tenían cada uno sus propios grupos, o constelaciones.
+! Los dibujos ayudaban a la gente a orientarse entre las estrellas y a transmitir a sus hijos sus historias sobre ellas.
+
+@ 17.12 | El Carro no es una constelación
+Algunas personas usan la palabra asterismo para hablar de un dibujo de estrellas especialmente fácil de reconocer dentro de una constelación. El Carro es un asterismo. Está dentro de la constelación de Ursa Major, la Osa Mayor.
+
+@ 2.8 | ¿Por qué las constelaciones no se parecen a sus nombres?
+Las constelaciones rara vez se parecen a las personas o los animales que les dan nombre. Lo más probable es que los griegos no las nombraran por su aspecto. Nombraron partes del cielo en honor a personajes de sus mitos, y luego acomodaron las estrellas a las figuras lo mejor que pudieron.
+
+@ 18.17 | La estrella y la inundación
+Los egipcios de hace 3000 años usaban un calendario basado en un año de 365 días. Llevaban un registro cuidadoso de cuándo salía la brillante estrella Sirio en el cielo antes del amanecer. Su ciclo anual coincidía con la crecida del río Nilo.
+
+@ 15.5 | Registros del cielo de la antigua China
+Los chinos calcularon la duración del año más o menos en la misma época que los egipcios. También registraron cometas, meteoros brillantes y manchas oscuras en el Sol. Más tarde llevaron registros cuidadosos de las "estrellas invitadas", estrellas que de repente se encienden y se pueden ver durante unas semanas o unos meses.
+! Los astrónomos todavía usan algunos de estos registros para estudiar estrellas que explotaron hace mucho tiempo.
+
+@ 4.13 | Los mayas y Venus
+Los mayas de México y Centroamérica crearon un calendario muy avanzado basado en el planeta Venus. Hace mil años, observaban el cielo desde lugares construidos especialmente para eso.
+
+@ 2.1 | Navegar con las estrellas
+Los polinesios aprendieron a guiarse por las estrellas para navegar a través de cientos de kilómetros de mar abierto. Esta habilidad les permitió poblar nuevas islas muy lejos de donde habían partido.
+
+@ 4.12 | Calendarios de piedra
+En Gran Bretaña, antes de que la escritura se usara de forma amplia, los pueblos antiguos usaban piedras para seguir los movimientos del Sol y de la Luna. Algunos de los grandes círculos de piedra que construyeron todavía siguen ahí, y los más antiguos son del año 2800 a. e. c.
+! El más conocido es Stonehenge.
+
+@ 4.24 | La sombra redonda de la Tierra
+Hace más de 2000 años, el pensador griego Aristóteles dio argumentos sólidos de que la Tierra tiene que ser redonda. Durante un eclipse de Luna, la sombra de la Tierra sobre la Luna siempre es redonda. Solo una esfera produce siempre una sombra redonda.
+! Si la Tierra fuera un disco plano, a veces la luz del Sol le llegaría de canto, y su sombra sería una línea.
+
+@ 28.26 | Estrellas nuevas cuando viajas al sur
+Aristóteles tenía un segundo argumento a favor de una Tierra redonda. Los viajeros que van muy al sur pueden ver estrellas que no se ven más al norte. Y la Estrella Polar baja cada vez más en el cielo a medida que avanzan. En una Tierra plana, todos verían las mismas estrellas sobre su cabeza.
+
+@ 8.2 | Mira cómo se aleja un barco
+En una Tierra plana, un barco que se aleja solo se vería cada vez más pequeño. Pero eso no es lo que vemos. El barco se hunde bajo el horizonte. Primero desaparece el casco, y el mástil sigue a la vista un rato más.
+! El barco está navegando por la curva de la Tierra.
+
+@ 15.24 | Llama a un amigo en cada zona horaria
+Imagina que llamas al mismo tiempo a amigos de todo el mundo y les preguntas: "¿Dónde está el Sol?". En una Tierra plana, todos darían más o menos la misma respuesta. En nuestra Tierra redonda, algunos ven el Sol alto en el cielo. Para otros está saliendo, se está poniendo o no se ve.
+! La Estación Espacial Internacional da una vuelta a la Tierra más o menos cada 90 minutos. Las fotografías tomadas desde el espacio muestran que la Tierra es redonda por todos lados.
+
+@ 4.22 | ¿Qué está más lejos, el Sol o la Luna?
+Aristóteles sabía que el Sol tiene que estar más lejos de la Tierra que la Luna. De vez en cuando, la Luna pasa exactamente entre la Tierra y el Sol, y tapa el Sol durante un rato. A esto lo llamamos eclipse solar.
+
+@ 2.17 | Una idea adelantada a su tiempo
+Un pensador griego llamado Aristarco de Samos propuso que la Tierra se mueve alrededor del Sol. Pero Aristóteles y la mayoría de los sabios de la antigua Grecia rechazaron la idea. La idea de la Tierra en el centro dominó el pensamiento occidental durante casi dos mil años.
+
+@ 19.6 | Por qué los griegos dijeron que no
+Si la Tierra se moviera alrededor del Sol, las estrellas cercanas deberían parecer desplazarse frente a las estrellas más lejanas. Este desplazamiento se llama paralaje. Los griegos lo buscaron con mucho empeño y no vieron nada. Entonces, o la Tierra no se movía, o las estrellas estaban tremendamente lejos. La mayoría de los filósofos antiguos no estaban preparados para imaginar un cosmos tan enorme.
+! Puedes ver el paralaje en un tren: los árboles cercanos parecen deslizarse por delante de las colinas lejanas.
+
+@ 2.10 | Todos señalan hacia el mismo lado
+El Sol está a 150 millones de kilómetros. Está tan lejos que sus rayos de luz llegan a la Tierra por líneas que son esencialmente paralelas. Si todas las personas de la Tierra que pudieran ver el Sol lo señalaran, sus dedos quedarían esencialmente paralelos unos a otros.
+
+@ 2.11 | ¿Qué tan cerca estuvo Eratóstenes?
+Eratóstenes calculó que la circunferencia de la Tierra medía 250,000 estadios. El estadio era una unidad griega de longitud, y nadie sabe con seguridad cuál de sus tipos usó. Según una interpretación, su respuesta se alejó menos de un 1% del valor correcto, que es de 40,000 kilómetros. Según otra, fue alrededor de un 20% demasiado grande.
+! Midió nuestro planeta usando solo sombras, la luz del Sol y el poder del pensamiento humano.
+
+@ 19.7 | El primer gran catálogo de estrellas
+Hiparco fue quizás el astrónomo más grande de la antigüedad. Alrededor del año 150 a. e. c. construyó un observatorio en la isla de Rodas. Midió las posiciones de los objetos del cielo con toda la precisión que pudo e hizo un catálogo pionero de alrededor de 850 estrellas.
+! Le dio a cada estrella una posición en el cielo, igual que nosotros le damos a un lugar de la Tierra su latitud y su longitud.
+
+@ 17.2 | Estrellas de primera
+Hiparco ordenó las estrellas según lo brillantes que se ven. A las más brillantes las llamó "estrellas de primera magnitud", a las siguientes en brillo "estrellas de segunda magnitud", y así sucesivamente.
+! Una forma modificada de su sistema se sigue usando hoy.
+
+@ 8.2 | ¿Por qué se tambalea la Tierra?
+Nuestro planeta no es una esfera exacta. Está un poco abultado en el ecuador. Los tirones del Sol y de la Luna sobre la Tierra hacen que se tambalee como un trompo que gira. Fue Hiparco quien descubrió que el polo celeste norte cambia lentamente de lugar en el cielo.
+! Polaris estará en su punto más cercano al polo celeste norte alrededor del año 2100.
+
+@ 2.14 | Círculos sobre círculos
+Ptolomeo vivió en Alejandría alrededor del año 140. Construyó un modelo que podía predecir dónde estarían los planetas en cualquier fecha. Los griegos creían que los movimientos del cielo tenían que ser círculos, así que necesitó decenas de ellos, y algunos se movían alrededor de otros círculos. Su modelo duró más de mil años.
+! Se cuenta que un rey llamado Alfonso X dijo que, si lo hubieran consultado durante la Creación, habría recomendado algo más sencillo.
+
+@ 2.14 | El libro más grande
+Ptolomeo escribió una enorme recopilación de conocimientos astronómicos. Hoy se la conoce por su nombre árabe, Almagesto, que significa "El más grande". También describe el trabajo de astrónomos anteriores.
+! Es nuestra principal fuente de información sobre Hiparco y otros astrónomos griegos.
+
+@ 2.8 | Los guardianes del conocimiento
+Mientras la astronomía no lograba grandes avances en la Europa medieval, las culturas árabe y judía conservaron, tradujeron y ampliaron muchas de las ideas astronómicas de los griegos.
+! Muchos de los nombres de las estrellas más brillantes vienen del árabe. También la palabra "cenit".
+
+@ 2.15 | Dónde empezó la astrología
+La astrología empezó en Babilonia hace alrededor de dos mil quinientos años. Los babilonios creían que los planetas y sus movimientos influían en la suerte de los reyes y de las naciones. Más tarde, los griegos desarrollaron la idea de que los planetas influyen en cada persona.
+
+@ 2.15 | El marcador de la hora
+Un horóscopo es un mapa que muestra las posiciones de los planetas en el cielo en el momento en que nació una persona. La palabra viene de dos palabras griegas: una significa "tiempo" y la otra, "observador" o "marcador".
+! Así que "horóscopo" se puede traducir como "marcador de la hora".
+
+@ 2.12 | Tu signo se ha desplazado
+Los signos del zodiaco recibieron sus nombres de las constelaciones hace más de 2000 años. Desde entonces, debido al lento tambaleo de la Tierra, las estrellas reales se han desplazado alrededor del ancho de un signo. En la mayoría de los tipos de astrología, los signos y las constelaciones reales ya no coinciden.
+! El signo de Aries, por ejemplo, ahora está en la constelación de Piscis.
+
+@ 10.13 | El médico atrae más que Marte
+No se conoce ninguna fuerza, ni la gravedad ni ninguna otra, que pueda hacer que los planetas den forma a nuestra personalidad o a nuestro futuro.
+! Un cálculo sencillo muestra que la atracción gravitatoria del médico que ayuda a nacer a un bebé es mayor que la de Marte.
+
+@ 2.15 | La astrología a prueba
+Los científicos han puesto a prueba la astrología de muchas maneras. En una prueba, un investigador cambió las lecturas del horóscopo de 22 personas por frases que decían lo contrario. Esas personas dijeron que las lecturas encajaban con ellas con la misma frecuencia que las personas que recibieron las verdaderas.
+! Los resultados de cientos de pruebas son todos iguales: no hay ninguna evidencia de que la astrología pueda predecir algo.
+
+@ 6.11 | El regalo de la astrología
+La astrología no tiene ninguna base en hechos científicos. Pero es un pedazo interesante de la historia. Se la recuerda sobre todo por el impulso que dio a la gente para aprender los ciclos y los patrones del cielo.
+! De ella nació la ciencia de la astronomía.
+
+@ 2.16 | Un libro publicado al final
+Nicolás Copérnico fue un clérigo polaco, nacido en la ciudad de Toruń. Estudió derecho y medicina, pero lo que más le interesaba eran la astronomía y las matemáticas. Describió sus ideas, con el Sol en el centro, en un libro publicado en 1543, el año de su muerte.
+! Sus ideas no fueron ampliamente aceptadas hasta más de un siglo después de su muerte.
+
+@ 2.17 | ¿Por qué no sentimos que la Tierra se mueve?
+La gente le reclamaba a Copérnico: si la Tierra se moviera, ¡seguro que lo sentiríamos! Pero una persona que se mueve no siempre se da cuenta de que se está moviendo. Quizás hayas visto que un tren, un autobús o un barco que estaba a tu lado parecía moverse, y luego descubriste que eras tú quien se movía.
+
+@ 2.17 | Copérnico acierta con el orden
+Copérnico puso los planetas en el orden correcto a partir del Sol: Mercurio, Venus, la Tierra, Marte, Júpiter y Saturno. Esos eran los seis planetas que se conocían en esa época. También descubrió que, cuanto más cerca está un planeta del Sol, más rápido se mueve en su órbita.
+
+@ 2.18 | Nadie lo puso a prueba
+Copérnico no pudo demostrar que la Tierra gira alrededor del Sol. En su época, los experimentos no contaban mucho, y pocas personas pensaban que hubiera maneras de demostrar cuál de los sistemas era el correcto. La idea se discutió durante más de medio siglo sin ninguna prueba.
+! El sistema con la Tierra en el centro todavía se enseñaba en la Universidad de Harvard en los primeros años después de su fundación, en 1636.
+
+@ 7.2 | El martillo y la pluma
+Aristóteles razonó que los objetos más pesados tienen que caer más rápido que los más livianos. Esto es incorrecto. En la Tierra, el aire hace que una pluma caiga revoloteando. Pero en 1971, David Scott, astronauta del Apolo 15, dejó caer un martillo y una pluma en la Luna, donde no hay aire.
+! Si Galileo tiene razón, deberían llegar al suelo en el mismo momento.
+
+@ 16.9 | Los científicos corren a comprobarlo
+Hoy, los científicos corren a poner a prueba cada idea nueva. En 1989, dos investigadores anunciaron que habían encontrado una manera de lograr que la fusión nuclear, el proceso que da energía a las estrellas, ocurriera a temperatura ambiente. En pocas semanas, científicos de más de 25 laboratorios intentaron repetirlo.
+! No tuvieron éxito, y la idea de la "fusión fría" pronto se vino abajo.
+
+@ 2.19 | Las cosas siguen moviéndose
+Antes la gente pensaba que el reposo era el estado natural de las cosas. Galileo demostró que el reposo no es más natural que el movimiento. Un objeto se desliza más lejos sobre un piso pulido que sobre uno áspero, y todavía más lejos sobre hielo liso. Si nada lo frenara, razonó, seguiría moviéndose para siempre.
+! Se necesita una fuerza para que un objeto empiece a moverse, y también para frenarlo, detenerlo, acelerarlo o cambiar su dirección.
+
+@ 2.19 | Cada vez más rápido
+Galileo observó objetos mientras caían libremente o rodaban por una rampa. Descubrió que aceleran de manera constante: en tiempos iguales, ganan cantidades iguales de velocidad. Escribió estas leyes en términos matemáticos precisos.
+
+@ 6.4 | Galileo construye un telescopio
+Los primeros telescopios que llamaron mucho la atención los fabricó en 1608 Hans Lippershey, un fabricante holandés de anteojos. Galileo oyó hablar de ellos y construyó el suyo sin haber visto nunca uno. El primero hacía que las cosas se vieran tres veces más cerca. Más tarde llegó a nueve veces, y luego a treinta.
+! Otros habían usado telescopios para mirar cosas en la Tierra. Galileo apuntó el suyo hacia el cielo.
+
+@ 12.1 | Cuatro lunas que lo cambiaron todo
+Galileo descubrió cuatro lunas que giran alrededor de Júpiter y que tardan desde un poco menos de 2 días hasta alrededor de 17 días. Esto demostró que no todo tiene que girar alrededor de la Tierra. Algunas personas habían dicho que una Tierra en movimiento dejaría atrás a la Luna. Sin embargo, ahí estaban las lunas de Júpiter, siguiéndole el paso a su planeta en movimiento.
+! La NASA le puso el nombre de Galileo a una nave espacial que exploró Júpiter.
+
+@ 9.7 | La Luna de Galileo
+Galileo miró la Luna con su telescopio. Vio cráteres, cordilleras, valles y zonas planas y oscuras que pensó que podrían ser agua. Al parecer, la Luna podría no ser tan diferente de la Tierra.
+
+@ 2.19 | Galileo en problemas
+Los líderes de la Iglesia de esa época insistían en que la Tierra era el centro de la creación. Galileo tuvo que presentarse ante la Inquisición, y fue condenado a arresto domiciliario. Sus libros siguieron en la lista de libros prohibidos de la Iglesia hasta 1836.
+! Solo en 1992 la Iglesia católica admitió públicamente que se había equivocado al censurar las ideas de Galileo.
+
+@ 30.16 | El universo no gira a nuestro alrededor
+Las ideas de Copérnico y Galileo iniciaron una revolución. Quedó claro que el universo es un lugar inmenso. Si la Tierra se mueve alrededor del Sol como los demás planetas, entonces ellos también podrían ser mundos, quizás incluso con vida.
+! La Tierra dejó de ocupar el centro del universo, y la humanidad también.
+
+@ 10.2 | Encuentra un planeta esta noche
+Casi a cualquier hora de la noche puedes encontrar uno o más planetas brillantes en el cielo. Una manera de distinguir un planeta de una estrella brillante es que los planetas titilan menos. Venus es el objeto más brillante del cielo después del Sol y la Luna.
+! Venus aparece como una "estrella de la tarde" en el oeste después de la puesta del Sol, o como una "estrella de la mañana" en el este antes de la salida del Sol.
+
+@ 7.4 | El planeta que pocos notan
+Mercurio es bastante brillante, pero pocas personas llegan a notarlo. En nuestro cielo nunca se aleja mucho del Sol, nunca más de 28°. Por eso siempre se ve sobre el cielo claro del crepúsculo.
+
+@ 7.7 | Cinco planetas sin necesidad de telescopio
+Los antiguos conocían cinco planetas: Mercurio, Venus, Marte, Júpiter y Saturno. Marte tiene un color rojo inconfundible. Júpiter es, la mayoría de las veces, el segundo planeta más brillante. Saturno es más tenue, y su brillo cambia según cómo estén inclinados hacia nosotros sus grandes anillos.
+
 ## Gravedad y órbitas | 🍎
 
 @ 3.4 | Las órbitas son óvalos

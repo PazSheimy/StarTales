@@ -254,6 +254,240 @@ A | 🔭 Astronomy | A science. Astronomers measure and test ideas about stars, 
 B | ♌ Astrology | An ancient belief that the planets decide your future. Careful tests show it does not work.
 = They sound alike, but only astronomy is science.
 
+@ 25.1 | When the Sky Was Part of Everyday Life
+Today, few people spend much time looking at the night sky. In ancient days, before electric lights, the stars and planets were an important part of everyone's daily life. Ancient civilizations around the world noticed the lights in the sky and tried to understand them.
+
+@ 2.3 | The Sky Looks Like a Turning Ball
+Watch the sky for hours and the stars rise in the east, cross the sky, and set in the west. The early Greeks pictured the sky as a great sphere turning around us. We call it the celestial sphere. Today we know it is not the sky that turns. It is Earth, turning on its axis every 24 hours.
+! Some Greeks thought the sphere was made of clear crystal, with the stars set in it like tiny jewels.
+
+@ 2.2 | Zenith and Horizon
+On a clear night, the sky looks like a great hollow dome with you at the center. The top of the dome, the point directly above your head, is called the zenith. The place where the dome meets Earth is called the horizon.
+
+@ 4.1 | We Are Not the Center
+Our senses suggest that Earth is the center of the universe, with the heavens turning around it. This Earth-centered view is called geocentric. Almost everyone believed it until the European Renaissance. It seems simple and logical. However, it happens to be wrong.
+
+@ 2.2 | A Theater for the Stars
+The stars are not really on a dome. They are at very different distances from us in space. But it is still handy to talk about the dome of the sky to keep track of things. There is even a special theater, called a planetarium, where a copy of the stars and planets is projected onto a white dome.
+
+@ 14.4 | Shooting Stars Are Dust
+During one night, the stars keep their places next to one another as the sky turns. Only meteors, the brief "shooting stars" that flash into view for a few seconds, move quickly past the other objects in the sky.
+! Meteors are not stars at all. They are small pieces of cosmic dust, burning up as they hit Earth's atmosphere.
+
+@ 2.4 | Poles and Equator in the Sky
+Imagine a line through Earth that connects the North and South Poles. That is Earth's axis. Stretch the line out into the sky, and the two points it reaches are the north and south celestial poles. The sky seems to turn around them. Halfway between them lies the celestial equator.
+
+@vs 2.5 | Sky at the North Pole vs. Sky at the Equator
+A | 🧊 At the North Pole | The north celestial pole is right overhead. The stars circle around it, and none of them rise or set. You can only ever see the northern half of the sky.
+B | 🌴 At the Equator | The celestial poles sit on the horizon. All the stars rise and set. They go straight up in the east and straight down in the west.
+= The turning sky looks different depending on where you stand on Earth.
+
+@ 2.5 | Stars That Never Set
+In between the pole and the equator, the north celestial pole sits partway up the northern sky. Its height above the horizon equals your latitude. In San Francisco, at 38° north, it is 38° above the northern horizon. Stars close enough to it never set.
+! For people in the continental United States, the Big Dipper, the Little Dipper, and Cassiopeia never set.
+
+@ 2.12 | The Star That Stays Put
+Right now there happens to be a star very close to the north celestial pole. It is called Polaris, the pole star. It moves the least of any star as the northern sky turns each day.
+! Some Native American tribes called it the "fastener of the sky."
+
+@ 9.16 | Measuring the Sky with Your Pinkie
+Astronomers measure how far apart things look in the sky using angles. A full circle has 360°, so the dome of the sky is 180° from one horizon to the opposite one. The full Moon is about half a degree across.
+! That is about the width of your smallest finger held at arm's length.
+
+@ 16.1 | Where Do the Stars Go in the Daytime?
+Nowhere! The stars keep circling during the day, but the brilliance of the Sun makes them difficult to see. Sunlight is scattered by the molecules of our atmosphere. It fills our sky with light and hides the stars.
+! The Moon can often be seen in daylight, though.
+
+@ 2.6 | The Sun's Path Through the Stars
+The Sun does more than rise and set. Each day it moves about 1° to the east compared with the stars. The path it seems to take around the sky each year is called the ecliptic. Really it is Earth that is going around the Sun.
+! It is like walking around a campfire at night: the flames seem to pass in front of each person sitting around the fire in turn.
+
+@ 2.7 | Earth Is Tilted
+Earth's axis is tilted by about 23.5°. Because of this tilt, the Sun's yearly path does not follow the celestial equator. This is the reason the Sun moves north and south in the sky as the seasons change.
+! Being tilted is not unusual. Uranus and Pluto are tilted so much that they orbit the Sun "on their side."
+
+@ 2.13 | Planet Means Wanderer
+The Greeks of 2000 years ago noticed two kinds of lights in the sky. The fixed stars keep the same patterns for many generations. The wandering stars, or planets, slowly change their positions from day to day.
+! The word "planet" means "wanderer" in ancient Greek.
+
+@ 2.6 | Why a Week Has Seven Days
+The ancients counted seven objects that move on their own in the sky: the Sun, the Moon, and five planets they could see with their eyes. They dedicated a unit of time, the week, to these seven objects.
+! That is why there are 7 days in a week.
+
+@ 4.14 | The Fastest Wanderer
+The Moon is Earth's nearest neighbor in space, so it seems to move the fastest of the wanderers. It completes a trip around the sky in about one month. Each day it moves about 12°, which is 24 times its own width in the sky.
+
+@ 2.6 | The Zodiac Belt
+The Sun, the Moon, and the planets are always found in a narrow belt of the sky, 18 degrees wide, centered on the ecliptic. It is called the zodiac. That is because the planets' paths around the Sun, and the Moon's path around Earth, all lie in nearly the same plane.
+! "Zodiac" has the same root as "zoo." Many star patterns in the belt reminded the ancients of animals, such as a fish or a goat.
+
+@ 2.1 | How Many Stars Can You See?
+With no clouds in the sky and nothing blocking your view, you could see about 3000 stars with your eyes alone. A telescope reveals millions more that are too faint for the eye to see.
+
+@ 25.9 | Every Culture Drew Its Own Sky
+To find their way around so many stars, ancient people picked out groups of stars that made familiar patterns. Each civilization found its own. The ancient Chinese, Egyptians, and Greeks, among others, each had their own groupings, or constellations.
+! The patterns helped people find their way among the stars and pass their star stories on to their children.
+
+@ 17.12 | The Big Dipper Is Not a Constellation
+Some people use the word asterism for an especially easy-to-spot star pattern inside a constellation. The Big Dipper is an asterism. It lies inside the constellation of Ursa Major, the Big Bear.
+
+@ 2.8 | Why Don't Constellations Look Like Their Names?
+Constellations seldom look like the people or animals they are named for. Most likely, the Greeks did not name them for their looks. They named parts of the sky in honor of characters in their myths, then fit the stars to the figures as best they could.
+
+@ 18.17 | The Star and the Flood
+The Egyptians of 3000 years ago used a calendar based on a 365-day year. They kept careful track of when the bright star Sirius rose in the sky before dawn. Its yearly cycle matched the flooding of the Nile River.
+
+@ 15.5 | Sky Records from Ancient China
+The Chinese worked out the length of the year at about the same time as the Egyptians. They also recorded comets, bright meteors, and dark spots on the Sun. Later they kept careful records of "guest stars," stars that suddenly flare up and can be seen for a few weeks or months.
+! Astronomers still use some of these records to study stars that exploded a long time ago.
+
+@ 4.13 | The Maya and Venus
+The Maya of Mexico and Central America developed a sophisticated calendar based on the planet Venus. A thousand years ago, they watched the sky from places built specially for that purpose.
+
+@ 2.1 | Sailing by the Stars
+The Polynesians learned to navigate by the stars across hundreds of kilometers of open ocean. This skill let them settle new islands far away from where they began.
+
+@ 4.12 | Calendars Made of Stone
+In Britain, before writing was widely used, ancient people used stones to keep track of the motions of the Sun and Moon. Some of the great stone circles they built are still there, and date from as far back as 2800 BCE.
+! The best known is Stonehenge.
+
+@ 4.24 | Earth's Round Shadow
+More than 2000 years ago, the Greek thinker Aristotle gave strong arguments that Earth must be round. During an eclipse of the Moon, Earth's shadow on the Moon is always round. Only a sphere always makes a round shadow.
+! If Earth were a flat disk, sunlight would sometimes hit it edge-on, and its shadow would be a line.
+
+@ 28.26 | New Stars as You Travel South
+Aristotle had a second argument for a round Earth. Travelers who go far to the south can see stars that are not visible farther north. And the North Star sinks lower in the sky as they go. On a flat Earth, everyone would see the same stars overhead.
+
+@ 8.2 | Watch a Ship Sail Away
+On a flat Earth, a ship sailing away would just get smaller and smaller. That is not what we see. The ship sinks below the horizon. The hull disappears first, and the mast stays in view a while longer.
+! The ship is sailing around the curve of Earth.
+
+@ 15.24 | Call a Friend in Every Time Zone
+Imagine calling friends all over the world at the same moment and asking, "Where is the Sun?" On a flat Earth, they would all give about the same answer. On our round Earth, some see the Sun high in the sky. For others it is rising, setting, or out of sight.
+! The International Space Station circles Earth about every 90 minutes. Photographs from space show that Earth is round from every side.
+
+@ 4.22 | Which Is Farther, the Sun or the Moon?
+Aristotle knew the Sun must be farther from Earth than the Moon is. Now and then, the Moon passes exactly between Earth and the Sun and hides the Sun from view for a while. We call this a solar eclipse.
+
+@ 2.17 | An Idea Ahead of Its Time
+A Greek thinker named Aristarchus of Samos suggested that Earth moves around the Sun. But Aristotle and most ancient Greek scholars rejected the idea. The Earth-centered view ruled Western thinking for nearly two thousand years.
+
+@ 19.6 | Why the Greeks Said No
+If Earth moved around the Sun, nearby stars should seem to shift against more distant stars. This shift is called parallax. The Greeks looked hard for it and saw nothing. So either Earth was not moving, or the stars were tremendously far away. Most ancient philosophers were not ready to imagine a cosmos that enormous.
+! You see parallax on a train: nearby trees seem to slide past the distant hills.
+
+@ 2.10 | Everyone Points the Same Way
+The Sun is 150 million kilometers away. It is so far that its light rays reach Earth along lines that are essentially parallel. If people all over Earth who could see the Sun pointed at it, their fingers would all be essentially parallel to one another.
+
+@ 2.11 | How Close Was Eratosthenes?
+Eratosthenes found that Earth's circumference was 250,000 stadia. The stadium was a Greek unit of length, and nobody is sure which kind he used. By one interpretation, his answer was within 1% of the correct value of 40,000 kilometers. By another, it was about 20% too large.
+! He measured our planet using only shadows, sunlight, and the power of human thought.
+
+@ 19.7 | The First Great Star Catalog
+Hipparchus was perhaps the greatest astronomer of ancient times. Around 150 BCE he built an observatory on the island of Rhodes. He measured the positions of objects in the sky as accurately as he could and made a pioneering catalog of about 850 stars.
+! He gave each star a position in the sky, just as we give a place on Earth its latitude and longitude.
+
+@ 17.2 | First-Class Stars
+Hipparchus sorted the stars by how bright they look. He called the brightest ones "stars of the first magnitude," the next brightest "stars of the second magnitude," and so on.
+! A modified form of his system is still in use today.
+
+@ 8.2 | Why Does Earth Wobble?
+Our planet is not an exact sphere. It bulges a bit at the equator. The pulls of the Sun and the Moon on Earth make it wobble like a spinning top. It was Hipparchus who discovered that the north celestial pole slowly changes its place in the sky.
+! Polaris will be closest to the north celestial pole around the year 2100.
+
+@ 2.14 | Circles on Circles
+Ptolemy lived in Alexandria in about the year 140. He built a model that could predict where the planets would be on any date. The Greeks believed that motions in the sky had to be circles, so he needed dozens of them, some moving around other circles. His model lasted more than a thousand years.
+! A king named Alfonso X was reported to have said that if he had been consulted at the Creation, he would have recommended something simpler.
+
+@ 2.14 | The Greatest Book
+Ptolemy wrote a mammoth collection of astronomical knowledge. Today it is called by its Arabic name, Almagest, which means "The Greatest." It also describes the work of earlier astronomers.
+! It is our main source of information about Hipparchus and other Greek astronomers.
+
+@ 2.8 | Keepers of the Knowledge
+While astronomy made no major advances in medieval Europe, Arabic and Jewish cultures preserved, translated, and added to many of the astronomical ideas of the Greeks.
+! Many of the names of the brightest stars come from Arabic. So does the word "zenith."
+
+@ 2.15 | Where Astrology Began
+Astrology began in Babylonia about two and a half thousand years ago. The Babylonians believed the planets and their motions influenced the fortunes of kings and nations. Later, the Greeks developed the idea that the planets influence every single person.
+
+@ 2.15 | Marker of the Hour
+A horoscope is a chart that shows the positions of the planets in the sky at the moment a person was born. The word comes from two Greek words, one meaning "time" and one meaning "watcher" or "marker."
+! So "horoscope" can be translated as "marker of the hour."
+
+@ 2.12 | Your Sign Has Slipped
+The zodiac signs were named after constellations more than 2000 years ago. Since then, because of Earth's slow wobble, the real stars have slipped by about the width of one sign. In most kinds of astrology, the signs and the real constellations are now out of step.
+! The sign of Aries, for example, now sits in the constellation of Pisces.
+
+@ 10.13 | The Doctor Pulls Harder Than Mars
+There are no known forces, not gravity or anything else, that could let the planets shape our personality or our future.
+! A simple calculation shows that the gravitational pull of the doctor delivering a newborn baby is greater than that of Mars.
+
+@ 2.15 | Putting Astrology to the Test
+Scientists have tested astrology in many ways. In one test, a researcher swapped the horoscope readings of 22 people for phrases that said the opposite. The people said the readings fit them just as often as people who got the real ones.
+! The results of hundreds of tests are all the same: there is no evidence that astrology can predict anything.
+
+@ 6.11 | Astrology's Gift
+Astrology has no basis in scientific fact. But it is an interesting piece of history. It is best remembered for the push it gave people to learn the cycles and patterns of the sky.
+! From it grew the science of astronomy.
+
+@ 2.16 | A Book Published at the End
+Nicolaus Copernicus was a Polish cleric, born in the town of Torun. He trained in law and medicine, but his main interests were astronomy and mathematics. He described his Sun-centered ideas in a book published in 1543, the year of his death.
+! His ideas were not widely accepted until more than a century after he died.
+
+@ 2.17 | Why Don't We Feel Earth Move?
+People objected to Copernicus: if Earth were moving, surely we would feel it! But a moving person is not always aware of moving. You may have seen a train, bus, or ship next to you seem to move, and then discovered that it was you who was moving.
+
+@ 2.17 | Copernicus Gets the Order Right
+Copernicus put the planets in the correct order from the Sun: Mercury, Venus, Earth, Mars, Jupiter, and Saturn. Those were the six planets known at the time. He also worked out that the nearer a planet is to the Sun, the faster it moves in its orbit.
+
+@ 2.18 | Nobody Tested It
+Copernicus could not prove that Earth goes around the Sun. In his time, experiments did not count for much, and few people thought there were ways to prove which system was correct. The idea was debated for more than half a century without any tests.
+! The Earth-centered system was still taught at Harvard University in the first years after it was founded in 1636.
+
+@ 7.2 | The Hammer and the Feather
+Aristotle reasoned that heavier objects must fall faster than lighter ones. This is incorrect. On Earth, air makes a feather flutter. But in 1971, Apollo 15 astronaut David Scott dropped a hammer and a feather on the Moon, where there is no air.
+! If Galileo is right, they should land at the same moment.
+
+@ 16.9 | Scientists Rush to Test
+Today, scientists rush to test each new idea. In 1989, two researchers announced that they had found a way to make nuclear fusion, the process that powers the stars, happen at room temperature. Within a few weeks, scientists at more than 25 laboratories tried to repeat it.
+! They had no success, and the "cold fusion" idea soon went down in flames.
+
+@ 2.19 | Things Keep Moving
+People used to think rest was the natural state of things. Galileo showed that rest is no more natural than motion. An object slides farther on a polished floor than a rough one, and farther still on smooth ice. With nothing to resist it, he reasoned, it would keep moving forever.
+! It takes a force to start an object moving, and also to slow it, stop it, speed it up, or change its direction.
+
+@ 2.19 | Faster and Faster
+Galileo watched objects as they fell freely or rolled down a ramp. He found that they speed up steadily: in equal amounts of time, they gain equal amounts of speed. He wrote these laws in precise mathematical terms.
+
+@ 6.4 | Galileo Builds a Telescope
+The first telescopes to get much attention were made in 1608 by Hans Lippershey, a Dutch maker of eyeglasses. Galileo heard about them and built his own without ever having seen one. His first made things look three times nearer. Later he reached nine times, and then thirty.
+! Others had used telescopes to look at things on Earth. Galileo turned his toward the sky.
+
+@ 12.1 | Four Moons That Changed Everything
+Galileo found four moons going around Jupiter, taking from just under 2 days to about 17 days. This showed that not everything has to go around Earth. Some people had argued that a moving Earth would leave the Moon behind. Yet here were Jupiter's moons keeping up with their moving planet.
+! NASA named a spacecraft that explored Jupiter after Galileo.
+
+@ 9.7 | Galileo's Moon
+Galileo looked at the Moon through his telescope. He saw craters, mountain ranges, valleys, and flat, dark areas that he thought might be water. The Moon, it seemed, might not be so different from Earth.
+
+@ 2.19 | Galileo in Trouble
+Church leaders of the time insisted that Earth was the center of creation. Galileo had to appear before the Inquisition, and he was condemned to house arrest. His books stayed on the Church's forbidden list until 1836.
+! Not until 1992 did the Catholic Church publicly admit that it had been wrong to censor Galileo's ideas.
+
+@ 30.16 | The Universe Does Not Revolve Around Us
+The ideas of Copernicus and Galileo began a revolution. It became clear that the universe is a vast place. If Earth moves around the Sun like the other planets, then they might be worlds themselves, perhaps even with life.
+! Earth was moved from the center of the universe, and so was humanity.
+
+@ 10.2 | Spot a Planet Tonight
+At almost any time of night, you can spot one or more bright planets in the sky. One way to tell a planet from a bright star is that planets twinkle less. Venus is the brightest object in the sky after the Sun and the Moon.
+! Venus appears either as an "evening star" in the west after sunset or as a "morning star" in the east before sunrise.
+
+@ 7.4 | The Planet Few People Notice
+Mercury is quite bright, but few people ever notice it. It never moves very far from the Sun in our sky, never more than 28°. So it is always seen against a bright twilight sky.
+
+@ 7.7 | Five Planets, No Telescope Needed
+The ancients knew five planets: Mercury, Venus, Mars, Jupiter, and Saturn. Mars has a distinctive red color. Jupiter is most often the second-brightest planet. Saturn is dimmer, and its brightness changes depending on how its large rings are tilted toward us.
+
 ## Gravity & Orbits | 🍎
 
 @ 3.4 | Orbits Are Ovals
