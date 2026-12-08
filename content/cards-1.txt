@@ -34,6 +34,165 @@ Squeeze the whole history of the universe (about 13.8 billion years) into one ye
 @ 1.14 | Galaxies Come in Groups
 Every fuzzy blob in this picture is a whole galaxy with billions of stars. Galaxies like to hang out together in groups called clusters. This cluster is about 60 million light-years away.
 
+@ 1.2 | A Canyon as Long as a Country
+Mars has a canyon system so large that, on Earth, it would stretch from Los Angeles to Washington, DC. It is called Valles Marineris, the Mariner Valley.
+! It is as long as the United States is wide.
+
+@ 2.1 | What Is Astronomy?
+Astronomy is the study of the objects that lie beyond our planet Earth, and of how those objects interact with one another. It is also our attempt to put together a clear history of the universe, from its birth in the Big Bang to the present moment.
+
+@ 29.1 | Science Is a Progress Report
+Our attempts to understand the universe are not complete. Science is a progress report. It changes constantly as new techniques and instruments let us look at the universe more deeply.
+
+@ 30.3 | The Universe Made You
+The universe changes in big ways over very long periods of time. Along the way, it made the carbon, the calcium, and the oxygen needed to build something as interesting and complicated as you.
+
+@ 3.2 | How Science Works
+Science is not just a pile of facts. It is a method for understanding nature. It begins with many observations over a period of time. From the patterns they find, scientists build models. Then the models are tested again and again.
+! A model is always an approximation of nature.
+
+@ 2.14 | When a Model Stops Working
+Ancient astronomers had a model: Earth sits in the center and everything moves around it in circles. To match new observations, they kept adding circle after circle. In the end, even a huge number of circles could no longer explain everything people saw. A new model, with the Sun at the center, fit the evidence better.
+
+@ 28.13 | A Good Idea Must Be Testable
+A hypothesis is a proposed explanation that can be tested. If the result of an experiment truly disagrees with the hypothesis, a scientist must throw the hypothesis out and try another one. If the result agrees, that does not necessarily prove the hypothesis is absolutely correct. But the more experiments agree, the more likely we are to accept it.
+! A scientist on an island with only black sheep might decide that all sheep are black. Seeing just one white sheep on the mainland would prove that idea wrong.
+
+@ 18.1 | A Lab You Cannot Touch
+It is impossible to put a group of stars into a test tube. So astronomy is sometimes called an observational science. Astronomers often test their ideas by observing many samples of the kind of object they want to study and carefully noting how the samples differ.
+
+@ 8.15 | Reading the Past
+Much of astronomy is a historical science. What we observe has already happened, and we can do nothing to change it. It is the same for a geologist, who cannot alter what has happened to our planet, and for a paleontologist, who cannot bring an ancient animal back to life.
+
+@ 7.10 | Astronomers Are Detectives
+An astronomer is like a detective trying to solve a crime that happened before the detective arrived. There is lots of evidence, and it must be sorted and organized to test ideas about what really happened. And, like a detective, a scientist must prove the case to others.
+! Sometimes new evidence forces both the detective and the scientist to change their minds.
+
+@ 21.17 | Scientists Check Each Other
+Science corrects itself. Scientists spend a great deal of time questioning and challenging one another. Before a report is published in a science journal, other scientists in the same field examine it carefully. This is called peer review.
+! A college science student today knows more about science and math than Sir Isaac Newton did.
+
+@ 3.10 | The Same Rules Everywhere
+The same laws of nature apply everywhere in the universe. The rules that decide how stars move, even stars too far away for your eye to see, are the same rules that decide the path of a baseball after a batter hits it.
+! Because the rules are the same everywhere, we can understand distant objects without traveling to them.
+
+@ 24.2 | Even the Rules Can Be Updated
+Our scientific models and laws can change. New experiments and observations can lead to new and better models. About a century ago, Albert Einstein proposed the general theory of relativity. It led scientists to predict, and eventually to observe, a strange new kind of object: black holes.
+
+@ 5.19 | An Atom Is Not a Tiny Solar System
+You may have heard that an atom is like a miniature solar system. Some parts of our modern model of the atom do remind us of planets in their orbits. But many other parts are completely different. Everyday words are not always good enough to describe nature.
+
+@ 3.13 | The Language of Math
+Because words can fall short, scientists often prefer to describe their models with equations. If you go on in science, more and more of your studies will use the precise language of mathematics.
+
+@ 25.1 | Writing Giant Numbers
+In astronomy, the numbers are bigger than any you may have met before. To make them easier to handle, astronomers use a way of writing called scientific notation, or powers-of-ten notation. It gets rid of the many zeros.
+
+@ 8.2 | A String One Light-Year Long
+Light covers almost 10,000,000,000,000 kilometers in one year. That distance is called a light-year.
+! A string one light-year long could wrap around Earth 236 million times.
+
+@ 2.8 | Starlight Is Old News
+If a star is 100 light-years away, the light we see from it tonight left that star 100 years ago. For a star 500 light-years away, the light is carrying 500-year-old news.
+! We cannot know anything about a star until its light reaches us.
+
+@ 6.28 | Why Build Bigger Telescopes?
+The more light a telescope collects, the fainter the objects we can observe. On average, fainter objects are farther away. So they can tell us about times even deeper in the past.
+
+@ 9.9 | Our Nearest Neighbor
+The Moon is our nearest neighbor in space. It is about 384,000 kilometers away, which is about 30 times the width of Earth. The Moon is 3476 kilometers wide, about one fourth the size of Earth. It takes about a month to go around Earth.
+
+@ 9.3 | The Three-Second Delay
+Light or radio waves take 1.3 seconds to travel between Earth and the Moon. When Mission Control asked the Apollo astronauts a question, the answer came about 3 seconds later.
+! The astronauts were not thinking slowly. The radio waves needed almost 3 seconds for the round trip.
+
+@ 15.1 | How Far Is the Sun?
+The Sun is about 150 million kilometers away. That is about 400 times farther than the Moon. Astronomers call the average distance between Earth and the Sun an astronomical unit. The Sun is about 1.5 million kilometers wide.
+! If the Sun were the size of a basketball, Earth would be a small apple seed about 30 meters away.
+
+@ 4.8 | You Are Speeding Right Now
+Earth takes one year to go around the Sun. To make it around, we travel at about 110,000 kilometers per hour (66,000 miles per hour). We do not notice, because gravity holds us firmly to Earth and nothing in the vacuum of space slows Earth down.
+
+@ 7.7 | What Makes a Planet a Planet?
+A planet is a body of significant size that orbits a star and does not make its own light. A large body that steadily makes its own light is called a star. We can see the nearby planets in our sky only because they reflect the light of the Sun.
+
+@ 21.20 | Finding Hidden Planets
+Planets that orbit other stars are hard to see. Most were found in other ways: from the pull their gravity has on their star, or from the light they block when they pass in front of it.
+! Only a few have been photographed directly.
+
+@ 17.3 | Stars Are Faraway Suns
+The Sun is our local star. All the other stars are also enormous balls of glowing gas that make huge amounts of energy by nuclear reactions deep inside. They look faint only because they are so very far away.
+! If the Sun were a basketball, the nearest star, Proxima Centauri, would be almost 7000 kilometers away. It is really 4.3 light-years from us.
+
+@ 18.3 | Counting the Neighbors
+Within 10 light-years of the Sun there are roughly ten stars. Within 100 light-years there are roughly 10,000. Within 1000 light-years there are some ten million. Only when we reach out 100,000 light-years do we take in the whole Milky Way Galaxy.
+
+@ 1.9 | A Disk with a Ball in the Middle
+Our Galaxy looks like a giant disk with a small ball in the middle. Seen from above, it would probably look like the galaxy in this picture. The Sun is a little less than 30,000 light-years from the center, in a place with nothing much to make it stand out.
+
+@ 20.12 | Space Smog
+The space between the stars is not completely empty. It holds a thin gas, mostly hydrogen, mixed with tiny solid particles called interstellar dust. Over thousands of light-years, the dust adds up and can block the light of more distant stars, like smog hiding faraway buildings.
+! Luckily, some forms of light do get through the smog, so astronomers have made a pretty good map of the Galaxy.
+
+@ 25.13 | More Than Meets the Eye
+There is evidence that much of our Galaxy is made of material we cannot yet observe directly with our instruments. Astronomers call it dark matter. It does not belong only to our Galaxy. It seems to be an important part of other groups of stars too.
+
+@ 1.11 | Stars with Company
+Not all stars live alone, as the Sun does. Many are born in systems with two, three, or more stars going around each other. In some places, so many stars formed together that we call them star clusters. Some of the largest hold hundreds of thousands of stars.
+
+@ 22.1 | You Are Made of Star Dust
+No star lasts forever. Stars make energy, and that uses up fuel, so in the end every star runs out. Do not panic: our Sun still has at least 5 or 6 billion years to go. Many of the atoms in our bodies were once inside stars that exploded at the ends of their lives.
+! In this sense, all of us are made of recycled "star dust."
+
+@ 27.1 | House, Town, World
+Think of the solar system as your house and the Galaxy as your town, made of many houses. Just as the world has many, many towns, the universe is made of enormous numbers of galaxies. They stretch as far into space as our telescopes can see.
+! Some astronomers used to call galaxies "island universes."
+
+@ 1.12 | The Milky Way's Little Companions
+The nearest galaxy to us is a small one, about 70,000 light-years from the Sun. It was discovered in 1993. Two more small galaxies, the Magellanic Clouds, are about 160,000 light-years away. Magellan's crew were the first Europeans to record them, as he sailed around the world.
+! All three may one day be swallowed by our much larger Galaxy.
+
+@ 28.15 | Clusters of Clusters
+The Milky Way belongs to a small cluster of more than 50 galaxies called the Local Group. Some clusters of galaxies gather into even larger groups called superclusters. The Local Group is part of the Virgo Supercluster, which stretches 110 million light-years across. It also includes the giant Virgo cluster of galaxies.
+
+@ 27.5 | The Farthest Beacons
+Quasars are the brilliant centers of some galaxies. Their enormous energy comes from gas that is heated to millions of degrees as it falls toward a massive black hole and swirls around it. Quasars are so bright that we can see them 10 billion light-years away or more.
+
+@ 29.17 | The Afterglow of Creation
+Beyond the most distant galaxies, astronomers have detected a faint glow from the Big Bang itself. It fills the universe, so it comes to us from all directions in space.
+! Finding this "afterglow of creation" is considered one of the most significant events in twentieth-century science.
+
+@ 20.20 | Fantastically Empty
+Most of the universe is fantastically empty. In the gas between the stars of our Galaxy, there is about one atom in every cubic centimeter. In the space between galaxies, you would have to search a whole cubic meter to find one atom, on average.
+! Dense places, such as the human body, are tremendously rare.
+
+@ 20.8 | What Is a Molecule?
+Molecules are the smallest particles that any matter can be divided into while still keeping its chemical properties. A molecule of water, for example, is two hydrogen atoms and one oxygen atom bonded together.
+! The molecule in this picture is made of 60 carbon atoms.
+
+@ 5.16 | What Is an Atom?
+Molecules are built of atoms. An atom is the smallest particle of an element that can still be identified as that element. An atom of gold is the smallest possible piece of gold. Nearly 100 different kinds of atoms exist in nature.
+! Only a handful of them make up more than 99% of everything we come in contact with.
+
+@ 5.11 | The Universe's Greatest Hits
+Hydrogen is the most common element in the universe. For every million hydrogen atoms, there are about 80,000 helium atoms, 740 oxygen atoms, and 450 carbon atoms.
+! The list of the most common elements includes the four most common in life on Earth: hydrogen, carbon, nitrogen, and oxygen.
+
+@ 5.17 | Count the Protons
+Every atom has a nucleus in the center, with electrons around it. The nucleus holds protons and, in most kinds of atoms, neutrons too. Each element is defined by the number of protons in its atoms. Any atom with 6 protons is carbon. Any atom with 50 protons is tin.
+
+@ 5.15 | Solid Things Are Mostly Empty
+Inside an atom, the distance from the nucleus to its electrons is typically 100,000 times the size of the nucleus itself. That is why even solid matter is mostly empty space.
+! A typical atom is far emptier than the solar system out to Neptune.
+
+@ 29.27 | Only Four Forces
+Everything that happens in the universe, from the smallest atomic nucleus to the largest superclusters of galaxies, can be explained by just four forces: gravity, electromagnetism, and two forces that act inside the nucleus.
+! Why four, and not a million or just one? That question has puzzled scientists for many years.
+
+@ 2.16 | Astronomy Is Brand New
+Squeeze the history of the universe into one year. The alphabet is not invented until the fiftieth second of 11:59 p.m. on December 31. Modern astronomy begins a mere fraction of a second before the New Year.
+! We have had very little time to study the stars, so how much of the story we have pieced together is remarkable.
+
 ## Sky Watchers | 🔭
 
 @ 2.4 | Why Stars Draw Circles
