@@ -526,6 +526,199 @@ A | 🧱 Mass | How much "stuff" is in you. It is the same everywhere: on Earth,
 B | ⚖️ Weight | How hard gravity pulls on you. It changes depending on where you are.
 = On the Moon your mass is the same, but you weigh only one-sixth as much.
 
+@ 3.2 | The Last Great Sky Watcher Without a Telescope
+Tycho Brahe was born into a noble Danish family. At the age of 30 he set up a fine observatory on the island of Hven. There he kept a continuous record of the positions of the Sun, Moon, and planets for almost 20 years. As a young man, he had carefully studied something that flared up to great brilliance in the night sky. We now know it was an exploding star.
+! He was the last and greatest of the astronomers in Europe who worked before the telescope.
+
+@ 2.14 | The Tables Were Wrong
+Tycho Brahe's observations were so thorough and precise that he noticed something. The planets were not where the published tables said they should be. Those tables were based on the work of Ptolemy.
+! Brahe's data were extremely valuable, but he was not able to analyze them and build a better model himself.
+
+@ 3.2 | Brahe Guards His Numbers
+In the year before he died, Brahe found an able young mathematician, Johannes Kepler, to help him. But Brahe was reluctant to give Kepler much material at one time. He feared Kepler would discover the secrets of the planets' motion by himself and take some of the glory.
+! Only after Brahe died in 1601 did Kepler get all the records. Studying them took most of his time for more than 20 years.
+
+@ 21.23 | A Spacecraft Named Kepler
+Johannes Kepler was born into a poor family in Germany. He studied to work for the church. At university he learned about the Copernican system and became convinced that the planets go around the Sun.
+! The first spacecraft built to search for planets orbiting other stars was named "Kepler" in his honor.
+
+@ 10.13 | Not Only Circles
+The path of an object through space is called its orbit. Kepler first assumed the orbits of the planets were circles, but that did not match Brahe's observations. Working with the data for Mars, he found that its orbit is a somewhat flattened circle, called an ellipse.
+! The universe could be a bit more complicated than the Greek philosophers had wanted it to be.
+
+@ 3.4 | Two Special Points
+A circle has one special point, its center. An ellipse has two special points inside it, called foci. Kepler invented that word. Each planet moves around the Sun in an ellipse, with the Sun at one focus.
+! The other focus is empty.
+
+@ 3.3 | Stretched or Round?
+How stretched out an ellipse is has a name: its eccentricity. A circle can be called an ellipse of zero eccentricity. The greater the eccentricity, the longer and thinner the ellipse.
+! Drawn to scale, the orbit of Mars would be practically impossible to tell apart from a circle. But the small difference turned out to be critical.
+
+@ 3.4 | How Big Is an Orbit?
+The widest distance across an ellipse is called its major axis. Half of that is the semimajor axis, and it is usually used to give the size of an orbit. It is also the planet's average distance from the Sun.
+! For Mars, it is 228 million kilometers.
+
+@ 1.8 | Farther Means Slower
+In 1619, Kepler discovered a rule that links how far a planet is from the Sun to how long it takes to go around once. It is now called Kepler's third law. Mars is about half again as far from the Sun as Earth is, and it takes 1.88 Earth years to go around.
+! An object 50 times farther from the Sun than Earth would take about 350 years to go around once.
+
+@ 3.6 | Laws That Describe but Do Not Explain
+With Kepler's three laws, people could calculate the positions of the planets much more precisely. But the laws only describe how the planets move. They do not tell us what forces of nature make the planets follow these rules.
+! That step was left to Isaac Newton.
+
+@ 3.6 | The Boy Who Left the Farm
+Isaac Newton was born in Lincolnshire, England, in the year after Galileo died. His mother wanted him to stay home and help with the family farm. Against her advice, he entered Trinity College at Cambridge in 1661. Eight years later he was made professor of mathematics.
+
+@ 5.9 | Sent Home from School
+In 1665 and 1666, the years of the plague, students were sent home from college. During that time, the young Newton worked out some of his first ideas about machines and optics.
+! He kept working on his ideas in private, and even invented new mathematical tools to help him.
+
+@ 13.17 | The Friend Who Paid for the Book
+Newton's friend Edmund Halley persuaded him to collect and publish his discoveries about motion and gravity. The book is known as the Principia. It was published in 1687, and Halley paid for it.
+! At the start of the book, Newton sets out three laws for the motion of all objects. In the original Latin, they take only 59 words.
+
+@ 24.5 | Things Keep Doing What They Are Doing
+Newton's first law says an object stays at rest, or keeps moving at a steady speed in a straight line, unless an outside force makes it change. It is sometimes called the law of inertia. Inertia is the tendency of objects to keep doing what they are already doing.
+
+@ 30.16 | Coasting Forever
+Roll a ball along the sidewalk and it finally stops, because the sidewalk rubs on it. That rubbing force is called friction. But in the space between the stars, there is so little matter that friction hardly counts. There, objects can keep coasting indefinitely.
+
+@vs 3.1 | Speed vs. Velocity
+A | 🏃 Speed | How fast something moves. "20 kilometers per hour" is a speed.
+B | 🧭 Velocity | Speed plus direction. "20 kilometers per hour due south" is a velocity.
+= Momentum is an object's mass times its velocity.
+
+@ 3.7 | A Push Changes Motion
+A force is a push or a pull. It has both a size and a direction. It takes a force to start something moving, speed it up, slow it down, stop it, or change its direction. The harder you push a book across a smooth table, the faster it speeds up.
+! Push a pen with the same force and it speeds up more, because it has less mass.
+
+@ 3.7 | Forces Come in Pairs
+Forces in nature never happen alone. There is always a pair of forces that are equal and opposite. When you hit a baseball, the bat pushes on the ball, and the ball pushes back on the bat. That is the recoil you feel as you swing.
+
+@ 8.2 | You Pull on Earth Too
+When you jump, gravity pulls you toward Earth. But you also pull Earth toward you! You do much more of the moving, because Earth has enormously more mass.
+! Things fall toward Earth all the time, but the motion of our planet in return is far too small to be measured.
+
+@ 8.3 | How Much, How Big, How Tightly Packed
+Mass is a measure of how much material is in an object. Volume is how much space it takes up. Density is how much mass there is in each bit of volume. A penny and a blown-up balloon may have the same mass, but they have very different volumes.
+! Mass is how much, volume is how big, and density is how tightly packed.
+
+@ 8.4 | Heavy as Gold
+In this book, density is measured in grams per cubic centimeter. Water is 1. Typical wood is 0.8, and typical rock is 2.5. Iron is 7.9, lead is 11.3, and gold is 19.3.
+! Earth as a whole is 5.5.
+
+@ 3.8 | Why Planets Speed Up Near the Sun
+A spinning skater pulls in her arms and spins faster. A planet does something similar. As it comes closer to the Sun on its elliptical orbit, it speeds up. When it is farther away, it moves more slowly.
+! You can try it on a swivel stool: start spinning slowly with your arms out, then pull them in.
+
+@ 3.11 | Something Is Bending the Path
+Newton's laws say that the most natural way to move is in a straight line. But the planets move in ellipses, not straight lines. So some force must be bending their paths.
+! That force, Newton proposed, was gravity.
+
+@ 9.17 | Gravity Reaches the Moon
+In Newton's time, people connected gravity with Earth alone. Newton's insight was that Earth's gravity might reach as far as the Moon and keep it in its orbit. He went further: he proposed that there is a pull between all material bodies. If so, the pull between the Sun and each planet could keep the planets in their orbits.
+
+@ 5.5 | Weaker with Distance
+Gravity gets weaker with the square of the distance. The Moon is 60 times farther from the center of Earth than an apple on Earth's surface. 60 times 60 is 3600, so Earth's pull should speed up the Moon 3600 times less than it speeds up the apple.
+! This is precisely what is observed for the Moon in its orbit.
+
+@ 3.11 | Newton Invents New Math
+To work out exactly how gravity depends on distance, Newton needed mathematical tools that did not exist yet. That did not stop him. He invented what we today call calculus to deal with the problem.
+
+@ 7.11 | More Mass, More Pull
+Gravity is a built-in property of mass. The more mass an object has, the stronger the pull of its gravity. On Earth, the largest collection of mass is the planet we stand on, so its pull is the one we notice.
+! Everything with mass attracts everything else with mass, anywhere in the universe.
+
+@ 7.6 | Gravity Never Quits
+Gravity quickly gets weaker with distance, but it never becomes zero. The Sun's pull is stronger at Mercury than at Pluto. Yet it can be felt far beyond Pluto. Astronomers have good evidence that it keeps enormous numbers of smaller icy bodies moving around huge orbits there.
+! The Sun's pull joins the pull of billions of other stars to make the gravity of our Milky Way Galaxy.
+
+@ 24.4 | The Falling Airplane Trick
+Astronauts in orbit are only a few hundred kilometers above Earth. Gravity is not much weaker there. They feel weightless for the same reason as people in an elevator whose cable has broken: they are falling.
+! In the film Apollo 13, the "weightless" scenes were actually filmed in a falling airplane.
+
+@ 12.1 | Weighing the Sun
+Newton added something to Kepler's third law: the masses of the two objects. This means that if we measure how objects move under each other's gravity, we can work out their masses. We can find the mass of the Sun from the distances and orbit times of the planets.
+! We can find the mass of Jupiter by watching the motions of its moons.
+
+@vs 3.5 | Perihelion vs. Aphelion
+A | 🔥 Perihelion | The place in its orbit where a planet is closest to the Sun. Here it moves the fastest.
+B | ❄️ Aphelion | The place in its orbit where a planet is farthest from the Sun. Here it moves the most slowly.
+= "Helios" is Greek for the Sun. For the Moon or a satellite going around Earth, the words are perigee and apogee.
+
+@ 12.2 | Moon or Satellite?
+In this book, a moon is a natural object that goes around a planet. A satellite is a human-made object that goes around a planet.
+! Moons orbit all the planets except Mercury and Venus.
+
+@vs 7.4 | Mercury vs. Neptune
+A | ☿️ Mercury | The planet closest to the Sun. It goes around in just 88 Earth days, at an average speed of 48 kilometers per second.
+B | 🔵 Neptune | The farthest planet. It takes 165 years to go around, at an average speed of just 5 kilometers per second.
+= The closer a planet is to the Sun, the faster it moves.
+
+@ 10.3 | Lucky Mars
+All the planets have orbits that are nearly circles. Mercury's orbit is the most stretched. Luckily, the orbit of Mars is more stretched than those of many other planets. Otherwise, Brahe's observations would not have been good enough for Kepler to tell that it was an ellipse rather than a circle.
+
+@ 7.3 | A Flat Solar System
+The orbits of the planets all lie close to one common plane. All the major planets are within 10° of it. The dwarf planet Pluto has a strange orbit that is tilted by about 17°.
+! The dwarf planet Eris, which orbits even farther away than Pluto, is tilted by 44°.
+
+@ 13.3 | A Gap Full of Asteroids
+Asteroids and comets are believed to be small chunks of material left over from when the solar system formed. Most asteroids lie in a region called the asteroid belt, in the middle of a gap between the orbits of Mars and Jupiter.
+! Because those two planets are so far apart, small bodies can have stable orbits in the region between them.
+
+@ 13.20 | Comets Take the Long Way
+Comets generally have bigger and more stretched orbits than asteroids do. So they spend most of their time far from the Sun, moving very slowly. As they come close to the Sun, they speed up and whip through the inner part of their orbits.
+
+@ 3.12 | The First Satellite
+Sputnik, the first artificial Earth satellite, was launched on October 4, 1957, by what was then called the Soviet Union. Since then, thousands of satellites have been placed into orbit around Earth.
+! Spacecraft have also orbited the Moon, Venus, Mars, Jupiter, Saturn, and a number of asteroids and comets.
+
+@ 23.23 | Up Forever
+Once a satellite is in orbit, it behaves no differently from a natural one, such as our Moon. If it is high enough to be free of the rubbing of the atmosphere, it will stay in orbit forever.
+! Staying up is easy. But it takes a great deal of energy to lift a spacecraft off Earth and speed it up enough to orbit.
+
+@ 8.13 | What Are Satellites For?
+Each year, more than 50 new satellites are launched into orbit. They are used for tracking the weather, ecology, global positioning systems, communications, and military purposes, to name a few.
+! Most are launched into low Earth orbit, because that takes the least launch energy. There they circle the planet in about 90 minutes.
+
+@ 10.1 | Coasting to the Planets
+The solar system has been explored largely by robot spacecraft. To leave Earth, they must reach escape speed, about 11 kilometers per second. After that they coast to their targets. Small rockets on board make only minor changes to their path.
+
+@ 12.31 | A Boost from a Planet
+When a spacecraft passes close to a planet, the planet's gravity bends its path, and the spacecraft can gain or lose energy. Controllers have used this to send a spacecraft on to a second target. Voyager 2 used a series of these gravity assists to fly past Jupiter, Saturn, Uranus, and Neptune.
+! The Galileo spacecraft flew past Venus once and Earth twice to gain the energy it needed to reach Jupiter.
+
+@ 7.2 | Hitting the Brakes
+To go into orbit around a planet, a spacecraft must slow down with a rocket when it gets near. Bringing a vehicle down from orbit to land takes extra rocket thrust.
+! If a trip back to Earth is planned, the lander must carry enough power to do the whole thing again in reverse.
+
+@ 3.13 | Everybody Pulls on Everybody
+The planets do not only feel the pull of the Sun. All the planets pull on one another as well. These pulls cause slight changes in their orbits. They are very small compared with the pull of the Sun.
+! When a body feels the pull of two or more other bodies, its motion is very complicated. It can be calculated properly only with large computers.
+
+@ 25.2 | The Musician Who Found a Planet
+In 1781, William Herschel, a musician and amateur astronomer, discovered the seventh planet, Uranus, by accident. His discovery showed that there could be planets too dim to see with the eye alone, waiting to be found with a telescope.
+! Uranus had been seen a century earlier, but it was simply recorded as a star.
+
+@ 11.5 | The Planet That Would Not Behave
+Astronomers calculated an orbit for Uranus, but Uranus did not follow it. By 1840, the planet was about 0.03° away from where the calculations said it should be. That is an angle barely noticeable to the eye alone, but it was still larger than the likely errors in the calculations.
+
+@ 3.14 | So Close, Twice
+A young Englishman, John Couch Adams, calculated where an unknown planet tugging on Uranus should be. In 1845 he told the Astronomer Royal where to look, but for a variety of reasons there was no search right away. Later, an astronomer at Cambridge did search.
+! He actually saw the planet, but he did not recognize it.
+
+@ 3.14 | Found in One Night
+The French mathematician Urbain Le Verrier worked on the same problem without knowing about Adams. He asked Johann Galle, an astronomer in Berlin, to look for the planet. Galle received the letter on September 23, 1846, and found the planet that very night. It was less than a degree from where Le Verrier predicted.
+! The new planet was named Neptune, the Latin name for the god of the sea.
+
+@ 11.15 | A Triumph for Newton
+The discovery of Neptune was a major triumph for the theory of gravity. It dramatically confirmed that Newton's laws work in general. The honor for the discovery is shared by the two mathematicians, Adams and Le Verrier.
+! Work like this continues today with the discovery of planets around other stars.
+
+@ 3.6 | Poets Meet Newton
+The new science changed much more than science. Poets debated whether the new picture of the world was appealing or frightening. When Newton died, the poet Alexander Pope wrote a famous couplet.
+! "Nature, and nature's laws lay hid in night. God said, Let Newton be! And all was light."
+
 ## Light & Telescopes | 🌈
 
 @ 5.3 | Light Is a Wave
