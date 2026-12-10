@@ -10,6 +10,7 @@ Card file format (blank line between cards):
 
     ## Topic name | emoji
     @ 1.5 | Card title            <- 1.5 = figure number in the book
+                                     (or a picture name from content/extra/extra.json)
     One short paragraph.
     ! Optional "wow" fact.
     ? Optional "what scientists think" line (for mystery cards).
@@ -33,6 +34,13 @@ IMG = os.path.join(PUBLIC, "img")
 
 with open(os.path.join(BUILD, "sections.json"), encoding="utf-8") as fh:
     figs = {f["id"]: dict(f, sec=f"{s['id']} {s['title']}") for s in json.load(fh) for f in s["figures"]}
+
+# Pictures that are not from the book (for example NASA news images): content/extra/extra.json
+EXTRA = os.path.join(ROOT, "content", "extra")
+extra = {}
+if os.path.isfile(os.path.join(EXTRA, "extra.json")):
+    with open(os.path.join(EXTRA, "extra.json"), encoding="utf-8") as fh:
+        extra = json.load(fh)
 
 errors = []
 
@@ -61,7 +69,11 @@ def parse(folder):
                     card = {"id": slug, "topic": topic["id"],
                             "type": "vs" if kind == "@vs" else "fact", "title": title}
                     f = figs.get(fig)
-                    if f is None:
+                    x = extra.get(fig)
+                    if x is not None:
+                        card.update(img=x["img"], w=x["w"], h=x["h"], imgTitle=x["title"],
+                                    credit=x["credit"], src=x["source"])
+                    elif f is None:
                         errors.append(f"{where}: no figure {fig}")
                     else:
                         card.update(img=f["img"], w=f["w"], h=f["h"],
@@ -105,7 +117,7 @@ if es_cards:
         errors.append(f"Spanish has {len(es_cards)} cards / {len(es_topics)} topics, "
                       f"English has {len(cards)} / {len(topics)}")
     for en, es in zip(cards, es_cards):
-        same = all(en.get(k) == es.get(k) for k in ("fig", "type", "topic"))
+        same = all(en.get(k) == es.get(k) for k in ("fig", "img", "type", "topic"))
         same = same and all(bool(en.get(k)) == bool(es.get(k)) for k in ("wow", "idea", "sum"))
         if not same:
             errors.append(f"Spanish card '{es['title']}' does not match English card '{en['title']}'")
@@ -119,7 +131,8 @@ if os.path.isdir(IMG):
 os.makedirs(IMG)
 used = sorted({c["img"] for c in cards})
 for fn in used:
-    shutil.copyfile(os.path.join(BUILD, "figures", fn), os.path.join(IMG, fn))
+    folder = EXTRA if os.path.isfile(os.path.join(EXTRA, fn)) else os.path.join(BUILD, "figures")
+    shutil.copyfile(os.path.join(folder, fn), os.path.join(IMG, fn))
 
 save("cards.json", topics, cards)
 if es_cards:

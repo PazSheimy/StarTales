@@ -2,104 +2,207 @@
  "topics": [
   {
    "id": 0,
+   "name": "Noticias del espacio",
+   "emoji": "📰"
+  },
+  {
+   "id": 1,
    "name": "Paseo por el universo",
    "emoji": "🌌"
   },
   {
-   "id": 1,
+   "id": 2,
    "name": "Observadores del cielo",
    "emoji": "🔭"
   },
   {
-   "id": 2,
+   "id": 3,
    "name": "Gravedad y órbitas",
    "emoji": "🍎"
   },
   {
-   "id": 3,
+   "id": 4,
    "name": "Luz y telescopios",
    "emoji": "🌈"
   },
   {
-   "id": 4,
+   "id": 5,
    "name": "Sistema solar",
    "emoji": "🪐"
   },
   {
-   "id": 5,
+   "id": 6,
    "name": "La Tierra y la Luna",
    "emoji": "🌍"
   },
   {
-   "id": 6,
+   "id": 7,
    "name": "Marte y Venus",
    "emoji": "🔴"
   },
   {
-   "id": 7,
+   "id": 8,
    "name": "Planetas gigantes",
    "emoji": "🪐"
   },
   {
-   "id": 8,
+   "id": 9,
    "name": "Lunas y anillos",
    "emoji": "🌙"
   },
   {
-   "id": 9,
+   "id": 10,
    "name": "Rocas del espacio",
    "emoji": "☄️"
   },
   {
-   "id": 10,
+   "id": 11,
    "name": "El Sol",
    "emoji": "☀️"
   },
   {
-   "id": 11,
+   "id": 12,
    "name": "Estrellas",
    "emoji": "⭐"
   },
   {
-   "id": 12,
+   "id": 13,
    "name": "La vida de las estrellas",
    "emoji": "🌟"
   },
   {
-   "id": 13,
+   "id": 14,
    "name": "La muerte de las estrellas",
    "emoji": "💥"
   },
   {
-   "id": 14,
+   "id": 15,
    "name": "Agujeros negros",
    "emoji": "🕳️"
   },
   {
-   "id": 15,
+   "id": 16,
    "name": "Galaxias",
    "emoji": "🌀"
   },
   {
-   "id": 16,
+   "id": 17,
    "name": "Big Bang",
    "emoji": "🎆"
   },
   {
-   "id": 17,
+   "id": 18,
    "name": "Vida en el espacio",
    "emoji": "👽"
   },
   {
-   "id": 18,
+   "id": 19,
    "name": "Misterios",
    "emoji": "🕵️"
   }
  ],
  "cards": [
   {
-   "id": "telescopes-are-time-machines",
+   "id": "a-brand-new-space-telescope",
    "topic": 0,
+   "type": "fact",
+   "title": "Un telescopio espacial recién estrenado",
+   "img": "roman-carina.jpg",
+   "w": 1000,
+   "h": 563,
+   "imgTitle": "Carina Nebula Complex",
+   "credit": "NASA, STScI, Caltech/IPAC; Image Processing: Joseph DePasquale (STScI), Alyssa Pagan (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA Goddard)",
+   "src": "NASA news release, Dec. 7, 2026 (nasa.gov)",
+   "text": "El telescopio espacial Nancy Grace Roman de la NASA despegó el 30 de agosto. En diciembre de 2026, la NASA compartió sus primeras imágenes. Esta muestra una parte del Complejo de la Nebulosa de Carina. A tamaño completo tiene más de mil millones de píxeles. Roman la armó en 9 horas. Los telescopios anteriores habrían necesitado más de un mes para cubrir tanto cielo con un detalle parecido.",
+   "wow": "Roman ve luz infrarroja, que atraviesa el polvo que bloquea a otros telescopios."
+  },
+  {
+   "id": "millions-of-stars-next-door",
+   "topic": 0,
+   "type": "fact",
+   "title": "Millones de estrellas en la galaxia vecina",
+   "img": "roman-lmc.jpg",
+   "w": 1000,
+   "h": 563,
+   "imgTitle": "Large Magellanic Cloud core",
+   "credit": "NASA, STScI, Caltech/IPAC; Image Processing: Alyssa Pagan (STScI), Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA Goddard)",
+   "src": "NASA news release, Dec. 7, 2026 (nasa.gov)",
+   "text": "La Gran Nube de Magallanes es una galaxia pequeña que gira alrededor de nuestra Vía Láctea. Tiene alrededor de una décima parte del tamaño de nuestra galaxia. Roman pasó unas 28 horas tomándole imágenes y captó entre 10 y 15 millones de estrellas.",
+   "wow": "En nuestro cielo, esta galaxia cubre un área dos veces más alta y 10 veces más ancha que la luna llena."
+  },
+  {
+   "id": "turning-off-a-star",
+   "topic": 0,
+   "type": "fact",
+   "title": "Apagar una estrella",
+   "img": "roman-beta-carinae.gif",
+   "w": 1080,
+   "h": 1080,
+   "imgTitle": "Nearby star Beta Carinae",
+   "credit": "NASA, JPL, Caltech/IPAC, STScI; Image Processing: Garreth Ruane (JPL), Joon Seo (JPL), Robert Hurt (Caltech/IPAC)",
+   "src": "NASA news release, Dec. 7, 2026 (nasa.gov)",
+   "text": "¡Mira cómo se apaga la estrella! Este video muestra un instrumento del telescopio Roman cancelando la luz de una estrella llamada Beta Carinae, a solo 113 años luz de la Tierra. El instrumento se llama coronógrafo. Está diseñado para bloquear el resplandor de una estrella y así poder ver los planetas débiles que giran a su alrededor.",
+   "wow": "El equipo eligió esta estrella para la prueba porque es brillante y no tiene planetas conocidos."
+  },
+  {
+   "id": "the-ghostly-galaxy",
+   "topic": 0,
+   "type": "fact",
+   "title": "La galaxia fantasma",
+   "img": "roman-fornax-a.jpg",
+   "w": 1000,
+   "h": 563,
+   "imgTitle": "Ghostly galaxy Fornax A",
+   "credit": "NASA, STScI, Caltech/IPAC; Image Processing: Alyssa Pagan (STScI), Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA Goddard)",
+   "src": "NASA news release, Dec. 7, 2026 (nasa.gov)",
+   "text": "Estas dos galaxias están a unos 65 millones de años luz. La del centro se llama Fornax A. La neblina y las capas de estrellas que la rodean son pistas, como fósiles, de una fusión de galaxias que comenzó hace unos 3 mil millones de años.",
+   "wow": "Roman captó toda la escena en una sola toma en apenas 9 horas. Otros telescopios necesitarían más de 100 imágenes y más de un mes."
+  },
+  {
+   "id": "galaxies-everywhere",
+   "topic": 0,
+   "type": "fact",
+   "title": "Galaxias por todas partes",
+   "img": "roman-abell-3128.jpg",
+   "w": 1000,
+   "h": 563,
+   "imgTitle": "Abell 3128 galaxy cluster",
+   "credit": "NASA, Caltech/IPAC, STScI; Image Processing: Robert Hurt (Caltech/IPAC), Alyssa Pagan (STScI), Joseph DePasquale (STScI), Dario Fadda (STScI), Vihang Mehta (Caltech/IPAC), Maxime Rizzo (NASA-GSFC)",
+   "src": "NASA news release, Dec. 7, 2026 (nasa.gov)",
+   "text": "Esta imagen está centrada en Abell 3128, un cúmulo de unos cientos de galaxias a unos 800 millones de años luz. Solo unas pocas de las luces son estrellas de nuestra propia galaxia: las que tienen picos puntiagudos. Detrás de ellas hay cientos de miles de galaxias.",
+   "wow": "Los picos no son reales. Aparecen cuando la luz interactúa con el espejo del telescopio y con los soportes que sostienen un segundo espejo."
+  },
+  {
+   "id": "300-million-stars-in-one-picture",
+   "topic": 0,
+   "type": "fact",
+   "title": "300 millones de estrellas en una imagen",
+   "img": "roman-milky-way-core.jpg",
+   "w": 1000,
+   "h": 563,
+   "imgTitle": "Milky Way core",
+   "credit": "NASA, STScI, Caltech/IPAC; Image Processing: Alyssa Pagan (STScI), Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA Goddard)",
+   "src": "NASA news release, Dec. 7, 2026 (nasa.gov)",
+   "text": "Este es el abarrotado centro de nuestra galaxia, la Vía Láctea. La imagen está armada con 28 vistas de Roman y contiene 300 millones de estrellas.",
+   "wow": "Roman volverá a una parte de esta región una y otra vez, para vigilar cientos de millones de estrellas en busca de parpadeos que delaten planetas escondidos."
+  },
+  {
+   "id": "the-nearest-big-star-factory",
+   "topic": 0,
+   "type": "fact",
+   "title": "La gran fábrica de estrellas más cercana",
+   "img": "roman-orion.jpg",
+   "w": 1000,
+   "h": 563,
+   "imgTitle": "Orion Nebula",
+   "credit": "NASA, STScI, Caltech/IPAC; Image Processing: Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Alyssa Pagan (STScI), Dario Fadda (STScI), Maxime Rizzo (NASA Goddard)",
+   "src": "NASA news release, Dec. 7, 2026 (nasa.gov)",
+   "text": "La Nebulosa de Orión está a 1,500 años luz, en la \"espada\" de la constelación de Orión. Es la región masiva más cercana a la Tierra donde están naciendo estrellas. Roman captó esta vista en apenas 10 horas.",
+   "wow": "El detalle es tan nítido que revela discos de gas y polvo que podrían formar planetas alrededor de algunas estrellas muy jóvenes."
+  },
+  {
+   "id": "telescopes-are-time-machines",
+   "topic": 1,
    "type": "fact",
    "title": "Los telescopios son máquinas del tiempo",
    "img": "1.1.jpg",
@@ -114,7 +217,7 @@
   },
   {
    "id": "what-is-a-light-year",
-   "topic": 0,
+   "topic": 1,
    "type": "fact",
    "title": "¿Qué es un año luz?",
    "img": "1.5.jpg",
@@ -128,7 +231,7 @@
   },
   {
    "id": "our-home-base",
-   "topic": 0,
+   "topic": 1,
    "type": "fact",
    "title": "Nuestra base en el espacio",
    "img": "1.6.jpg",
@@ -142,7 +245,7 @@
   },
   {
    "id": "our-solar-family",
-   "topic": 0,
+   "topic": 1,
    "type": "fact",
    "title": "Nuestra familia solar",
    "img": "1.8.jpg",
@@ -157,7 +260,7 @@
   },
   {
    "id": "we-live-inside-a-galaxy",
-   "topic": 0,
+   "topic": 1,
    "type": "fact",
    "title": "Vivimos dentro de una galaxia",
    "img": "1.10.jpg",
@@ -171,7 +274,7 @@
   },
   {
    "id": "our-big-neighbor",
-   "topic": 0,
+   "topic": 1,
    "type": "fact",
    "title": "Nuestra gran vecina",
    "img": "1.13.jpg",
@@ -186,7 +289,7 @@
   },
   {
    "id": "a-star-nursery",
-   "topic": 0,
+   "topic": 1,
    "type": "fact",
    "title": "Una guardería de estrellas",
    "img": "1.4.jpg",
@@ -200,7 +303,7 @@
   },
   {
    "id": "leftovers-of-an-exploded-star",
-   "topic": 0,
+   "topic": 1,
    "type": "fact",
    "title": "Los restos de una estrella que explotó",
    "img": "1.3.jpg",
@@ -215,7 +318,7 @@
   },
   {
    "id": "the-cosmic-calendar",
-   "topic": 0,
+   "topic": 1,
    "type": "fact",
    "title": "El calendario cósmico",
    "img": "1.15.jpg",
@@ -229,7 +332,7 @@
   },
   {
    "id": "galaxies-come-in-groups",
-   "topic": 0,
+   "topic": 1,
    "type": "fact",
    "title": "Las galaxias viven en grupos",
    "img": "1.14.jpg",
@@ -243,7 +346,7 @@
   },
   {
    "id": "a-canyon-as-long-as-a-country",
-   "topic": 0,
+   "topic": 1,
    "type": "fact",
    "title": "Un cañón tan largo como un país",
    "img": "1.2.jpg",
@@ -258,7 +361,7 @@
   },
   {
    "id": "what-is-astronomy",
-   "topic": 0,
+   "topic": 1,
    "type": "fact",
    "title": "¿Qué es la astronomía?",
    "img": "2.1.jpg",
@@ -272,7 +375,7 @@
   },
   {
    "id": "science-is-a-progress-report",
-   "topic": 0,
+   "topic": 1,
    "type": "fact",
    "title": "La ciencia es un informe de avances",
    "img": "29.1.jpg",
@@ -286,7 +389,7 @@
   },
   {
    "id": "the-universe-made-you",
-   "topic": 0,
+   "topic": 1,
    "type": "fact",
    "title": "El universo te hizo a ti",
    "img": "30.3.jpg",
@@ -300,7 +403,7 @@
   },
   {
    "id": "how-science-works",
-   "topic": 0,
+   "topic": 1,
    "type": "fact",
    "title": "Cómo funciona la ciencia",
    "img": "3.2.jpg",
@@ -315,7 +418,7 @@
   },
   {
    "id": "when-a-model-stops-working",
-   "topic": 0,
+   "topic": 1,
    "type": "fact",
    "title": "Cuando un modelo deja de funcionar",
    "img": "2.14.jpg",
@@ -329,7 +432,7 @@
   },
   {
    "id": "a-good-idea-must-be-testable",
-   "topic": 0,
+   "topic": 1,
    "type": "fact",
    "title": "Una buena idea debe poder ponerse a prueba",
    "img": "28.13.jpg",
@@ -344,7 +447,7 @@
   },
   {
    "id": "a-lab-you-cannot-touch",
-   "topic": 0,
+   "topic": 1,
    "type": "fact",
    "title": "Un laboratorio que no puedes tocar",
    "img": "18.1.jpg",
@@ -358,7 +461,7 @@
   },
   {
    "id": "reading-the-past",
-   "topic": 0,
+   "topic": 1,
    "type": "fact",
    "title": "Leer el pasado",
    "img": "8.15.jpg",
@@ -372,7 +475,7 @@
   },
   {
    "id": "astronomers-are-detectives",
-   "topic": 0,
+   "topic": 1,
    "type": "fact",
    "title": "Los astrónomos son detectives",
    "img": "7.10.jpg",
@@ -387,7 +490,7 @@
   },
   {
    "id": "scientists-check-each-other",
-   "topic": 0,
+   "topic": 1,
    "type": "fact",
    "title": "Los científicos se revisan entre sí",
    "img": "21.17.jpg",
@@ -402,7 +505,7 @@
   },
   {
    "id": "the-same-rules-everywhere",
-   "topic": 0,
+   "topic": 1,
    "type": "fact",
    "title": "Las mismas reglas en todas partes",
    "img": "3.10.jpg",
@@ -417,7 +520,7 @@
   },
   {
    "id": "even-the-rules-can-be-updated",
-   "topic": 0,
+   "topic": 1,
    "type": "fact",
    "title": "Hasta las reglas se pueden actualizar",
    "img": "24.2.jpg",
@@ -431,7 +534,7 @@
   },
   {
    "id": "an-atom-is-not-a-tiny-solar-system",
-   "topic": 0,
+   "topic": 1,
    "type": "fact",
    "title": "Un átomo no es un sistema solar diminuto",
    "img": "5.19.jpg",
@@ -445,7 +548,7 @@
   },
   {
    "id": "the-language-of-math",
-   "topic": 0,
+   "topic": 1,
    "type": "fact",
    "title": "El lenguaje de las matemáticas",
    "img": "3.13.jpg",
@@ -459,7 +562,7 @@
   },
   {
    "id": "writing-giant-numbers",
-   "topic": 0,
+   "topic": 1,
    "type": "fact",
    "title": "Cómo escribir números gigantes",
    "img": "25.1.jpg",
@@ -473,7 +576,7 @@
   },
   {
    "id": "a-string-one-light-year-long",
-   "topic": 0,
+   "topic": 1,
    "type": "fact",
    "title": "Un hilo de un año luz de largo",
    "img": "8.2.jpg",
@@ -488,7 +591,7 @@
   },
   {
    "id": "starlight-is-old-news",
-   "topic": 0,
+   "topic": 1,
    "type": "fact",
    "title": "La luz de las estrellas trae noticias viejas",
    "img": "2.8.jpg",
@@ -503,7 +606,7 @@
   },
   {
    "id": "why-build-bigger-telescopes",
-   "topic": 0,
+   "topic": 1,
    "type": "fact",
    "title": "¿Para qué construir telescopios más grandes?",
    "img": "6.28.jpg",
@@ -517,7 +620,7 @@
   },
   {
    "id": "our-nearest-neighbor",
-   "topic": 0,
+   "topic": 1,
    "type": "fact",
    "title": "Nuestra vecina más cercana",
    "img": "9.9.jpg",
@@ -531,7 +634,7 @@
   },
   {
    "id": "the-three-second-delay",
-   "topic": 0,
+   "topic": 1,
    "type": "fact",
    "title": "Tres segundos de retraso",
    "img": "9.3.jpg",
@@ -546,7 +649,7 @@
   },
   {
    "id": "how-far-is-the-sun",
-   "topic": 0,
+   "topic": 1,
    "type": "fact",
    "title": "¿Qué tan lejos está el Sol?",
    "img": "15.1.jpg",
@@ -561,7 +664,7 @@
   },
   {
    "id": "you-are-speeding-right-now",
-   "topic": 0,
+   "topic": 1,
    "type": "fact",
    "title": "Ahora mismo vas a toda velocidad",
    "img": "4.8.jpg",
@@ -575,7 +678,7 @@
   },
   {
    "id": "what-makes-a-planet-a-planet",
-   "topic": 0,
+   "topic": 1,
    "type": "fact",
    "title": "¿Qué hace que un planeta sea un planeta?",
    "img": "7.7.jpg",
@@ -589,7 +692,7 @@
   },
   {
    "id": "finding-hidden-planets",
-   "topic": 0,
+   "topic": 1,
    "type": "fact",
    "title": "Cómo encontrar planetas escondidos",
    "img": "21.20.jpg",
@@ -604,7 +707,7 @@
   },
   {
    "id": "stars-are-faraway-suns",
-   "topic": 0,
+   "topic": 1,
    "type": "fact",
    "title": "Las estrellas son soles lejanos",
    "img": "17.3.jpg",
@@ -619,7 +722,7 @@
   },
   {
    "id": "counting-the-neighbors",
-   "topic": 0,
+   "topic": 1,
    "type": "fact",
    "title": "Contemos a los vecinos",
    "img": "18.3.jpg",
@@ -633,7 +736,7 @@
   },
   {
    "id": "a-disk-with-a-ball-in-the-middle",
-   "topic": 0,
+   "topic": 1,
    "type": "fact",
    "title": "Un disco con una bola en el medio",
    "img": "1.9.jpg",
@@ -647,7 +750,7 @@
   },
   {
    "id": "space-smog",
-   "topic": 0,
+   "topic": 1,
    "type": "fact",
    "title": "Esmog espacial",
    "img": "20.12.jpg",
@@ -662,7 +765,7 @@
   },
   {
    "id": "more-than-meets-the-eye",
-   "topic": 0,
+   "topic": 1,
    "type": "fact",
    "title": "Más de lo que se ve",
    "img": "25.13.jpg",
@@ -676,7 +779,7 @@
   },
   {
    "id": "stars-with-company",
-   "topic": 0,
+   "topic": 1,
    "type": "fact",
    "title": "Estrellas con compañía",
    "img": "1.11.jpg",
@@ -690,7 +793,7 @@
   },
   {
    "id": "you-are-made-of-star-dust",
-   "topic": 0,
+   "topic": 1,
    "type": "fact",
    "title": "Estás hecho de polvo de estrellas",
    "img": "22.1.jpg",
@@ -705,7 +808,7 @@
   },
   {
    "id": "house-town-world",
-   "topic": 0,
+   "topic": 1,
    "type": "fact",
    "title": "Casa, pueblo, mundo",
    "img": "27.1.jpg",
@@ -720,7 +823,7 @@
   },
   {
    "id": "the-milky-way-s-little-companions",
-   "topic": 0,
+   "topic": 1,
    "type": "fact",
    "title": "Las pequeñas compañeras de la Vía Láctea",
    "img": "1.12.jpg",
@@ -735,7 +838,7 @@
   },
   {
    "id": "clusters-of-clusters",
-   "topic": 0,
+   "topic": 1,
    "type": "fact",
    "title": "Cúmulos de cúmulos",
    "img": "28.15.jpg",
@@ -749,7 +852,7 @@
   },
   {
    "id": "the-farthest-beacons",
-   "topic": 0,
+   "topic": 1,
    "type": "fact",
    "title": "Los faros más lejanos",
    "img": "27.5.jpg",
@@ -763,7 +866,7 @@
   },
   {
    "id": "the-afterglow-of-creation",
-   "topic": 0,
+   "topic": 1,
    "type": "fact",
    "title": "El resplandor de la creación",
    "img": "29.17.jpg",
@@ -778,7 +881,7 @@
   },
   {
    "id": "fantastically-empty",
-   "topic": 0,
+   "topic": 1,
    "type": "fact",
    "title": "Fantásticamente vacío",
    "img": "20.20.jpg",
@@ -793,7 +896,7 @@
   },
   {
    "id": "what-is-a-molecule",
-   "topic": 0,
+   "topic": 1,
    "type": "fact",
    "title": "¿Qué es una molécula?",
    "img": "20.8.jpg",
@@ -808,7 +911,7 @@
   },
   {
    "id": "what-is-an-atom",
-   "topic": 0,
+   "topic": 1,
    "type": "fact",
    "title": "¿Qué es un átomo?",
    "img": "5.16.jpg",
@@ -823,7 +926,7 @@
   },
   {
    "id": "the-universe-s-greatest-hits",
-   "topic": 0,
+   "topic": 1,
    "type": "fact",
    "title": "Los grandes éxitos del universo",
    "img": "5.11.jpg",
@@ -838,7 +941,7 @@
   },
   {
    "id": "count-the-protons",
-   "topic": 0,
+   "topic": 1,
    "type": "fact",
    "title": "Cuenta los protones",
    "img": "5.17.jpg",
@@ -852,7 +955,7 @@
   },
   {
    "id": "solid-things-are-mostly-empty",
-   "topic": 0,
+   "topic": 1,
    "type": "fact",
    "title": "Las cosas sólidas están casi vacías",
    "img": "5.15.jpg",
@@ -867,7 +970,7 @@
   },
   {
    "id": "only-four-forces",
-   "topic": 0,
+   "topic": 1,
    "type": "fact",
    "title": "Solo cuatro fuerzas",
    "img": "29.27.jpg",
@@ -882,7 +985,7 @@
   },
   {
    "id": "astronomy-is-brand-new",
-   "topic": 0,
+   "topic": 1,
    "type": "fact",
    "title": "La astronomía es nuevecita",
    "img": "2.16.jpg",
@@ -897,7 +1000,7 @@
   },
   {
    "id": "why-stars-draw-circles",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "Por qué las estrellas dibujan círculos",
    "img": "2.4.jpg",
@@ -911,7 +1014,7 @@
   },
   {
    "id": "connect-the-dots-in-the-sky",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "Unir los puntos en el cielo",
    "img": "2.8.jpg",
@@ -925,7 +1028,7 @@
   },
   {
    "id": "measuring-earth-with-a-shadow",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "Medir la Tierra con una sombra",
    "img": "2.11.jpg",
@@ -939,7 +1042,7 @@
   },
   {
    "id": "planets-that-go-backward",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "¿Planetas que van hacia atrás?",
    "img": "2.13.jpg",
@@ -953,7 +1056,7 @@
   },
   {
    "id": "earth-wobbles-like-a-top",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "La Tierra se bambolea como un trompo",
    "img": "2.12.jpg",
@@ -968,7 +1071,7 @@
   },
   {
    "id": "the-sun-takes-center-stage",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "El Sol pasa al centro",
    "img": "2.17.jpg",
@@ -982,7 +1085,7 @@
   },
   {
    "id": "galileo-looks-up",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "Galileo mira hacia arriba",
    "img": "2.19.jpg",
@@ -996,7 +1099,7 @@
   },
   {
    "id": "venus-has-phases-too",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "Venus también tiene fases",
    "img": "2.18.jpg",
@@ -1010,7 +1113,7 @@
   },
   {
    "id": "why-we-have-seasons",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "Por qué tenemos estaciones",
    "img": "4.5.jpg",
@@ -1025,7 +1128,7 @@
   },
   {
    "id": "why-the-moon-changes-shape",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "Por qué la Luna cambia de forma",
    "img": "4.14.jpg",
@@ -1039,7 +1142,7 @@
   },
   {
    "id": "the-moon-s-hidden-side",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "El lado oculto de la Luna",
    "img": "4.15.jpg",
@@ -1053,7 +1156,7 @@
   },
   {
    "id": "the-moon-moves-the-ocean",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "La Luna mueve el océano",
    "img": "4.18.jpg",
@@ -1068,7 +1171,7 @@
   },
   {
    "id": "when-day-turns-to-night",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "Cuando el día se vuelve noche",
    "img": "4.23.jpg",
@@ -1083,7 +1186,7 @@
   },
   {
    "id": "proof-that-earth-spins",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "La prueba de que la Tierra gira",
    "img": "4.4.jpg",
@@ -1097,7 +1200,7 @@
   },
   {
    "id": "a-stone-calendar",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "Un calendario de piedra",
    "img": "4.12.jpg",
@@ -1111,7 +1214,7 @@
   },
   {
    "id": "solar-eclipse-vs-lunar-eclipse",
-   "topic": 1,
+   "topic": 2,
    "type": "vs",
    "title": "Eclipse solar vs. eclipse lunar",
    "img": "4.24.jpg",
@@ -1135,7 +1238,7 @@
   },
   {
    "id": "astronomy-vs-astrology",
-   "topic": 1,
+   "topic": 2,
    "type": "vs",
    "title": "Astronomía vs. astrología",
    "img": "2.15.jpg",
@@ -1159,7 +1262,7 @@
   },
   {
    "id": "when-the-sky-was-part-of-everyday-life",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "Cuando el cielo era parte de la vida diaria",
    "img": "25.1.jpg",
@@ -1173,7 +1276,7 @@
   },
   {
    "id": "the-sky-looks-like-a-turning-ball",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "El cielo parece una bola que gira",
    "img": "2.3.jpg",
@@ -1188,7 +1291,7 @@
   },
   {
    "id": "zenith-and-horizon",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "Cenit y horizonte",
    "img": "2.2.jpg",
@@ -1202,7 +1305,7 @@
   },
   {
    "id": "we-are-not-the-center",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "No somos el centro",
    "img": "4.1.jpg",
@@ -1216,7 +1319,7 @@
   },
   {
    "id": "a-theater-for-the-stars",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "Un teatro para las estrellas",
    "img": "2.2.jpg",
@@ -1230,7 +1333,7 @@
   },
   {
    "id": "shooting-stars-are-dust",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "Las estrellas fugaces son polvo",
    "img": "14.4.jpg",
@@ -1245,7 +1348,7 @@
   },
   {
    "id": "poles-and-equator-in-the-sky",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "Polos y ecuador en el cielo",
    "img": "2.4.jpg",
@@ -1259,7 +1362,7 @@
   },
   {
    "id": "sky-at-the-north-pole-vs-sky-at-the-equator",
-   "topic": 1,
+   "topic": 2,
    "type": "vs",
    "title": "El cielo en el Polo Norte vs. el cielo en el ecuador",
    "img": "2.5.jpg",
@@ -1283,7 +1386,7 @@
   },
   {
    "id": "stars-that-never-set",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "Estrellas que nunca se ponen",
    "img": "2.5.jpg",
@@ -1298,7 +1401,7 @@
   },
   {
    "id": "the-star-that-stays-put",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "La estrella que no se mueve de su sitio",
    "img": "2.12.jpg",
@@ -1313,7 +1416,7 @@
   },
   {
    "id": "measuring-the-sky-with-your-pinkie",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "Mide el cielo con tu meñique",
    "img": "9.16.jpg",
@@ -1328,7 +1431,7 @@
   },
   {
    "id": "where-do-the-stars-go-in-the-daytime",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "¿Adónde van las estrellas durante el día?",
    "img": "16.1.jpg",
@@ -1343,7 +1446,7 @@
   },
   {
    "id": "the-sun-s-path-through-the-stars",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "El camino del Sol entre las estrellas",
    "img": "2.6.jpg",
@@ -1358,7 +1461,7 @@
   },
   {
    "id": "earth-is-tilted",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "La Tierra está inclinada",
    "img": "2.7.jpg",
@@ -1373,7 +1476,7 @@
   },
   {
    "id": "planet-means-wanderer",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "Planeta significa errante",
    "img": "2.13.jpg",
@@ -1388,7 +1491,7 @@
   },
   {
    "id": "why-a-week-has-seven-days",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "Por qué la semana tiene siete días",
    "img": "2.6.jpg",
@@ -1403,7 +1506,7 @@
   },
   {
    "id": "the-fastest-wanderer",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "La errante más veloz",
    "img": "4.14.jpg",
@@ -1417,7 +1520,7 @@
   },
   {
    "id": "the-zodiac-belt",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "El cinturón del zodiaco",
    "img": "2.6.jpg",
@@ -1432,7 +1535,7 @@
   },
   {
    "id": "how-many-stars-can-you-see",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "¿Cuántas estrellas puedes ver?",
    "img": "2.1.jpg",
@@ -1446,7 +1549,7 @@
   },
   {
    "id": "every-culture-drew-its-own-sky",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "Cada cultura dibujó su propio cielo",
    "img": "25.9.jpg",
@@ -1461,7 +1564,7 @@
   },
   {
    "id": "the-big-dipper-is-not-a-constellation",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "El Carro no es una constelación",
    "img": "17.12.jpg",
@@ -1475,7 +1578,7 @@
   },
   {
    "id": "why-don-t-constellations-look-like-their-names",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "¿Por qué las constelaciones no se parecen a sus nombres?",
    "img": "2.8.jpg",
@@ -1489,7 +1592,7 @@
   },
   {
    "id": "the-star-and-the-flood",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "La estrella y la inundación",
    "img": "18.17.jpg",
@@ -1503,7 +1606,7 @@
   },
   {
    "id": "sky-records-from-ancient-china",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "Registros del cielo de la antigua China",
    "img": "15.5.jpg",
@@ -1518,7 +1621,7 @@
   },
   {
    "id": "the-maya-and-venus",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "Los mayas y Venus",
    "img": "4.13.jpg",
@@ -1532,7 +1635,7 @@
   },
   {
    "id": "sailing-by-the-stars",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "Navegar con las estrellas",
    "img": "2.1.jpg",
@@ -1546,7 +1649,7 @@
   },
   {
    "id": "calendars-made-of-stone",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "Calendarios de piedra",
    "img": "4.12.jpg",
@@ -1561,7 +1664,7 @@
   },
   {
    "id": "earth-s-round-shadow",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "La sombra redonda de la Tierra",
    "img": "4.24.jpg",
@@ -1576,7 +1679,7 @@
   },
   {
    "id": "new-stars-as-you-travel-south",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "Estrellas nuevas cuando viajas al sur",
    "img": "28.26.jpg",
@@ -1590,7 +1693,7 @@
   },
   {
    "id": "watch-a-ship-sail-away",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "Mira cómo se aleja un barco",
    "img": "8.2.jpg",
@@ -1605,7 +1708,7 @@
   },
   {
    "id": "call-a-friend-in-every-time-zone",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "Llama a un amigo en cada zona horaria",
    "img": "15.24.jpg",
@@ -1620,7 +1723,7 @@
   },
   {
    "id": "which-is-farther-the-sun-or-the-moon",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "¿Qué está más lejos, el Sol o la Luna?",
    "img": "4.22.jpg",
@@ -1634,7 +1737,7 @@
   },
   {
    "id": "an-idea-ahead-of-its-time",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "Una idea adelantada a su tiempo",
    "img": "2.17.jpg",
@@ -1648,7 +1751,7 @@
   },
   {
    "id": "why-the-greeks-said-no",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "Por qué los griegos dijeron que no",
    "img": "19.6.jpg",
@@ -1663,7 +1766,7 @@
   },
   {
    "id": "everyone-points-the-same-way",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "Todos señalan hacia el mismo lado",
    "img": "2.10.jpg",
@@ -1677,7 +1780,7 @@
   },
   {
    "id": "how-close-was-eratosthenes",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "¿Qué tan cerca estuvo Eratóstenes?",
    "img": "2.11.jpg",
@@ -1692,7 +1795,7 @@
   },
   {
    "id": "the-first-great-star-catalog",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "El primer gran catálogo de estrellas",
    "img": "19.7.jpg",
@@ -1707,7 +1810,7 @@
   },
   {
    "id": "first-class-stars",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "Estrellas de primera",
    "img": "17.2.jpg",
@@ -1722,7 +1825,7 @@
   },
   {
    "id": "why-does-earth-wobble",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "¿Por qué se tambalea la Tierra?",
    "img": "8.2.jpg",
@@ -1737,7 +1840,7 @@
   },
   {
    "id": "circles-on-circles",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "Círculos sobre círculos",
    "img": "2.14.jpg",
@@ -1752,7 +1855,7 @@
   },
   {
    "id": "the-greatest-book",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "El libro más grande",
    "img": "2.14.jpg",
@@ -1767,7 +1870,7 @@
   },
   {
    "id": "keepers-of-the-knowledge",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "Los guardianes del conocimiento",
    "img": "2.8.jpg",
@@ -1782,7 +1885,7 @@
   },
   {
    "id": "where-astrology-began",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "Dónde empezó la astrología",
    "img": "2.15.jpg",
@@ -1796,7 +1899,7 @@
   },
   {
    "id": "marker-of-the-hour",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "El marcador de la hora",
    "img": "2.15.jpg",
@@ -1811,7 +1914,7 @@
   },
   {
    "id": "your-sign-has-slipped",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "Tu signo se ha desplazado",
    "img": "2.12.jpg",
@@ -1826,7 +1929,7 @@
   },
   {
    "id": "the-doctor-pulls-harder-than-mars",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "El médico atrae más que Marte",
    "img": "10.13.jpg",
@@ -1841,7 +1944,7 @@
   },
   {
    "id": "putting-astrology-to-the-test",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "La astrología a prueba",
    "img": "2.15.jpg",
@@ -1856,7 +1959,7 @@
   },
   {
    "id": "astrology-s-gift",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "El regalo de la astrología",
    "img": "6.11.jpg",
@@ -1871,7 +1974,7 @@
   },
   {
    "id": "a-book-published-at-the-end",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "Un libro publicado al final",
    "img": "2.16.jpg",
@@ -1886,7 +1989,7 @@
   },
   {
    "id": "why-don-t-we-feel-earth-move",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "¿Por qué no sentimos que la Tierra se mueve?",
    "img": "2.17.jpg",
@@ -1900,7 +2003,7 @@
   },
   {
    "id": "copernicus-gets-the-order-right",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "Copérnico acierta con el orden",
    "img": "2.17.jpg",
@@ -1914,7 +2017,7 @@
   },
   {
    "id": "nobody-tested-it",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "Nadie lo puso a prueba",
    "img": "2.18.jpg",
@@ -1929,7 +2032,7 @@
   },
   {
    "id": "the-hammer-and-the-feather",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "El martillo y la pluma",
    "img": "7.2.jpg",
@@ -1944,7 +2047,7 @@
   },
   {
    "id": "scientists-rush-to-test",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "Los científicos corren a comprobarlo",
    "img": "16.9.jpg",
@@ -1959,7 +2062,7 @@
   },
   {
    "id": "things-keep-moving",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "Las cosas siguen moviéndose",
    "img": "2.19.jpg",
@@ -1974,7 +2077,7 @@
   },
   {
    "id": "faster-and-faster",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "Cada vez más rápido",
    "img": "2.19.jpg",
@@ -1988,7 +2091,7 @@
   },
   {
    "id": "galileo-builds-a-telescope",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "Galileo construye un telescopio",
    "img": "6.4.jpg",
@@ -2003,7 +2106,7 @@
   },
   {
    "id": "four-moons-that-changed-everything",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "Cuatro lunas que lo cambiaron todo",
    "img": "12.1.jpg",
@@ -2018,7 +2121,7 @@
   },
   {
    "id": "galileo-s-moon",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "La Luna de Galileo",
    "img": "9.7.jpg",
@@ -2032,7 +2135,7 @@
   },
   {
    "id": "galileo-in-trouble",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "Galileo en problemas",
    "img": "2.19.jpg",
@@ -2047,7 +2150,7 @@
   },
   {
    "id": "the-universe-does-not-revolve-around-us",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "El universo no gira a nuestro alrededor",
    "img": "30.16.jpg",
@@ -2062,7 +2165,7 @@
   },
   {
    "id": "spot-a-planet-tonight",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "Encuentra un planeta esta noche",
    "img": "10.2.jpg",
@@ -2077,7 +2180,7 @@
   },
   {
    "id": "the-planet-few-people-notice",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "El planeta que pocos notan",
    "img": "7.4.jpg",
@@ -2091,7 +2194,7 @@
   },
   {
    "id": "five-planets-no-telescope-needed",
-   "topic": 1,
+   "topic": 2,
    "type": "fact",
    "title": "Cinco planetas sin necesidad de telescopio",
    "img": "7.7.jpg",
@@ -2105,7 +2208,7 @@
   },
   {
    "id": "orbits-are-ovals",
-   "topic": 2,
+   "topic": 3,
    "type": "fact",
    "title": "Las órbitas son óvalos",
    "img": "3.4.jpg",
@@ -2119,7 +2222,7 @@
   },
   {
    "id": "speeding-up-near-the-sun",
-   "topic": 2,
+   "topic": 3,
    "type": "fact",
    "title": "Más rápido cerca del Sol",
    "img": "3.5.jpg",
@@ -2133,7 +2236,7 @@
   },
   {
    "id": "newton-s-big-idea",
-   "topic": 2,
+   "topic": 3,
    "type": "fact",
    "title": "La gran idea de Newton",
    "img": "3.6.jpg",
@@ -2147,7 +2250,7 @@
   },
   {
    "id": "how-rockets-push",
-   "topic": 2,
+   "topic": 3,
    "type": "fact",
    "title": "Cómo empujan los cohetes",
    "img": "3.7.jpg",
@@ -2161,7 +2264,7 @@
   },
   {
    "id": "the-spinning-skater-trick",
-   "topic": 2,
+   "topic": 3,
    "type": "fact",
    "title": "El truco de la patinadora que gira",
    "img": "3.8.jpg",
@@ -2175,7 +2278,7 @@
   },
   {
    "id": "why-astronauts-float",
-   "topic": 2,
+   "topic": 3,
    "type": "fact",
    "title": "Por qué flotan los astronautas",
    "img": "3.9.jpg",
@@ -2189,7 +2292,7 @@
   },
   {
    "id": "around-the-world-in-90-minutes",
-   "topic": 2,
+   "topic": 3,
    "type": "fact",
    "title": "La vuelta al mundo en 90 minutos",
    "img": "3.1.jpg",
@@ -2203,7 +2306,7 @@
   },
   {
    "id": "how-to-stay-in-orbit",
-   "topic": 2,
+   "topic": 3,
    "type": "fact",
    "title": "Cómo quedarse en órbita",
    "img": "3.11.jpg",
@@ -2218,7 +2321,7 @@
   },
   {
    "id": "the-planet-found-with-math",
-   "topic": 2,
+   "topic": 3,
    "type": "fact",
    "title": "El planeta que se encontró con matemáticas",
    "img": "3.14.jpg",
@@ -2232,7 +2335,7 @@
   },
   {
    "id": "space-junk",
-   "topic": 2,
+   "topic": 3,
    "type": "fact",
    "title": "Basura espacial",
    "img": "3.12.jpg",
@@ -2246,7 +2349,7 @@
   },
   {
    "id": "mass-vs-weight",
-   "topic": 2,
+   "topic": 3,
    "type": "vs",
    "title": "Masa vs. peso",
    "img": "3.9.jpg",
@@ -2270,7 +2373,7 @@
   },
   {
    "id": "the-last-great-sky-watcher-without-a-telescope",
-   "topic": 2,
+   "topic": 3,
    "type": "fact",
    "title": "El último gran observador del cielo sin telescopio",
    "img": "3.2.jpg",
@@ -2285,7 +2388,7 @@
   },
   {
    "id": "the-tables-were-wrong",
-   "topic": 2,
+   "topic": 3,
    "type": "fact",
    "title": "Las tablas estaban mal",
    "img": "2.14.jpg",
@@ -2300,7 +2403,7 @@
   },
   {
    "id": "brahe-guards-his-numbers",
-   "topic": 2,
+   "topic": 3,
    "type": "fact",
    "title": "Brahe cuida sus números",
    "img": "3.2.jpg",
@@ -2315,7 +2418,7 @@
   },
   {
    "id": "a-spacecraft-named-kepler",
-   "topic": 2,
+   "topic": 3,
    "type": "fact",
    "title": "Una nave espacial llamada Kepler",
    "img": "21.23.jpg",
@@ -2330,7 +2433,7 @@
   },
   {
    "id": "not-only-circles",
-   "topic": 2,
+   "topic": 3,
    "type": "fact",
    "title": "No solo círculos",
    "img": "10.13.jpg",
@@ -2345,7 +2448,7 @@
   },
   {
    "id": "two-special-points",
-   "topic": 2,
+   "topic": 3,
    "type": "fact",
    "title": "Dos puntos especiales",
    "img": "3.4.jpg",
@@ -2360,7 +2463,7 @@
   },
   {
    "id": "stretched-or-round",
-   "topic": 2,
+   "topic": 3,
    "type": "fact",
    "title": "¿Estirada o redonda?",
    "img": "3.3.jpg",
@@ -2375,7 +2478,7 @@
   },
   {
    "id": "how-big-is-an-orbit",
-   "topic": 2,
+   "topic": 3,
    "type": "fact",
    "title": "¿Qué tan grande es una órbita?",
    "img": "3.4.jpg",
@@ -2390,7 +2493,7 @@
   },
   {
    "id": "farther-means-slower",
-   "topic": 2,
+   "topic": 3,
    "type": "fact",
    "title": "Más lejos significa más lento",
    "img": "1.8.jpg",
@@ -2405,7 +2508,7 @@
   },
   {
    "id": "laws-that-describe-but-do-not-explain",
-   "topic": 2,
+   "topic": 3,
    "type": "fact",
    "title": "Leyes que describen pero no explican",
    "img": "3.6.jpg",
@@ -2420,7 +2523,7 @@
   },
   {
    "id": "the-boy-who-left-the-farm",
-   "topic": 2,
+   "topic": 3,
    "type": "fact",
    "title": "El niño que dejó la granja",
    "img": "3.6.jpg",
@@ -2434,7 +2537,7 @@
   },
   {
    "id": "sent-home-from-school",
-   "topic": 2,
+   "topic": 3,
    "type": "fact",
    "title": "Enviado a casa desde la escuela",
    "img": "5.9.jpg",
@@ -2449,7 +2552,7 @@
   },
   {
    "id": "the-friend-who-paid-for-the-book",
-   "topic": 2,
+   "topic": 3,
    "type": "fact",
    "title": "El amigo que pagó el libro",
    "img": "13.17.jpg",
@@ -2464,7 +2567,7 @@
   },
   {
    "id": "things-keep-doing-what-they-are-doing",
-   "topic": 2,
+   "topic": 3,
    "type": "fact",
    "title": "Las cosas siguen haciendo lo que están haciendo",
    "img": "24.5.jpg",
@@ -2478,7 +2581,7 @@
   },
   {
    "id": "coasting-forever",
-   "topic": 2,
+   "topic": 3,
    "type": "fact",
    "title": "Avanzar sin parar",
    "img": "30.16.jpg",
@@ -2492,7 +2595,7 @@
   },
   {
    "id": "speed-vs-velocity",
-   "topic": 2,
+   "topic": 3,
    "type": "vs",
    "title": "Rapidez vs. velocidad",
    "img": "3.1.jpg",
@@ -2516,7 +2619,7 @@
   },
   {
    "id": "a-push-changes-motion",
-   "topic": 2,
+   "topic": 3,
    "type": "fact",
    "title": "Un empujón cambia el movimiento",
    "img": "3.7.jpg",
@@ -2531,7 +2634,7 @@
   },
   {
    "id": "forces-come-in-pairs",
-   "topic": 2,
+   "topic": 3,
    "type": "fact",
    "title": "Las fuerzas vienen en pares",
    "img": "3.7.jpg",
@@ -2545,7 +2648,7 @@
   },
   {
    "id": "you-pull-on-earth-too",
-   "topic": 2,
+   "topic": 3,
    "type": "fact",
    "title": "Tú también atraes a la Tierra",
    "img": "8.2.jpg",
@@ -2560,7 +2663,7 @@
   },
   {
    "id": "how-much-how-big-how-tightly-packed",
-   "topic": 2,
+   "topic": 3,
    "type": "fact",
    "title": "Cuánto, qué tan grande, qué tan apretado",
    "img": "8.3.jpg",
@@ -2575,7 +2678,7 @@
   },
   {
    "id": "heavy-as-gold",
-   "topic": 2,
+   "topic": 3,
    "type": "fact",
    "title": "Pesado como el oro",
    "img": "8.4.jpg",
@@ -2590,7 +2693,7 @@
   },
   {
    "id": "why-planets-speed-up-near-the-sun",
-   "topic": 2,
+   "topic": 3,
    "type": "fact",
    "title": "Por qué los planetas van más rápido cerca del Sol",
    "img": "3.8.jpg",
@@ -2605,7 +2708,7 @@
   },
   {
    "id": "something-is-bending-the-path",
-   "topic": 2,
+   "topic": 3,
    "type": "fact",
    "title": "Algo está curvando el camino",
    "img": "3.11.jpg",
@@ -2620,7 +2723,7 @@
   },
   {
    "id": "gravity-reaches-the-moon",
-   "topic": 2,
+   "topic": 3,
    "type": "fact",
    "title": "La gravedad llega hasta la Luna",
    "img": "9.17.jpg",
@@ -2634,7 +2737,7 @@
   },
   {
    "id": "weaker-with-distance",
-   "topic": 2,
+   "topic": 3,
    "type": "fact",
    "title": "Más débil con la distancia",
    "img": "5.5.jpg",
@@ -2649,7 +2752,7 @@
   },
   {
    "id": "newton-invents-new-math",
-   "topic": 2,
+   "topic": 3,
    "type": "fact",
    "title": "Newton inventa matemáticas nuevas",
    "img": "3.11.jpg",
@@ -2663,7 +2766,7 @@
   },
   {
    "id": "more-mass-more-pull",
-   "topic": 2,
+   "topic": 3,
    "type": "fact",
    "title": "Más masa, más atracción",
    "img": "7.11.jpg",
@@ -2678,7 +2781,7 @@
   },
   {
    "id": "gravity-never-quits",
-   "topic": 2,
+   "topic": 3,
    "type": "fact",
    "title": "La gravedad nunca se rinde",
    "img": "7.6.jpg",
@@ -2693,7 +2796,7 @@
   },
   {
    "id": "the-falling-airplane-trick",
-   "topic": 2,
+   "topic": 3,
    "type": "fact",
    "title": "El truco del avión que cae",
    "img": "24.4.jpg",
@@ -2708,7 +2811,7 @@
   },
   {
    "id": "weighing-the-sun",
-   "topic": 2,
+   "topic": 3,
    "type": "fact",
    "title": "Pesar el Sol",
    "img": "12.1.jpg",
@@ -2723,7 +2826,7 @@
   },
   {
    "id": "perihelion-vs-aphelion",
-   "topic": 2,
+   "topic": 3,
    "type": "vs",
    "title": "Perihelio vs. afelio",
    "img": "3.5.jpg",
@@ -2747,7 +2850,7 @@
   },
   {
    "id": "moon-or-satellite",
-   "topic": 2,
+   "topic": 3,
    "type": "fact",
    "title": "¿Luna o satélite?",
    "img": "12.2.jpg",
@@ -2762,7 +2865,7 @@
   },
   {
    "id": "mercury-vs-neptune",
-   "topic": 2,
+   "topic": 3,
    "type": "vs",
    "title": "Mercurio vs. Neptuno",
    "img": "7.4.jpg",
@@ -2786,7 +2889,7 @@
   },
   {
    "id": "lucky-mars",
-   "topic": 2,
+   "topic": 3,
    "type": "fact",
    "title": "Marte, qué suerte",
    "img": "10.3.jpg",
@@ -2800,7 +2903,7 @@
   },
   {
    "id": "a-flat-solar-system",
-   "topic": 2,
+   "topic": 3,
    "type": "fact",
    "title": "Un sistema solar plano",
    "img": "7.3.jpg",
@@ -2815,7 +2918,7 @@
   },
   {
    "id": "a-gap-full-of-asteroids",
-   "topic": 2,
+   "topic": 3,
    "type": "fact",
    "title": "Un hueco lleno de asteroides",
    "img": "13.3.jpg",
@@ -2830,7 +2933,7 @@
   },
   {
    "id": "comets-take-the-long-way",
-   "topic": 2,
+   "topic": 3,
    "type": "fact",
    "title": "Los cometas toman el camino largo",
    "img": "13.20.jpg",
@@ -2844,7 +2947,7 @@
   },
   {
    "id": "the-first-satellite",
-   "topic": 2,
+   "topic": 3,
    "type": "fact",
    "title": "El primer satélite",
    "img": "3.12.jpg",
@@ -2859,7 +2962,7 @@
   },
   {
    "id": "up-forever",
-   "topic": 2,
+   "topic": 3,
    "type": "fact",
    "title": "Arriba para siempre",
    "img": "23.23.jpg",
@@ -2874,7 +2977,7 @@
   },
   {
    "id": "what-are-satellites-for",
-   "topic": 2,
+   "topic": 3,
    "type": "fact",
    "title": "¿Para qué sirven los satélites?",
    "img": "8.13.jpg",
@@ -2889,7 +2992,7 @@
   },
   {
    "id": "coasting-to-the-planets",
-   "topic": 2,
+   "topic": 3,
    "type": "fact",
    "title": "Rumbo a los planetas con los motores apagados",
    "img": "10.1.jpg",
@@ -2903,7 +3006,7 @@
   },
   {
    "id": "a-boost-from-a-planet",
-   "topic": 2,
+   "topic": 3,
    "type": "fact",
    "title": "Un impulso de un planeta",
    "img": "12.31.jpg",
@@ -2918,7 +3021,7 @@
   },
   {
    "id": "hitting-the-brakes",
-   "topic": 2,
+   "topic": 3,
    "type": "fact",
    "title": "A pisar el freno",
    "img": "7.2.jpg",
@@ -2933,7 +3036,7 @@
   },
   {
    "id": "everybody-pulls-on-everybody",
-   "topic": 2,
+   "topic": 3,
    "type": "fact",
    "title": "Todos atraen a todos",
    "img": "3.13.jpg",
@@ -2948,7 +3051,7 @@
   },
   {
    "id": "the-musician-who-found-a-planet",
-   "topic": 2,
+   "topic": 3,
    "type": "fact",
    "title": "El músico que encontró un planeta",
    "img": "25.2.jpg",
@@ -2963,7 +3066,7 @@
   },
   {
    "id": "the-planet-that-would-not-behave",
-   "topic": 2,
+   "topic": 3,
    "type": "fact",
    "title": "El planeta que no se portaba bien",
    "img": "11.5.jpg",
@@ -2977,7 +3080,7 @@
   },
   {
    "id": "so-close-twice",
-   "topic": 2,
+   "topic": 3,
    "type": "fact",
    "title": "Tan cerca, dos veces",
    "img": "3.14.jpg",
@@ -2992,7 +3095,7 @@
   },
   {
    "id": "found-in-one-night",
-   "topic": 2,
+   "topic": 3,
    "type": "fact",
    "title": "Encontrado en una noche",
    "img": "3.14.jpg",
@@ -3007,7 +3110,7 @@
   },
   {
    "id": "a-triumph-for-newton",
-   "topic": 2,
+   "topic": 3,
    "type": "fact",
    "title": "Un triunfo para Newton",
    "img": "11.15.jpg",
@@ -3022,7 +3125,7 @@
   },
   {
    "id": "poets-meet-newton",
-   "topic": 2,
+   "topic": 3,
    "type": "fact",
    "title": "Los poetas conocen a Newton",
    "img": "3.6.jpg",
@@ -3037,7 +3140,7 @@
   },
   {
    "id": "light-is-a-wave",
-   "topic": 3,
+   "topic": 4,
    "type": "fact",
    "title": "La luz es una onda",
    "img": "5.3.jpg",
@@ -3051,7 +3154,7 @@
   },
   {
    "id": "white-light-hides-a-rainbow",
-   "topic": 3,
+   "topic": 4,
    "type": "fact",
    "title": "La luz blanca esconde un arcoíris",
    "img": "5.9.jpg",
@@ -3065,7 +3168,7 @@
   },
   {
    "id": "how-rainbows-happen",
-   "topic": 3,
+   "topic": 4,
    "type": "fact",
    "title": "Cómo se forma un arcoíris",
    "img": "5.13.jpg",
@@ -3079,7 +3182,7 @@
   },
   {
    "id": "light-we-cannot-see",
-   "topic": 3,
+   "topic": 4,
    "type": "fact",
    "title": "La luz que no podemos ver",
    "img": "5.6.jpg",
@@ -3093,7 +3196,7 @@
   },
   {
    "id": "star-barcodes",
-   "topic": 3,
+   "topic": 4,
    "type": "fact",
    "title": "Los códigos de barras de las estrellas",
    "img": "5.12.jpg",
@@ -3107,7 +3210,7 @@
   },
   {
    "id": "color-tells-temperature",
-   "topic": 3,
+   "topic": 4,
    "type": "fact",
    "title": "El color indica la temperatura",
    "img": "5.8.jpg",
@@ -3121,7 +3224,7 @@
   },
   {
    "id": "the-doppler-effect",
-   "topic": 3,
+   "topic": 4,
    "type": "fact",
    "title": "El efecto Doppler",
    "img": "5.22.jpg",
@@ -3135,7 +3238,7 @@
   },
   {
    "id": "atoms-are-mostly-empty",
-   "topic": 3,
+   "topic": 4,
    "type": "fact",
    "title": "Los átomos están casi vacíos",
    "img": "5.14.jpg",
@@ -3149,7 +3252,7 @@
   },
   {
    "id": "the-sun-in-secret-colors",
-   "topic": 3,
+   "topic": 4,
    "type": "fact",
    "title": "El Sol en colores secretos",
    "img": "5.1.jpg",
@@ -3163,7 +3266,7 @@
   },
   {
    "id": "one-sky-many-views",
-   "topic": 3,
+   "topic": 4,
    "type": "fact",
    "title": "Un cielo, muchas vistas",
    "img": "6.2.jpg",
@@ -3177,7 +3280,7 @@
   },
   {
    "id": "bigger-mirror-fainter-stars",
-   "topic": 3,
+   "topic": 4,
    "type": "fact",
    "title": "Espejo más grande, estrellas más tenues",
    "img": "6.9.jpg",
@@ -3191,7 +3294,7 @@
   },
   {
    "id": "why-telescopes-live-on-mountains",
-   "topic": 3,
+   "topic": 4,
    "type": "fact",
    "title": "Por qué los telescopios viven en las montañas",
    "img": "6.12.jpg",
@@ -3205,7 +3308,7 @@
   },
   {
    "id": "taking-the-twinkle-out",
-   "topic": 3,
+   "topic": 4,
    "type": "fact",
    "title": "Quitarles el titileo a las estrellas",
    "img": "6.13.jpg",
@@ -3219,7 +3322,7 @@
   },
   {
    "id": "infrared-eyes",
-   "topic": 3,
+   "topic": 4,
    "type": "fact",
    "title": "Ojos infrarrojos",
    "img": "6.15.jpg",
@@ -3233,7 +3336,7 @@
   },
   {
    "id": "dishes-that-work-as-a-team",
-   "topic": 3,
+   "topic": 4,
    "type": "fact",
    "title": "Antenas que trabajan en equipo",
    "img": "6.20.jpg",
@@ -3247,7 +3350,7 @@
   },
   {
    "id": "hubble-a-telescope-in-space",
-   "topic": 3,
+   "topic": 4,
    "type": "fact",
    "title": "Hubble: un telescopio en el espacio",
    "img": "6.1.jpg",
@@ -3261,7 +3364,7 @@
   },
   {
    "id": "10-000-galaxies-in-a-speck-of-sky",
-   "topic": 3,
+   "topic": 4,
    "type": "fact",
    "title": "10,000 galaxias en un puntito de cielo",
    "img": "6.25.jpg",
@@ -3276,7 +3379,7 @@
   },
   {
    "id": "the-golden-mirror",
-   "topic": 3,
+   "topic": 4,
    "type": "fact",
    "title": "El espejo dorado",
    "img": "6.27.jpg",
@@ -3290,7 +3393,7 @@
   },
   {
    "id": "refractor-vs-reflector",
-   "topic": 3,
+   "topic": 4,
    "type": "vs",
    "title": "Refractor vs. reflector",
    "img": "6.5.jpg",
@@ -3314,7 +3417,7 @@
   },
   {
    "id": "a-flat-family",
-   "topic": 4,
+   "topic": 5,
    "type": "fact",
    "title": "Una familia plana",
    "img": "7.3.jpg",
@@ -3328,7 +3431,7 @@
   },
   {
    "id": "how-the-solar-system-was-born",
-   "topic": 4,
+   "topic": 5,
    "type": "fact",
    "title": "Cómo nació el sistema solar",
    "img": "7.17.jpg",
@@ -3342,7 +3445,7 @@
   },
   {
    "id": "counting-craters",
-   "topic": 4,
+   "topic": 5,
    "type": "fact",
    "title": "Contar cráteres",
    "img": "7.15.jpg",
@@ -3356,7 +3459,7 @@
   },
   {
    "id": "rock-clocks",
-   "topic": 4,
+   "topic": 5,
    "type": "fact",
    "title": "Relojes de roca",
    "img": "7.16.jpg",
@@ -3370,7 +3473,7 @@
   },
   {
    "id": "footsteps-on-another-world",
-   "topic": 4,
+   "topic": 5,
    "type": "fact",
    "title": "Pisadas en otro mundo",
    "img": "7.2.jpg",
@@ -3384,7 +3487,7 @@
   },
   {
    "id": "a-selfie-from-mars",
-   "topic": 4,
+   "topic": 5,
    "type": "fact",
    "title": "Una selfi desde Marte",
    "img": "7.1.jpg",
@@ -3398,7 +3501,7 @@
   },
   {
    "id": "a-comet-crashes-into-jupiter",
-   "topic": 4,
+   "topic": 5,
    "type": "fact",
    "title": "Un cometa choca contra Júpiter",
    "img": "7.14.jpg",
@@ -3412,7 +3515,7 @@
   },
   {
    "id": "what-is-a-dwarf-planet",
-   "topic": 4,
+   "topic": 5,
    "type": "fact",
    "title": "¿Qué es un planeta enano?",
    "img": "7.6.jpg",
@@ -3426,7 +3529,7 @@
   },
   {
    "id": "rocky-planets-vs-giant-planets",
-   "topic": 4,
+   "topic": 5,
    "type": "vs",
    "title": "Planetas rocosos vs. planetas gigantes",
    "img": "7.5.jpg",
@@ -3450,7 +3553,7 @@
   },
   {
    "id": "the-blue-marble",
-   "topic": 5,
+   "topic": 6,
    "type": "fact",
    "title": "La canica azul",
    "img": "8.2.jpg",
@@ -3464,7 +3567,7 @@
   },
   {
    "id": "inside-earth",
-   "topic": 5,
+   "topic": 6,
    "type": "fact",
    "title": "La Tierra por dentro",
    "img": "8.3.jpg",
@@ -3478,7 +3581,7 @@
   },
   {
    "id": "earth-s-invisible-shield",
-   "topic": 5,
+   "topic": 6,
    "type": "fact",
    "title": "El escudo invisible de la Tierra",
    "img": "8.5.jpg",
@@ -3492,7 +3595,7 @@
   },
   {
    "id": "the-ground-is-moving",
-   "topic": 5,
+   "topic": 6,
    "type": "fact",
    "title": "El suelo se mueve",
    "img": "8.7.jpg",
@@ -3506,7 +3609,7 @@
   },
   {
    "id": "an-ocean-of-air",
-   "topic": 5,
+   "topic": 6,
    "type": "fact",
    "title": "Un océano de aire",
    "img": "8.12.jpg",
@@ -3520,7 +3623,7 @@
   },
   {
    "id": "earth-s-blanket",
-   "topic": 5,
+   "topic": 6,
    "type": "fact",
    "title": "La cobija de la Tierra",
    "img": "8.17.jpg",
@@ -3534,7 +3637,7 @@
   },
   {
    "id": "meteor-crater",
-   "topic": 5,
+   "topic": 6,
    "type": "fact",
    "title": "El Cráter del Meteorito",
    "img": "8.21.jpg",
@@ -3548,7 +3651,7 @@
   },
   {
    "id": "the-day-the-dinosaurs-died",
-   "topic": 5,
+   "topic": 6,
    "type": "fact",
    "title": "El día que murieron los dinosaurios",
    "img": "8.22.jpg",
@@ -3562,7 +3665,7 @@
   },
   {
    "id": "the-tunguska-blast",
-   "topic": 5,
+   "topic": 6,
    "type": "fact",
    "title": "La explosión de Tunguska",
    "img": "8.20.jpg",
@@ -3576,7 +3679,7 @@
   },
   {
    "id": "footprints-that-last",
-   "topic": 5,
+   "topic": 6,
    "type": "fact",
    "title": "Huellas que duran",
    "img": "9.1.jpg",
@@ -3590,7 +3693,7 @@
   },
   {
    "id": "the-two-faces-of-the-moon",
-   "topic": 5,
+   "topic": 6,
    "type": "fact",
    "title": "Las dos caras de la Luna",
    "img": "9.2.jpg",
@@ -3604,7 +3707,7 @@
   },
   {
    "id": "how-to-make-a-crater",
-   "topic": 5,
+   "topic": 6,
    "type": "fact",
    "title": "Cómo se hace un cráter",
    "img": "9.14.jpg",
@@ -3619,7 +3722,7 @@
   },
   {
    "id": "where-did-the-moon-come-from",
-   "topic": 5,
+   "topic": 6,
    "type": "fact",
    "title": "¿De dónde salió la Luna?",
    "img": "7.15.jpg",
@@ -3633,7 +3736,7 @@
   },
   {
    "id": "the-moon-is-darker-than-you-think",
-   "topic": 5,
+   "topic": 6,
    "type": "fact",
    "title": "La Luna es más oscura de lo que crees",
    "img": "9.17.jpg",
@@ -3647,7 +3750,7 @@
   },
   {
    "id": "speedy-mercury",
-   "topic": 5,
+   "topic": 6,
    "type": "fact",
    "title": "El veloz Mercurio",
    "img": "9.22.jpg",
@@ -3662,7 +3765,7 @@
   },
   {
    "id": "mercury-s-giant-metal-heart",
-   "topic": 5,
+   "topic": 6,
    "type": "fact",
    "title": "El gigantesco corazón de metal de Mercurio",
    "img": "9.20.jpg",
@@ -3676,7 +3779,7 @@
   },
   {
    "id": "venus-the-cloud-wrapped-planet",
-   "topic": 6,
+   "topic": 7,
    "type": "fact",
    "title": "Venus: el planeta envuelto en nubes",
    "img": "10.2.jpg",
@@ -3690,7 +3793,7 @@
   },
   {
    "id": "hotter-than-an-oven",
-   "topic": 6,
+   "topic": 7,
    "type": "fact",
    "title": "Más caliente que un horno",
    "img": "10.11.jpg",
@@ -3704,7 +3807,7 @@
   },
   {
    "id": "seeing-through-the-clouds",
-   "topic": 6,
+   "topic": 7,
    "type": "fact",
    "title": "Ver a través de las nubes",
    "img": "10.6.jpg",
@@ -3718,7 +3821,7 @@
   },
   {
    "id": "a-backward-planet",
-   "topic": 6,
+   "topic": 7,
    "type": "fact",
    "title": "Un planeta al revés",
    "img": "10.6.jpg",
@@ -3733,7 +3836,7 @@
   },
   {
    "id": "why-is-mars-red",
-   "topic": 6,
+   "topic": 7,
    "type": "fact",
    "title": "¿Por qué Marte es rojo?",
    "img": "10.13.jpg",
@@ -3747,7 +3850,7 @@
   },
   {
    "id": "the-biggest-volcano",
-   "topic": 6,
+   "topic": 7,
    "type": "fact",
    "title": "El volcán más grande",
    "img": "10.18.jpg",
@@ -3761,7 +3864,7 @@
   },
   {
    "id": "a-canyon-as-wide-as-a-continent",
-   "topic": 6,
+   "topic": 7,
    "type": "fact",
    "title": "Un cañón tan ancho como un continente",
    "img": "10.19.jpg",
@@ -3775,7 +3878,7 @@
   },
   {
    "id": "rivers-that-dried-up",
-   "topic": 6,
+   "topic": 7,
    "type": "fact",
    "title": "Ríos que se secaron",
    "img": "10.27.jpg",
@@ -3789,7 +3892,7 @@
   },
   {
    "id": "ice-caps-on-mars",
-   "topic": 6,
+   "topic": 7,
    "type": "fact",
    "title": "Casquetes de hielo en Marte",
    "img": "10.25.jpg",
@@ -3803,7 +3906,7 @@
   },
   {
    "id": "dust-devils",
-   "topic": 6,
+   "topic": 7,
    "type": "fact",
    "title": "Remolinos de polvo",
    "img": "10.23.jpg",
@@ -3817,7 +3920,7 @@
   },
   {
    "id": "the-face-on-mars",
-   "topic": 6,
+   "topic": 7,
    "type": "fact",
    "title": "La \"cara\" de Marte",
    "img": "10.31.jpg",
@@ -3831,7 +3934,7 @@
   },
   {
    "id": "canals-that-never-were",
-   "topic": 6,
+   "topic": 7,
    "type": "fact",
    "title": "Los canales que nunca existieron",
    "img": "10.4.jpg",
@@ -3845,7 +3948,7 @@
   },
   {
    "id": "flying-on-another-world",
-   "topic": 6,
+   "topic": 7,
    "type": "fact",
    "title": "Volar en otro mundo",
    "img": "10.32.jpg",
@@ -3859,7 +3962,7 @@
   },
   {
    "id": "free-samples-from-mars",
-   "topic": 6,
+   "topic": 7,
    "type": "fact",
    "title": "Muestras gratis de Marte",
    "img": "10.16.jpg",
@@ -3873,7 +3976,7 @@
   },
   {
    "id": "jupiter-king-of-the-planets",
-   "topic": 7,
+   "topic": 8,
    "type": "fact",
    "title": "Júpiter, el rey de los planetas",
    "img": "11.2.jpg",
@@ -3887,7 +3990,7 @@
   },
   {
    "id": "a-storm-bigger-than-earth",
-   "topic": 7,
+   "topic": 8,
    "type": "fact",
    "title": "Una tormenta más grande que la Tierra",
    "img": "11.19.jpg",
@@ -3901,7 +4004,7 @@
   },
   {
    "id": "no-ground-to-stand-on",
-   "topic": 7,
+   "topic": 8,
    "type": "fact",
    "title": "Sin suelo donde pararse",
    "img": "11.7.jpg",
@@ -3915,7 +4018,7 @@
   },
   {
    "id": "diving-into-jupiter",
-   "topic": 7,
+   "topic": 8,
    "type": "fact",
    "title": "Un clavado en Júpiter",
    "img": "11.3.jpg",
@@ -3929,7 +4032,7 @@
   },
   {
    "id": "saturn-could-float",
-   "topic": 7,
+   "topic": 8,
    "type": "fact",
    "title": "Saturno podría flotar",
    "img": "11.11.jpg",
@@ -3943,7 +4046,7 @@
   },
   {
    "id": "saturn-s-six-sided-storm",
-   "topic": 7,
+   "topic": 8,
    "type": "fact",
    "title": "La tormenta de seis lados de Saturno",
    "img": "11.14.jpg",
@@ -3957,7 +4060,7 @@
   },
   {
    "id": "earth-from-saturn",
-   "topic": 7,
+   "topic": 8,
    "type": "fact",
    "title": "La Tierra vista desde Saturno",
    "img": "11.4.jpg",
@@ -3971,7 +4074,7 @@
   },
   {
    "id": "the-sideways-planet",
-   "topic": 7,
+   "topic": 8,
    "type": "fact",
    "title": "El planeta acostado",
    "img": "11.6.jpg",
@@ -3985,7 +4088,7 @@
   },
   {
    "id": "windy-neptune",
-   "topic": 7,
+   "topic": 8,
    "type": "fact",
    "title": "Neptuno, el planeta ventoso",
    "img": "11.15.jpg",
@@ -3999,7 +4102,7 @@
   },
   {
    "id": "jupiter-s-stripes",
-   "topic": 7,
+   "topic": 8,
    "type": "fact",
    "title": "Las franjas de Júpiter",
    "img": "11.10.jpg",
@@ -4013,7 +4116,7 @@
   },
   {
    "id": "gas-giants-vs-ice-giants",
-   "topic": 7,
+   "topic": 8,
    "type": "vs",
    "title": "Gigantes gaseosos vs. gigantes de hielo",
    "img": "11.1.jpg",
@@ -4037,7 +4140,7 @@
   },
   {
    "id": "so-many-moons",
-   "topic": 8,
+   "topic": 9,
    "type": "fact",
    "title": "¡Cuántas lunas!",
    "img": "12.2.jpg",
@@ -4051,7 +4154,7 @@
   },
   {
    "id": "io-the-volcano-moon",
-   "topic": 8,
+   "topic": 9,
    "type": "fact",
    "title": "Ío, la luna de los volcanes",
    "img": "12.8.jpg",
@@ -4065,7 +4168,7 @@
   },
   {
    "id": "europa-s-hidden-ocean",
-   "topic": 8,
+   "topic": 9,
    "type": "fact",
    "title": "El océano escondido de Europa",
    "img": "12.5.jpg",
@@ -4080,7 +4183,7 @@
   },
   {
    "id": "the-biggest-moon",
-   "topic": 8,
+   "topic": 9,
    "type": "fact",
    "title": "La luna más grande",
    "img": "12.4.jpg",
@@ -4094,7 +4197,7 @@
   },
   {
    "id": "titan-s-lakes",
-   "topic": 8,
+   "topic": 9,
    "type": "fact",
    "title": "Los lagos de Titán",
    "img": "12.14.jpg",
@@ -4109,7 +4212,7 @@
   },
   {
    "id": "the-fountains-of-enceladus",
-   "topic": 8,
+   "topic": 9,
    "type": "fact",
    "title": "Las fuentes de Encélado",
    "img": "12.29.jpg",
@@ -4123,7 +4226,7 @@
   },
   {
    "id": "triton-the-backward-moon",
-   "topic": 8,
+   "topic": 9,
    "type": "fact",
    "title": "Tritón, la luna que va al revés",
    "img": "12.16.jpg",
@@ -4137,7 +4240,7 @@
   },
   {
    "id": "what-are-saturn-s-rings",
-   "topic": 8,
+   "topic": 9,
    "type": "fact",
    "title": "¿Qué son los anillos de Saturno?",
    "img": "12.26.jpg",
@@ -4152,7 +4255,7 @@
   },
   {
    "id": "rings-everywhere",
-   "topic": 8,
+   "topic": 9,
    "type": "fact",
    "title": "Anillos por todas partes",
    "img": "12.25.jpg",
@@ -4166,7 +4269,7 @@
   },
   {
    "id": "shepherd-moons",
-   "topic": 8,
+   "topic": 9,
    "type": "fact",
    "title": "Lunas pastoras",
    "img": "12.32.jpg",
@@ -4180,7 +4283,7 @@
   },
   {
    "id": "pluto-up-close",
-   "topic": 8,
+   "topic": 9,
    "type": "fact",
    "title": "Plutón de cerca",
    "img": "12.21.jpg",
@@ -4194,7 +4297,7 @@
   },
   {
    "id": "finding-pluto",
-   "topic": 8,
+   "topic": 9,
    "type": "fact",
    "title": "El hallazgo de Plutón",
    "img": "12.19.jpg",
@@ -4209,7 +4312,7 @@
   },
   {
    "id": "pluto-s-partner",
-   "topic": 8,
+   "topic": 9,
    "type": "fact",
    "title": "El compañero de Plutón",
    "img": "12.24.jpg",
@@ -4223,7 +4326,7 @@
   },
   {
    "id": "the-asteroid-belt",
-   "topic": 9,
+   "topic": 10,
    "type": "fact",
    "title": "El cinturón de asteroides",
    "img": "13.2.jpg",
@@ -4238,7 +4341,7 @@
   },
   {
    "id": "ceres-and-vesta",
-   "topic": 9,
+   "topic": 10,
    "type": "fact",
    "title": "Ceres y Vesta",
    "img": "13.11.jpg",
@@ -4252,7 +4355,7 @@
   },
   {
    "id": "an-asteroid-with-a-moon",
-   "topic": 9,
+   "topic": 10,
    "type": "fact",
    "title": "Un asteroide con luna",
    "img": "13.6.jpg",
@@ -4266,7 +4369,7 @@
   },
   {
    "id": "a-flying-pile-of-rubble",
-   "topic": 9,
+   "topic": 10,
    "type": "fact",
    "title": "Un montón de escombros volador",
    "img": "13.9.jpg",
@@ -4280,7 +4383,7 @@
   },
   {
    "id": "anatomy-of-a-comet",
-   "topic": 9,
+   "topic": 10,
    "type": "fact",
    "title": "Las partes de un cometa",
    "img": "13.18.jpg",
@@ -4295,7 +4398,7 @@
   },
   {
    "id": "which-way-does-the-tail-point",
-   "topic": 9,
+   "topic": 10,
    "type": "fact",
    "title": "¿Hacia dónde apunta la cola?",
    "img": "13.22.jpg",
@@ -4309,7 +4412,7 @@
   },
   {
    "id": "halley-s-comet",
-   "topic": 9,
+   "topic": 10,
    "type": "fact",
    "title": "El cometa Halley",
    "img": "13.16.jpg",
@@ -4324,7 +4427,7 @@
   },
   {
    "id": "landing-on-a-comet",
-   "topic": 9,
+   "topic": 10,
    "type": "fact",
    "title": "Aterrizar en un cometa",
    "img": "13.24.jpg",
@@ -4338,7 +4441,7 @@
   },
   {
    "id": "where-comets-come-from",
-   "topic": 9,
+   "topic": 10,
    "type": "fact",
    "title": "De dónde vienen los cometas",
    "img": "13.27.jpg",
@@ -4352,7 +4455,7 @@
   },
   {
    "id": "could-one-hit-us",
-   "topic": 9,
+   "topic": 10,
    "type": "fact",
    "title": "¿Podría chocar una contra nosotros?",
    "img": "13.13.jpg",
@@ -4366,7 +4469,7 @@
   },
   {
    "id": "shooting-stars-are-not-stars",
-   "topic": 9,
+   "topic": 10,
    "type": "fact",
    "title": "Las estrellas fugaces no son estrellas",
    "img": "14.5.jpg",
@@ -4381,7 +4484,7 @@
   },
   {
    "id": "rocks-from-space",
-   "topic": 9,
+   "topic": 10,
    "type": "fact",
    "title": "Rocas llegadas del espacio",
    "img": "14.9.jpg",
@@ -4395,7 +4498,7 @@
   },
   {
    "id": "hunting-meteorites-on-ice",
-   "topic": 9,
+   "topic": 10,
    "type": "fact",
    "title": "A la caza de meteoritos en el hielo",
    "img": "14.7.jpg",
@@ -4409,7 +4512,7 @@
   },
   {
    "id": "a-meteorite-full-of-surprises",
-   "topic": 9,
+   "topic": 10,
    "type": "fact",
    "title": "Un meteorito lleno de sorpresas",
    "img": "14.10.jpg",
@@ -4423,7 +4526,7 @@
   },
   {
    "id": "a-baby-solar-system",
-   "topic": 9,
+   "topic": 10,
    "type": "fact",
    "title": "Un sistema solar bebé",
    "img": "14.15.jpg",
@@ -4437,7 +4540,7 @@
   },
   {
    "id": "asteroid-vs-comet",
-   "topic": 9,
+   "topic": 10,
    "type": "vs",
    "title": "Asteroide vs. cometa",
    "img": "13.5.jpg",
@@ -4461,7 +4564,7 @@
   },
   {
    "id": "meteor-vs-meteorite",
-   "topic": 9,
+   "topic": 10,
    "type": "vs",
    "title": "Meteoro vs. meteorito",
    "img": "14.2.jpg",
@@ -4485,7 +4588,7 @@
   },
   {
    "id": "how-big-is-the-sun",
-   "topic": 10,
+   "topic": 11,
    "type": "fact",
    "title": "¿Qué tan grande es el Sol?",
    "img": "15.2.jpg",
@@ -4500,7 +4603,7 @@
   },
   {
    "id": "layers-of-the-sun",
-   "topic": 10,
+   "topic": 11,
    "type": "fact",
    "title": "Las capas del Sol",
    "img": "15.4.jpg",
@@ -4514,7 +4617,7 @@
   },
   {
    "id": "the-bubbling-surface",
-   "topic": 10,
+   "topic": 11,
    "type": "fact",
    "title": "La superficie burbujeante",
    "img": "15.6.jpg",
@@ -4528,7 +4631,7 @@
   },
   {
    "id": "sunspots",
-   "topic": 10,
+   "topic": 11,
    "type": "fact",
    "title": "Manchas solares",
    "img": "15.13.jpg",
@@ -4542,7 +4645,7 @@
   },
   {
    "id": "the-sun-s-11-year-beat",
-   "topic": 10,
+   "topic": 11,
    "type": "fact",
    "title": "El ritmo de 11 años del Sol",
    "img": "15.22.jpg",
@@ -4556,7 +4659,7 @@
   },
   {
    "id": "loops-of-fire",
-   "topic": 10,
+   "topic": 11,
    "type": "fact",
    "title": "Arcos de fuego",
    "img": "15.19.jpg",
@@ -4570,7 +4673,7 @@
   },
   {
    "id": "storms-from-the-sun",
-   "topic": 10,
+   "topic": 11,
    "type": "fact",
    "title": "Tormentas que vienen del Sol",
    "img": "15.21.jpg",
@@ -4584,7 +4687,7 @@
   },
   {
    "id": "northern-and-southern-lights",
-   "topic": 10,
+   "topic": 11,
    "type": "fact",
    "title": "Luces del norte y del sur",
    "img": "15.12.jpg",
@@ -4598,7 +4701,7 @@
   },
   {
    "id": "the-corona-mystery",
-   "topic": 10,
+   "topic": 11,
    "type": "fact",
    "title": "El misterio de la corona",
    "img": "15.7.jpg",
@@ -4612,7 +4715,7 @@
   },
   {
    "id": "she-found-what-stars-are-made-of",
-   "topic": 10,
+   "topic": 11,
    "type": "fact",
    "title": "Ella descubrió de qué están hechas las estrellas",
    "img": "15.3.jpg",
@@ -4626,7 +4729,7 @@
   },
   {
    "id": "how-the-sun-shines",
-   "topic": 10,
+   "topic": 11,
    "type": "fact",
    "title": "Cómo brilla el Sol",
    "img": "16.5.jpg",
@@ -4641,7 +4744,7 @@
   },
   {
    "id": "light-s-long-trip-out",
-   "topic": 10,
+   "topic": 11,
    "type": "fact",
    "title": "El largo viaje de la luz hacia afuera",
    "img": "16.13.jpg",
@@ -4655,7 +4758,7 @@
   },
   {
    "id": "a-giant-balancing-act",
-   "topic": 10,
+   "topic": 11,
    "type": "fact",
    "title": "Un equilibrio gigante",
    "img": "16.11.jpg",
@@ -4669,7 +4772,7 @@
   },
   {
    "id": "ghost-particles",
-   "topic": 10,
+   "topic": 11,
    "type": "fact",
    "title": "Partículas fantasma",
    "img": "16.14.jpg",
@@ -4684,7 +4787,7 @@
   },
   {
    "id": "the-sun-rings-like-a-bell",
-   "topic": 10,
+   "topic": 11,
    "type": "fact",
    "title": "El Sol suena como una campana",
    "img": "16.17.jpg",
@@ -4698,7 +4801,7 @@
   },
   {
    "id": "how-long-will-the-sun-last",
-   "topic": 10,
+   "topic": 11,
    "type": "fact",
    "title": "¿Cuánto durará el Sol?",
    "img": "16.1.jpg",
@@ -4712,7 +4815,7 @@
   },
   {
    "id": "stars-come-in-colors",
-   "topic": 11,
+   "topic": 12,
    "type": "fact",
    "title": "Hay estrellas de colores",
    "img": "17.1.jpg",
@@ -4726,7 +4829,7 @@
   },
   {
    "id": "the-star-alphabet",
-   "topic": 11,
+   "topic": 12,
    "type": "fact",
    "title": "El alfabeto de las estrellas",
    "img": "17.6.jpg",
@@ -4741,7 +4844,7 @@
   },
   {
    "id": "the-woman-who-sorted-the-stars",
-   "topic": 11,
+   "topic": 12,
    "type": "fact",
    "title": "La mujer que ordenó las estrellas",
    "img": "17.7.jpg",
@@ -4755,7 +4858,7 @@
   },
   {
    "id": "the-big-dipper-is-changing",
-   "topic": 11,
+   "topic": 12,
    "type": "fact",
    "title": "El Carro está cambiando",
    "img": "17.12.jpg",
@@ -4769,7 +4872,7 @@
   },
   {
    "id": "our-nearest-star-neighbors",
-   "topic": 11,
+   "topic": 12,
    "type": "fact",
    "title": "Nuestras estrellas vecinas más cercanas",
    "img": "18.3.jpg",
@@ -4783,7 +4886,7 @@
   },
   {
    "id": "stars-with-partners",
-   "topic": 11,
+   "topic": 12,
    "type": "fact",
    "title": "Estrellas con pareja",
    "img": "18.5.jpg",
@@ -4797,7 +4900,7 @@
   },
   {
    "id": "the-family-portrait-of-stars",
-   "topic": 11,
+   "topic": 12,
    "type": "fact",
    "title": "El retrato de familia de las estrellas",
    "img": "18.14.jpg",
@@ -4811,7 +4914,7 @@
   },
   {
    "id": "giants-and-dwarfs",
-   "topic": 11,
+   "topic": 12,
    "type": "fact",
    "title": "Gigantes y enanas",
    "img": "18.16.jpg",
@@ -4825,7 +4928,7 @@
   },
   {
    "id": "the-thumb-trick",
-   "topic": 11,
+   "topic": 12,
    "type": "fact",
    "title": "El truco del pulgar",
    "img": "19.6.jpg",
@@ -4839,7 +4942,7 @@
   },
   {
    "id": "the-star-ruler",
-   "topic": 11,
+   "topic": 12,
    "type": "fact",
    "title": "La regla de las estrellas",
    "img": "19.10.jpg",
@@ -4853,7 +4956,7 @@
   },
   {
    "id": "a-ball-of-stars",
-   "topic": 11,
+   "topic": 12,
    "type": "fact",
    "title": "Una bola de estrellas",
    "img": "19.1.jpg",
@@ -4867,7 +4970,7 @@
   },
   {
    "id": "space-is-not-empty",
-   "topic": 11,
+   "topic": 12,
    "type": "fact",
    "title": "El espacio no está vacío",
    "img": "20.2.jpg",
@@ -4881,7 +4984,7 @@
   },
   {
    "id": "a-hole-in-the-sky",
-   "topic": 11,
+   "topic": 12,
    "type": "fact",
    "title": "¿Un agujero en el cielo?",
    "img": "20.9.jpg",
@@ -4895,7 +4998,7 @@
   },
   {
    "id": "the-horsehead-nebula",
-   "topic": 11,
+   "topic": 12,
    "type": "fact",
    "title": "La nebulosa Cabeza de Caballo",
    "img": "20.11.jpg",
@@ -4909,7 +5012,7 @@
   },
   {
    "id": "why-this-nebula-is-blue",
-   "topic": 11,
+   "topic": 12,
    "type": "fact",
    "title": "Por qué esta nebulosa es azul",
    "img": "20.13.jpg",
@@ -4923,7 +5026,7 @@
   },
   {
    "id": "the-great-space-recycling",
-   "topic": 11,
+   "topic": 12,
    "type": "fact",
    "title": "El gran reciclaje espacial",
    "img": "20.7.jpg",
@@ -4937,7 +5040,7 @@
   },
   {
    "id": "how-bright-it-looks-vs-how-bright-it-is",
-   "topic": 11,
+   "topic": 12,
    "type": "vs",
    "title": "Qué tan brillante se ve y qué tan brillante es",
    "img": "17.2.jpg",
@@ -4961,7 +5064,7 @@
   },
   {
    "id": "star-vs-brown-dwarf-vs-planet",
-   "topic": 11,
+   "topic": 12,
    "type": "vs",
    "title": "Estrella vs. enana marrón vs. planeta",
    "img": "17.8.jpg",
@@ -4985,7 +5088,7 @@
   },
   {
    "id": "open-cluster-vs-globular-cluster",
-   "topic": 11,
+   "topic": 12,
    "type": "vs",
    "title": "Cúmulo abierto vs. cúmulo globular",
    "img": "22.7.jpg",
@@ -5009,7 +5112,7 @@
   },
   {
    "id": "pillars-of-gas-and-dust",
-   "topic": 12,
+   "topic": 13,
    "type": "fact",
    "title": "Pilares de gas y polvo",
    "img": "21.2.jpg",
@@ -5023,7 +5126,7 @@
   },
   {
    "id": "how-a-star-is-born",
-   "topic": 12,
+   "topic": 13,
    "type": "fact",
    "title": "Cómo nace una estrella",
    "img": "21.8.jpg",
@@ -5037,7 +5140,7 @@
   },
   {
    "id": "baby-stars-blow-jets",
-   "topic": 12,
+   "topic": 13,
    "type": "fact",
    "title": "Las estrellas bebé lanzan chorros",
    "img": "21.9.jpg",
@@ -5051,7 +5154,7 @@
   },
   {
    "id": "the-orion-nursery",
-   "topic": 12,
+   "topic": 13,
    "type": "fact",
    "title": "La guardería de Orión",
    "img": "21.4.jpg",
@@ -5065,7 +5168,7 @@
   },
   {
    "id": "disks-that-build-planets",
-   "topic": 12,
+   "topic": 13,
    "type": "fact",
    "title": "Discos que construyen planetas",
    "img": "21.13.jpg",
@@ -5079,7 +5182,7 @@
   },
   {
    "id": "finding-planets-by-their-tug",
-   "topic": 12,
+   "topic": 13,
    "type": "fact",
    "title": "Encontrar planetas por su tirón",
    "img": "21.16.jpg",
@@ -5093,7 +5196,7 @@
   },
   {
    "id": "finding-planets-by-their-shadow",
-   "topic": 12,
+   "topic": 13,
    "type": "fact",
    "title": "Encontrar planetas por su sombra",
    "img": "21.19.jpg",
@@ -5107,7 +5210,7 @@
   },
   {
    "id": "hot-jupiters",
-   "topic": 12,
+   "topic": 13,
    "type": "fact",
    "title": "Júpiteres calientes",
    "img": "21.18.jpg",
@@ -5121,7 +5224,7 @@
   },
   {
    "id": "a-photo-of-other-worlds",
-   "topic": 12,
+   "topic": 13,
    "type": "fact",
    "title": "Una foto de otros mundos",
    "img": "21.21.jpg",
@@ -5135,7 +5238,7 @@
   },
   {
    "id": "planets-everywhere",
-   "topic": 12,
+   "topic": 13,
    "type": "fact",
    "title": "Planetas por todas partes",
    "img": "21.27.jpg",
@@ -5149,7 +5252,7 @@
   },
   {
    "id": "when-a-star-runs-low-on-fuel",
-   "topic": 12,
+   "topic": 13,
    "type": "fact",
    "title": "Cuando a una estrella se le acaba el combustible",
    "img": "22.2.jpg",
@@ -5164,7 +5267,7 @@
   },
   {
    "id": "betelgeuse-the-red-supergiant",
-   "topic": 12,
+   "topic": 13,
    "type": "fact",
    "title": "Betelgeuse, la supergigante roja",
    "img": "22.4.jpg",
@@ -5178,7 +5281,7 @@
   },
   {
    "id": "live-fast-die-young",
-   "topic": 12,
+   "topic": 13,
    "type": "fact",
    "title": "Vive rápido, muere joven",
    "img": "22.3.jpg",
@@ -5192,7 +5295,7 @@
   },
   {
    "id": "planetary-nebulae",
-   "topic": 12,
+   "topic": 13,
    "type": "fact",
    "title": "Nebulosas planetarias",
    "img": "22.18.jpg",
@@ -5207,7 +5310,7 @@
   },
   {
    "id": "a-monster-star",
-   "topic": 12,
+   "topic": 13,
    "type": "fact",
    "title": "Una estrella monstruo",
    "img": "22.20.jpg",
@@ -5221,7 +5324,7 @@
   },
   {
    "id": "the-life-cycle-of-stars",
-   "topic": 12,
+   "topic": 13,
    "type": "fact",
    "title": "El ciclo de vida de las estrellas",
    "img": "23.1.jpg",
@@ -5235,7 +5338,7 @@
   },
   {
    "id": "white-dwarfs",
-   "topic": 13,
+   "topic": 14,
    "type": "fact",
    "title": "Enanas blancas",
    "img": "23.5.jpg",
@@ -5250,7 +5353,7 @@
   },
   {
    "id": "an-onion-made-of-fire",
-   "topic": 13,
+   "topic": 14,
    "type": "fact",
    "title": "Una cebolla hecha de fuego",
    "img": "23.6.jpg",
@@ -5264,7 +5367,7 @@
   },
   {
    "id": "supernova",
-   "topic": 13,
+   "topic": 14,
    "type": "fact",
    "title": "¡Supernova!",
    "img": "23.7.jpg",
@@ -5278,7 +5381,7 @@
   },
   {
    "id": "the-supernova-of-1987",
-   "topic": 13,
+   "topic": 14,
    "type": "fact",
    "title": "La supernova de 1987",
    "img": "23.11.jpg",
@@ -5292,7 +5395,7 @@
   },
   {
    "id": "the-crab-nebula",
-   "topic": 13,
+   "topic": 14,
    "type": "fact",
    "title": "La nebulosa del Cangrejo",
    "img": "23.14.jpg",
@@ -5306,7 +5409,7 @@
   },
   {
    "id": "neutron-stars",
-   "topic": 13,
+   "topic": 14,
    "type": "fact",
    "title": "Estrellas de neutrones",
    "img": "23.16.jpg",
@@ -5321,7 +5424,7 @@
   },
   {
    "id": "pulsars-space-lighthouses",
-   "topic": 13,
+   "topic": 14,
    "type": "fact",
    "title": "Púlsares: faros del espacio",
    "img": "23.15.jpg",
@@ -5336,7 +5439,7 @@
   },
   {
    "id": "gamma-ray-bursts",
-   "topic": 13,
+   "topic": 14,
    "type": "fact",
    "title": "Estallidos de rayos gamma",
    "img": "23.20.jpg",
@@ -5350,7 +5453,7 @@
   },
   {
    "id": "you-are-made-of-star-stuff",
-   "topic": 13,
+   "topic": 14,
    "type": "fact",
    "title": "Estás hecho de material de estrellas",
    "img": "23.8.jpg",
@@ -5364,7 +5467,7 @@
   },
   {
    "id": "nova-vs-supernova",
-   "topic": 13,
+   "topic": 14,
    "type": "vs",
    "title": "Nova vs. supernova",
    "img": "23.10.jpg",
@@ -5388,7 +5491,7 @@
   },
   {
    "id": "two-kinds-of-supernova",
-   "topic": 13,
+   "topic": 14,
    "type": "vs",
    "title": "Dos tipos de supernova",
    "img": "23.9.jpg",
@@ -5412,7 +5515,7 @@
   },
   {
    "id": "white-dwarf-vs-neutron-star-vs-black-hole",
-   "topic": 13,
+   "topic": 14,
    "type": "vs",
    "title": "Enana blanca vs. estrella de neutrones vs. agujero negro",
    "img": "23.1.jpg",
@@ -5436,7 +5539,7 @@
   },
   {
    "id": "supernova-remnant-vs-fermi-bubbles",
-   "topic": 13,
+   "topic": 14,
    "type": "vs",
    "title": "Remanente de supernova vs. burbujas de Fermi",
    "img": "27.11.jpg",
@@ -5460,7 +5563,7 @@
   },
   {
    "id": "what-is-a-black-hole",
-   "topic": 14,
+   "topic": 15,
    "type": "fact",
    "title": "¿Qué es un agujero negro?",
    "img": "24.1.jpg",
@@ -5474,7 +5577,7 @@
   },
   {
    "id": "the-point-of-no-return",
-   "topic": 14,
+   "topic": 15,
    "type": "fact",
    "title": "El punto sin retorno",
    "img": "24.12.jpg",
@@ -5489,7 +5592,7 @@
   },
   {
    "id": "black-holes-are-not-vacuum-cleaners",
-   "topic": 14,
+   "topic": 15,
    "type": "fact",
    "title": "Los agujeros negros no son aspiradoras",
    "img": "24.16.jpg",
@@ -5503,7 +5606,7 @@
   },
   {
    "id": "spaghettification",
-   "topic": 14,
+   "topic": 15,
    "type": "fact",
    "title": "Espaguetización",
    "img": "24.1.jpg",
@@ -5517,7 +5620,7 @@
   },
   {
    "id": "gravity-bends-space",
-   "topic": 14,
+   "topic": 15,
    "type": "fact",
    "title": "La gravedad curva el espacio",
    "img": "24.8.jpg",
@@ -5531,7 +5634,7 @@
   },
   {
    "id": "starlight-takes-a-curve",
-   "topic": 14,
+   "topic": 15,
    "type": "fact",
    "title": "La luz de las estrellas toma una curva",
    "img": "24.10.jpg",
@@ -5545,7 +5648,7 @@
   },
   {
    "id": "time-runs-slower-in-strong-gravity",
-   "topic": 14,
+   "topic": 15,
    "type": "fact",
    "title": "El tiempo pasa más lento donde la gravedad es fuerte",
    "img": "24.11.jpg",
@@ -5559,7 +5662,7 @@
   },
   {
    "id": "einstein-s-happiest-thought",
-   "topic": 14,
+   "topic": 15,
    "type": "fact",
    "title": "El pensamiento más feliz de Einstein",
    "img": "24.4.jpg",
@@ -5573,7 +5676,7 @@
   },
   {
    "id": "catching-ripples-in-space",
-   "topic": 14,
+   "topic": 15,
    "type": "fact",
    "title": "Atrapar ondas en el espacio",
    "img": "24.17.jpg",
@@ -5588,7 +5691,7 @@
   },
   {
    "id": "how-do-we-find-black-holes",
-   "topic": 14,
+   "topic": 15,
    "type": "fact",
    "title": "¿Cómo encontramos agujeros negros?",
    "img": "24.19.jpg",
@@ -5602,7 +5705,7 @@
   },
   {
    "id": "star-size-vs-supermassive-black-holes",
-   "topic": 14,
+   "topic": 15,
    "type": "vs",
    "title": "Agujeros negros estelares vs. supermasivos",
    "img": "27.8.jpg",
@@ -5626,7 +5729,7 @@
   },
   {
    "id": "map-of-the-milky-way",
-   "topic": 15,
+   "topic": 16,
    "type": "fact",
    "title": "Mapa de la Vía Láctea",
    "img": "25.8.jpg",
@@ -5640,7 +5743,7 @@
   },
   {
    "id": "our-galaxy-has-arms",
-   "topic": 15,
+   "topic": 16,
    "type": "fact",
    "title": "Nuestra galaxia tiene brazos",
    "img": "25.10.jpg",
@@ -5654,7 +5757,7 @@
   },
   {
    "id": "the-galactic-year",
-   "topic": 15,
+   "topic": 16,
    "type": "fact",
    "title": "El año galáctico",
    "img": "25.19.jpg",
@@ -5669,7 +5772,7 @@
   },
   {
    "id": "the-monster-in-the-middle",
-   "topic": 15,
+   "topic": 16,
    "type": "fact",
    "title": "El monstruo del centro",
    "img": "25.17.jpg",
@@ -5683,7 +5786,7 @@
   },
   {
    "id": "the-fermi-bubbles",
-   "topic": 15,
+   "topic": 16,
    "type": "fact",
    "title": "Las burbujas de Fermi",
    "img": "27.11.jpg",
@@ -5698,7 +5801,7 @@
   },
   {
    "id": "our-galaxy-eats-its-neighbors",
-   "topic": 15,
+   "topic": 16,
    "type": "fact",
    "title": "Nuestra galaxia se come a sus vecinas",
    "img": "25.22.jpg",
@@ -5712,7 +5815,7 @@
   },
   {
    "id": "a-crash-in-the-far-future",
-   "topic": 15,
+   "topic": 16,
    "type": "fact",
    "title": "Un choque en el futuro lejano",
    "img": "25.25.jpg",
@@ -5726,7 +5829,7 @@
   },
   {
    "id": "the-day-the-universe-got-bigger",
-   "topic": 15,
+   "topic": 16,
    "type": "fact",
    "title": "El día en que el universo se hizo más grande",
    "img": "26.2.jpg",
@@ -5740,7 +5843,7 @@
   },
   {
    "id": "how-many-galaxies-are-there",
-   "topic": 15,
+   "topic": 16,
    "type": "fact",
    "title": "¿Cuántas galaxias hay?",
    "img": "26.10.jpg",
@@ -5754,7 +5857,7 @@
   },
   {
    "id": "the-raisin-bread-universe",
-   "topic": 15,
+   "topic": 16,
    "type": "fact",
    "title": "El universo de pan con pasas",
    "img": "26.17.jpg",
@@ -5768,7 +5871,7 @@
   },
   {
    "id": "farther-means-faster",
-   "topic": 15,
+   "topic": 16,
    "type": "fact",
    "title": "Más lejos, más rápido",
    "img": "26.15.jpg",
@@ -5782,7 +5885,7 @@
   },
   {
    "id": "quasars",
-   "topic": 15,
+   "topic": 16,
    "type": "fact",
    "title": "Cuásares",
    "img": "27.2.jpg",
@@ -5796,7 +5899,7 @@
   },
   {
    "id": "a-jet-thousands-of-light-years-long",
-   "topic": 15,
+   "topic": 16,
    "type": "fact",
    "title": "Un chorro de miles de años luz de largo",
    "img": "27.7.jpg",
@@ -5811,7 +5914,7 @@
   },
   {
    "id": "a-black-hole-snacks-on-a-star",
-   "topic": 15,
+   "topic": 16,
    "type": "fact",
    "title": "Un agujero negro merienda una estrella",
    "img": "27.17.jpg",
@@ -5825,7 +5928,7 @@
   },
   {
    "id": "when-galaxies-collide",
-   "topic": 15,
+   "topic": 16,
    "type": "fact",
    "title": "Cuando las galaxias chocan",
    "img": "28.7.jpg",
@@ -5839,7 +5942,7 @@
   },
   {
    "id": "our-galactic-neighborhood",
-   "topic": 15,
+   "topic": 16,
    "type": "fact",
    "title": "Nuestro vecindario galáctico",
    "img": "28.14.jpg",
@@ -5853,7 +5956,7 @@
   },
   {
    "id": "nature-s-magnifying-glass",
-   "topic": 15,
+   "topic": 16,
    "type": "fact",
    "title": "La lupa de la naturaleza",
    "img": "28.24.jpg",
@@ -5867,7 +5970,7 @@
   },
   {
    "id": "the-cosmic-web",
-   "topic": 15,
+   "topic": 16,
    "type": "fact",
    "title": "La telaraña cósmica",
    "img": "28.21.jpg",
@@ -5881,7 +5984,7 @@
   },
   {
    "id": "the-mystery-of-dark-matter",
-   "topic": 15,
+   "topic": 16,
    "type": "fact",
    "title": "El misterio de la materia oscura",
    "img": "28.23.jpg",
@@ -5895,7 +5998,7 @@
   },
   {
    "id": "baby-galaxies",
-   "topic": 15,
+   "topic": 16,
    "type": "fact",
    "title": "Galaxias bebé",
    "img": "28.6.jpg",
@@ -5909,7 +6012,7 @@
   },
   {
    "id": "spiral-vs-elliptical-galaxies",
-   "topic": 15,
+   "topic": 16,
    "type": "vs",
    "title": "Galaxias espirales vs. elípticas",
    "img": "26.6.jpg",
@@ -5933,7 +6036,7 @@
   },
   {
    "id": "quasar-vs-pulsar",
-   "topic": 15,
+   "topic": 16,
    "type": "vs",
    "title": "Cuásar vs. púlsar",
    "img": "27.2.jpg",
@@ -5957,7 +6060,7 @@
   },
   {
    "id": "dark-matter-vs-dark-energy",
-   "topic": 15,
+   "topic": 16,
    "type": "vs",
    "title": "Materia oscura vs. energía oscura",
    "img": "29.23.jpg",
@@ -5981,7 +6084,7 @@
   },
   {
    "id": "the-story-of-the-universe",
-   "topic": 16,
+   "topic": 17,
    "type": "fact",
    "title": "La historia del universo",
    "img": "29.24.jpg",
@@ -5995,7 +6098,7 @@
   },
   {
    "id": "not-an-explosion-in-space",
-   "topic": 16,
+   "topic": 17,
    "type": "fact",
    "title": "No fue una explosión en el espacio",
    "img": "29.7.jpg",
@@ -6009,7 +6112,7 @@
   },
   {
    "id": "the-first-three-minutes",
-   "topic": 16,
+   "topic": 17,
    "type": "fact",
    "title": "Los primeros tres minutos",
    "img": "29.13.jpg",
@@ -6023,7 +6126,7 @@
   },
   {
    "id": "the-hiss-that-won-a-nobel-prize",
-   "topic": 16,
+   "topic": 17,
    "type": "fact",
    "title": "El siseo que ganó un Premio Nobel",
    "img": "29.16.jpg",
@@ -6037,7 +6140,7 @@
   },
   {
    "id": "the-universe-s-baby-picture",
-   "topic": 16,
+   "topic": 17,
    "type": "fact",
    "title": "La foto de bebé del universo",
    "img": "29.18.jpg",
@@ -6051,7 +6154,7 @@
   },
   {
    "id": "what-is-the-universe-made-of",
-   "topic": 16,
+   "topic": 17,
    "type": "fact",
    "title": "¿De qué está hecho el universo?",
    "img": "29.21.jpg",
@@ -6066,7 +6169,7 @@
   },
   {
    "id": "speeding-up",
-   "topic": 16,
+   "topic": 17,
    "type": "fact",
    "title": "Cada vez más rápido",
    "img": "29.4.jpg",
@@ -6080,7 +6183,7 @@
   },
   {
    "id": "a-super-fast-growth-spurt",
-   "topic": 16,
+   "topic": 17,
    "type": "fact",
    "title": "Un estirón superrápido",
    "img": "29.26.jpg",
@@ -6094,7 +6197,7 @@
   },
   {
    "id": "the-priest-who-imagined-the-beginning",
-   "topic": 16,
+   "topic": 17,
    "type": "fact",
    "title": "El sacerdote que imaginó el comienzo",
    "img": "29.11.jpg",
@@ -6108,7 +6211,7 @@
   },
   {
    "id": "the-oldest-stars",
-   "topic": 16,
+   "topic": 17,
    "type": "fact",
    "title": "Las estrellas más viejas",
    "img": "29.5.jpg",
@@ -6122,7 +6225,7 @@
   },
   {
    "id": "ingredients-for-life",
-   "topic": 17,
+   "topic": 18,
    "type": "fact",
    "title": "Ingredientes para la vida",
    "img": "30.4.jpg",
@@ -6136,7 +6239,7 @@
   },
   {
    "id": "earth-s-oldest-fossils",
-   "topic": 17,
+   "topic": 18,
    "type": "fact",
    "title": "Los fósiles más antiguos de la Tierra",
    "img": "30.5.jpg",
@@ -6150,7 +6253,7 @@
   },
   {
    "id": "life-in-extreme-places",
-   "topic": 17,
+   "topic": 18,
    "type": "fact",
    "title": "Vida en lugares extremos",
    "img": "30.7.jpg",
@@ -6164,7 +6267,7 @@
   },
   {
    "id": "an-ancient-lake-on-mars",
-   "topic": 17,
+   "topic": 18,
    "type": "fact",
    "title": "Un lago antiguo en Marte",
    "img": "30.11.jpg",
@@ -6178,7 +6281,7 @@
   },
   {
    "id": "ocean-worlds",
-   "topic": 17,
+   "topic": 18,
    "type": "fact",
    "title": "Mundos con océanos",
    "img": "30.13.jpg",
@@ -6192,7 +6295,7 @@
   },
   {
    "id": "the-goldilocks-zone",
-   "topic": 17,
+   "topic": 18,
    "type": "fact",
    "title": "La zona Ricitos de Oro",
    "img": "21.26.jpg",
@@ -6206,7 +6309,7 @@
   },
   {
    "id": "the-pale-blue-dot",
-   "topic": 17,
+   "topic": 18,
    "type": "fact",
    "title": "El punto azul pálido",
    "img": "30.16.jpg",
@@ -6220,7 +6323,7 @@
   },
   {
    "id": "messages-in-a-bottle",
-   "topic": 17,
+   "topic": 18,
    "type": "fact",
    "title": "Mensajes en una botella",
    "img": "30.18.jpg",
@@ -6234,7 +6337,7 @@
   },
   {
    "id": "listening-for-aliens",
-   "topic": 17,
+   "topic": 18,
    "type": "fact",
    "title": "Escuchar a los extraterrestres",
    "img": "30.19.jpg",
@@ -6248,7 +6351,7 @@
   },
   {
    "id": "how-many-civilizations",
-   "topic": 17,
+   "topic": 18,
    "type": "fact",
    "title": "¿Cuántas civilizaciones?",
    "img": "30.21.jpg",
@@ -6262,7 +6365,7 @@
   },
   {
    "id": "sniffing-alien-air",
-   "topic": 17,
+   "topic": 18,
    "type": "fact",
    "title": "Olfatear aire extraterrestre",
    "img": "30.17.jpg",
@@ -6276,7 +6379,7 @@
   },
   {
    "id": "what-is-dark-matter",
-   "topic": 18,
+   "topic": 19,
    "type": "fact",
    "title": "¿Qué es la materia oscura?",
    "img": "28.23.jpg",
@@ -6291,7 +6394,7 @@
   },
   {
    "id": "what-is-dark-energy",
-   "topic": 18,
+   "topic": 19,
    "type": "fact",
    "title": "¿Qué es la energía oscura?",
    "img": "29.21.jpg",
@@ -6306,7 +6409,7 @@
   },
   {
    "id": "four-ideas-about-the-moon",
-   "topic": 18,
+   "topic": 19,
    "type": "fact",
    "title": "Cuatro ideas sobre la Luna",
    "img": "9.2.jpg",
@@ -6321,7 +6424,7 @@
   },
   {
    "id": "why-does-venus-spin-backward",
-   "topic": 18,
+   "topic": 19,
    "type": "fact",
    "title": "¿Por qué Venus gira al revés?",
    "img": "10.2.jpg",
@@ -6336,7 +6439,7 @@
   },
   {
    "id": "where-is-everybody",
-   "topic": 18,
+   "topic": 19,
    "type": "fact",
    "title": "¿Dónde están todos?",
    "img": "30.1.jpg",
@@ -6351,7 +6454,7 @@
   },
   {
    "id": "where-did-earth-s-water-come-from",
-   "topic": 18,
+   "topic": 19,
    "type": "fact",
    "title": "¿De dónde vino el agua de la Tierra?",
    "img": "8.2.jpg",
@@ -6366,7 +6469,7 @@
   },
   {
    "id": "how-did-giant-black-holes-grow",
-   "topic": 18,
+   "topic": 19,
    "type": "fact",
    "title": "¿Cómo crecieron los agujeros negros gigantes?",
    "img": "27.4.jpg",
@@ -6381,7 +6484,7 @@
   },
   {
    "id": "solved-the-missing-neutrinos",
-   "topic": 18,
+   "topic": 19,
    "type": "fact",
    "title": "Resuelto: los neutrinos perdidos",
    "img": "16.19.jpg",
@@ -6396,7 +6499,7 @@
   },
   {
    "id": "the-mystery-flashes",
-   "topic": 18,
+   "topic": 19,
    "type": "fact",
    "title": "Los destellos misteriosos",
    "img": "23.22.jpg",
@@ -6411,7 +6514,7 @@
   },
   {
    "id": "are-there-other-universes",
-   "topic": 18,
+   "topic": 19,
    "type": "fact",
    "title": "¿Hay otros universos?",
    "img": "29.26.jpg",
@@ -6426,7 +6529,7 @@
   },
   {
    "id": "a-lucky-leftover",
-   "topic": 18,
+   "topic": 19,
    "type": "fact",
    "title": "Un sobrante afortunado",
    "img": "29.14.jpg",

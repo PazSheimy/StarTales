@@ -1,0 +1,29 @@
+## Space News | 📰
+
+@ roman-carina | A Brand-New Space Telescope
+NASA's Nancy Grace Roman Space Telescope launched on August 30. In December 2026, NASA shared its first pictures. This one shows part of the Carina Nebula Complex. At full size it has more than a billion pixels. Roman put it together in 9 hours. Earlier telescopes would have needed more than a month to cover so much sky in similar detail.
+! Roman sees infrared light, which peers through dust that blocks other telescopes.
+
+@ roman-lmc | Millions of Stars Next Door
+The Large Magellanic Cloud is a small galaxy that orbits our Milky Way. It is about a tenth the size of our galaxy. Roman spent about 28 hours taking pictures of it and captured 10 to 15 million stars.
+! In our sky, this galaxy covers an area twice as tall and 10 times wider than a full moon.
+
+@ roman-beta-carinae | Turning Off a Star
+Watch the star fade! This video shows a tool on the Roman telescope canceling out the light of a star called Beta Carinae, just 113 light-years from Earth. The tool is called a coronagraph. It is designed to block a star's glare so that faint planets going around the star can be seen.
+! The team picked this star for the test because it is bright and has no known planets.
+
+@ roman-fornax-a | The Ghostly Galaxy
+These two galaxies are about 65 million light-years away. The one in the middle is called Fornax A. The haze and shells of stars around it are clues, like fossils, of a merger of galaxies that began around 3 billion years ago.
+! Roman captured the whole scene in a single frame in just 9 hours. Other telescopes would need more than 100 images and over a month.
+
+@ roman-abell-3128 | Galaxies Everywhere
+This picture centers on Abell 3128, a cluster of a few hundred galaxies about 800 million light-years away. Only a handful of the lights are stars in our own galaxy: the ones with pointy spikes. Behind them sit hundreds of thousands of galaxies.
+! The spikes are not real. They come from light interacting with the telescope's mirror and the supports that hold a second mirror.
+
+@ roman-milky-way-core | 300 Million Stars in One Picture
+This is the crowded center of our Milky Way galaxy. The picture is stitched together from 28 Roman views and contains 300 million stars.
+! Roman will come back to part of this region again and again, watching hundreds of millions of stars for flickers that give away hidden planets.
+
+@ roman-orion | The Nearest Big Star Factory
+The Orion Nebula is 1,500 light-years away, in the "sword" of the constellation Orion. It is the nearest massive region to Earth where stars are being born. Roman captured this view in just 10 hours.
+! The detail is so crisp that it uncovers disks of gas and dust that may form planets around some very young stars.

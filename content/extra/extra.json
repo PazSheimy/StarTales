@@ -1,0 +1,65 @@
+{
+ "roman-carina": {
+  "img": "roman-carina.jpg",
+  "w": 1000,
+  "h": 563,
+  "title": "Carina Nebula Complex",
+  "credit": "NASA, STScI, Caltech/IPAC; Image Processing: Joseph DePasquale (STScI), Alyssa Pagan (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA Goddard)",
+  "source": "NASA news release, Dec. 7, 2026 (nasa.gov)",
+  "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+ },
+ "roman-lmc": {
+  "img": "roman-lmc.jpg",
+  "w": 1000,
+  "h": 563,
+  "title": "Large Magellanic Cloud core",
+  "credit": "NASA, STScI, Caltech/IPAC; Image Processing: Alyssa Pagan (STScI), Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA Goddard)",
+  "source": "NASA news release, Dec. 7, 2026 (nasa.gov)",
+  "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+ },
+ "roman-beta-carinae": {
+  "img": "roman-beta-carinae.gif",
+  "w": 1080,
+  "h": 1080,
+  "title": "Nearby star Beta Carinae",
+  "credit": "NASA, JPL, Caltech/IPAC, STScI; Image Processing: Garreth Ruane (JPL), Joon Seo (JPL), Robert Hurt (Caltech/IPAC)",
+  "source": "NASA news release, Dec. 7, 2026 (nasa.gov)",
+  "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+ },
+ "roman-fornax-a": {
+  "img": "roman-fornax-a.jpg",
+  "w": 1000,
+  "h": 563,
+  "title": "Ghostly galaxy Fornax A",
+  "credit": "NASA, STScI, Caltech/IPAC; Image Processing: Alyssa Pagan (STScI), Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA Goddard)",
+  "source": "NASA news release, Dec. 7, 2026 (nasa.gov)",
+  "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+ },
+ "roman-abell-3128": {
+  "img": "roman-abell-3128.jpg",
+  "w": 1000,
+  "h": 563,
+  "title": "Abell 3128 galaxy cluster",
+  "credit": "NASA, Caltech/IPAC, STScI; Image Processing: Robert Hurt (Caltech/IPAC), Alyssa Pagan (STScI), Joseph DePasquale (STScI), Dario Fadda (STScI), Vihang Mehta (Caltech/IPAC), Maxime Rizzo (NASA-GSFC)",
+  "source": "NASA news release, Dec. 7, 2026 (nasa.gov)",
+  "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+ },
+ "roman-milky-way-core": {
+  "img": "roman-milky-way-core.jpg",
+  "w": 1000,
+  "h": 563,
+  "title": "Milky Way core",
+  "credit": "NASA, STScI, Caltech/IPAC; Image Processing: Alyssa Pagan (STScI), Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA Goddard)",
+  "source": "NASA news release, Dec. 7, 2026 (nasa.gov)",
+  "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+ },
+ "roman-orion": {
+  "img": "roman-orion.jpg",
+  "w": 1000,
+  "h": 563,
+  "title": "Orion Nebula",
+  "credit": "NASA, STScI, Caltech/IPAC; Image Processing: Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Alyssa Pagan (STScI), Dario Fadda (STScI), Maxime Rizzo (NASA Goddard)",
+  "source": "NASA news release, Dec. 7, 2026 (nasa.gov)",
+  "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+ }
+}

@@ -1,0 +1,29 @@
+## Noticias del espacio | 📰
+
+@ roman-carina | Un telescopio espacial recién estrenado
+El telescopio espacial Nancy Grace Roman de la NASA despegó el 30 de agosto. En diciembre de 2026, la NASA compartió sus primeras imágenes. Esta muestra una parte del Complejo de la Nebulosa de Carina. A tamaño completo tiene más de mil millones de píxeles. Roman la armó en 9 horas. Los telescopios anteriores habrían necesitado más de un mes para cubrir tanto cielo con un detalle parecido.
+! Roman ve luz infrarroja, que atraviesa el polvo que bloquea a otros telescopios.
+
+@ roman-lmc | Millones de estrellas en la galaxia vecina
+La Gran Nube de Magallanes es una galaxia pequeña que gira alrededor de nuestra Vía Láctea. Tiene alrededor de una décima parte del tamaño de nuestra galaxia. Roman pasó unas 28 horas tomándole imágenes y captó entre 10 y 15 millones de estrellas.
+! En nuestro cielo, esta galaxia cubre un área dos veces más alta y 10 veces más ancha que la luna llena.
+
+@ roman-beta-carinae | Apagar una estrella
+¡Mira cómo se apaga la estrella! Este video muestra un instrumento del telescopio Roman cancelando la luz de una estrella llamada Beta Carinae, a solo 113 años luz de la Tierra. El instrumento se llama coronógrafo. Está diseñado para bloquear el resplandor de una estrella y así poder ver los planetas débiles que giran a su alrededor.
+! El equipo eligió esta estrella para la prueba porque es brillante y no tiene planetas conocidos.
+
+@ roman-fornax-a | La galaxia fantasma
+Estas dos galaxias están a unos 65 millones de años luz. La del centro se llama Fornax A. La neblina y las capas de estrellas que la rodean son pistas, como fósiles, de una fusión de galaxias que comenzó hace unos 3 mil millones de años.
+! Roman captó toda la escena en una sola toma en apenas 9 horas. Otros telescopios necesitarían más de 100 imágenes y más de un mes.
+
+@ roman-abell-3128 | Galaxias por todas partes
+Esta imagen está centrada en Abell 3128, un cúmulo de unos cientos de galaxias a unos 800 millones de años luz. Solo unas pocas de las luces son estrellas de nuestra propia galaxia: las que tienen picos puntiagudos. Detrás de ellas hay cientos de miles de galaxias.
+! Los picos no son reales. Aparecen cuando la luz interactúa con el espejo del telescopio y con los soportes que sostienen un segundo espejo.
+
+@ roman-milky-way-core | 300 millones de estrellas en una imagen
+Este es el abarrotado centro de nuestra galaxia, la Vía Láctea. La imagen está armada con 28 vistas de Roman y contiene 300 millones de estrellas.
+! Roman volverá a una parte de esta región una y otra vez, para vigilar cientos de millones de estrellas en busca de parpadeos que delaten planetas escondidos.
+
+@ roman-orion | La gran fábrica de estrellas más cercana
+La Nebulosa de Orión está a 1,500 años luz, en la "espada" de la constelación de Orión. Es la región masiva más cercana a la Tierra donde están naciendo estrellas. Roman captó esta vista en apenas 10 horas.
+! El detalle es tan nítido que revela discos de gas y polvo que podrían formar planetas alrededor de algunas estrellas muy jóvenes.
