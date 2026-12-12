@@ -1063,7 +1063,7 @@ Earth's dark shadow is about 1.4 million kilometers long. The Moon is, on averag
 @ 3.6 | Eclipses on Schedule
 Long ago, people stood frightened when the Sun or Moon went dark, fearing that the gods were displeased. Today, thanks to our understanding of gravity and motion, eclipses can be predicted centuries ahead of time.
 
-## Light & Telescopes | 🌈
+## Light & Atoms | 🌈
 
 @ 5.3 | Light Is a Wave
 Light travels in waves, a bit like ripples on a pond. The distance between two wave tops is called the wavelength. Different wavelengths of light look like different colors to our eyes.
@@ -1091,6 +1091,293 @@ Ernest Rutherford fired tiny particles at a thin sheet of gold. Most went straig
 
 @ 5.1 | The Sun in Secret Colors
 This is our Sun photographed in ultraviolet light, which our eyes cannot see. Computers add colors so we can look at it. It shows loops and storms that are invisible in normal light.
+
+@ 18.3 | Too Far to Visit
+The nearest star is so far away that the fastest spacecraft humans have built would take almost 100,000 years to get there. Even light, which travels 300,000 kilometers every second, takes more than 4 years to reach us from that star.
+! So if we want to learn about the stars, we must find ways to study them from a distance.
+
+@ 5.1 | Messages in Light
+Light and other radiation from space carry a wide range of information about what faraway objects are like and how they work. It is like a code. If we can read the code, we can learn an enormous amount about the universe without ever leaving Earth or its neighborhood.
+
+@ 15.7 | What "Radiation" Means Here
+In everyday talk, "radiation" often means the energetic particles given off by radioactive materials. That is not what astronomers mean. In astronomy, radiation is a general word for waves, including light waves, that spread outward from a source.
+! Visible light is just the most familiar member of a much larger family of radiation.
+
+@ 5.2 | The Newton of Electricity and Magnetism
+James Clerk Maxwell was a physicist born and educated in Scotland. He developed a theory that describes both electricity and magnetism with only a small number of elegant equations. That theory gives us important insights into what light is and how it behaves.
+! His part in the study of electricity and magnetism is compared to Newton's part in the study of gravity.
+
+@ 5.15 | Opposites Attract
+Many of the particles in an atom have a property called electric charge. Protons, in the center of the atom, have a positive charge. Electrons, outside the center, have a negative charge. Opposite charges attract each other. Like charges push each other away.
+
+@ 5.2 | What Makes a Magnet?
+People knew about magnetism for much of recorded history, but its cause was not understood until the 1800s. Experiments showed that magnetism comes from moving electric charges.
+! In the kind of magnet you buy in a hardware store, many of the electrons inside the atoms are spinning in roughly the same direction.
+
+@ 8.5 | Invisible Fields
+Physicists use the word "field" for the way one object can act on other objects at a distance. The Sun's gravitational field controls Earth's orbit, even though the Sun and Earth never touch. In the same way, electric charges that stay still make electric fields, and moving electric charges also make magnetic fields.
+
+@ 5.3 | A Wave Made of Electricity and Magnetism
+Maxwell asked what would happen if electric charges kept moving back and forth. He found that the pattern of electric and magnetic fields they make would spread out and travel rapidly through space. Something similar happens when a frog jumps into a pond: the disturbance moves outward as a wave.
+! Atoms and molecules move back and forth all the time, so these waves are among the most common things in the universe.
+
+@ 5.2 | Maxwell's Big Surprise
+Maxwell calculated how fast his electric and magnetic waves move through space. The answer was equal to the speed of light, which had already been measured in experiments! From that, he proposed that light is one form of a whole family of these waves, called electromagnetic radiation.
+! Laboratory experiments later confirmed his conclusion.
+
+@ 6.17 | How Your Radio Works
+At a radio station, moving electrons in a transmitting antenna make electromagnetic waves. A little later, those waves disturb a group of electrons in the antenna of a car radio. That is how the news and weather reach you.
+
+@ 2.1 | Light Needs Nothing to Travel Through
+Water waves need water. Sound waves need air. But electromagnetic waves need neither. Their electric and magnetic fields make each other, so they can move through empty space.
+! All the starlight you see on a clear night has crossed empty space to reach you.
+
+@ 5.3 | The Stuff That Was Never There
+The idea that light could cross empty space bothered scientists in the 1800s. So they made up a substance that filled all of space, just so light waves could have something to travel through. They called it the aether. There was not a single shred of evidence for it.
+! Today we know that there is no aether.
+
+@ 5.4 | The Universe's Speed Limit
+In empty space, all electromagnetic waves move at the same speed: the speed of light, about 300,000 kilometers per second. It turns out to be the fastest possible speed in the universe.
+! No matter where the waves come from or what kind they are, in empty space they travel at this one speed.
+
+@ 5.10 | ROY G BIV
+Our eyes see different wavelengths of light as different colors. Red is the longest wavelength we can see and violet is the shortest. To remember the main colors in order, think of the name ROY G BIV: Red, Orange, Yellow, Green, Blue, Indigo, Violet.
+
+@vs 5.4 | Wavelength vs. Frequency
+A | 📏 Wavelength | The length of one full cycle of a wave. For ocean waves, it is the distance from one wave top to the next.
+B | ⏱️ Frequency | The number of wave cycles that pass by each second. If 10 wave tops pass each second, the frequency is 10 cycles per second.
+= All electromagnetic waves travel at the same speed. So waves with longer wavelengths have lower frequencies.
+
+@ 6.22 | What Is a Hertz?
+One wave cycle per second is called a hertz. It is named in honor of Heinrich Hertz, the physicist who discovered radio waves. Each radio station is known by its frequency, usually given in kilohertz (thousands of hertz) or megahertz (millions of hertz).
+
+@ 5.4 | Ponies and Elephants
+Imagine a parade where everyone must march at exactly the same speed. Rows of tiny ponies go by first. They are small and close together, so many of them pass you each minute. Then come rows of elephants. They are big and spaced far apart, so far fewer pass you each minute.
+! The ponies are like short waves with a high frequency. The elephants are like long waves with a low frequency.
+
+@ 6.19 | Waves Across a Room
+In 1887, Heinrich Hertz made invisible electromagnetic waves on one side of a room and detected them on the other side. Today we call them radio waves.
+! His experiment led in the end to television, cell phones, and today's wireless networks around the globe.
+
+@vs 5.3 | Wave vs. Particle
+A | 🌊 Wave | A repeating disturbance that spreads out. By its nature, it is not in only one place.
+B | ⚪ Particle | Something that can be in only one place at any given time.
+= Strange as it sounds, countless experiments confirm that light sometimes behaves like a wave and at other times like a particle.
+
+@ 5.18 | Packets of Light
+By the start of the 1900s, experiments showed that light behaves in certain ways that the wave idea cannot explain. Physicists had to accept that light sometimes acts like a self-contained packet of energy. We call such a packet a photon.
+! The puzzle of waves and particles was finally settled by a more complicated theory called quantum mechanics.
+
+@ 5.6 | Which Light Packs the Most Punch?
+How much energy a photon has depends on its frequency. A radio wave has a low frequency and low energy. An X-ray at the dentist's office has a high frequency and high energy.
+! Among the colors we can see, violet photons have the most energy and red photons have the least.
+
+@ 5.5 | Why Far Lights Look Dim
+Light from a bulb spreads out in all directions. As it travels, the same light has to cover a bigger and bigger area, so less of it reaches any one place. Stand twice as far from a light and your eyes catch four times less light. Stand 10 times farther and you get 100 times less.
+! Gravity weakens with distance in the same way.
+
+@ 2.1 | Why Stars Look Like Pinpoints
+One of the nearest stars, Alpha Centauri A, gives off about the same total energy as the Sun. But it is about 270,000 times farther away, so it looks about 73 billion times fainter. Up close, the stars would look more or less like the Sun.
+
+@ 5.6 | The Electromagnetic Spectrum
+Objects in the universe send out an enormous range of electromagnetic waves. Scientists call the whole range the electromagnetic spectrum, and they divide it into bands. From the shortest waves to the longest, they are gamma rays, X-rays, ultraviolet, visible light, infrared, microwaves, and radio waves.
+
+@ 23.20 | Gamma Rays
+Gamma rays are the electromagnetic waves with the shortest wavelengths. They carry a lot of energy, so they can be dangerous for living things. They are made deep inside stars and by some of the most violent events in the universe, such as the deaths of stars.
+! Earth's air absorbs gamma rays before they reach the ground, which is a good thing for our health.
+
+@ 23.19 | Why "Gamma"?
+The name comes from the third letter of the Greek alphabet. When physicists first studied radioactive atoms, gamma rays were the third kind of radiation they discovered coming from them.
+
+@ 5.7 | X-Rays
+X-rays have more energy than visible light. They can pass through soft parts of the body but not through bones. That lets us make pictures of the shadows of the bones inside us.
+! X-rays from space are stopped by the huge number of atoms in Earth's air. X-ray astronomy had to wait until we could send instruments above the air.
+
+@ 5.7 | The Sky in X-Rays
+This is a map of the sky made with certain types of X-rays, seen from above Earth's air by a European satellite called ROSAT. The colors are not real. Each color shows X-rays of a different energy.
+! Red shows the glow of a hot bubble of gas all around us, blown by one or more exploding stars in our part of space.
+
+@ 5.1 | Ultraviolet: The Sunburn Light
+Ultraviolet light lies between X-rays and visible light. Our eyes cannot see it, so outside science it is sometimes called "black light". Most ultraviolet is blocked by the ozone layer of Earth's air. But a small part of the Sun's ultraviolet gets through, and it causes sunburn.
+
+@ 5.10 | Why We See the Light We See
+Visible light is the band of waves that human eyes can sense. It is also the band that most easily reaches Earth's surface. That is not a coincidence. Human eyes evolved to see the kinds of waves that arrive from the Sun most effectively.
+
+@ 25.2 | The Thermometer Beyond the Red
+In 1800, the astronomer William Herschel spread sunlight into its colors and tried to measure the temperature of each one. By accident, he put his thermometer just beyond the reddest color. It still warmed up! Some invisible energy from the Sun was heating it. He had discovered infrared.
+! It was the first hint that invisible kinds of light exist.
+
+@ 6.23 | Infrared: Heat You Can Feel
+Infrared waves lie between visible light and radio waves. A heat lamp gives off mostly infrared, and the nerve endings in our skin can feel it. In Earth's air, infrared is absorbed by water and carbon dioxide, which are thicker low down.
+! So infrared astronomy is best done from high mountaintops, high-flying airplanes, and spacecraft.
+
+@ 29.15 | Microwaves and Your Tea
+Microwaves are absorbed by water, which makes them good at heating food. Tea is full of water, so it heats up quickly in a microwave oven. A ceramic cup, which had its water baked out when it was made, stays cool in comparison.
+! "Micro" means small: microwaves are small compared with radio waves, the next band of the spectrum.
+
+@ 6.20 | Radio Waves
+All electromagnetic waves longer than microwaves are called radio waves. The most familiar kinds have wavelengths from over a meter to hundreds of meters, and other radio waves can be as long as several kilometers.
+! Radar is a kind of radio wave. Traffic officers use radar guns to find out how fast vehicles are going.
+
+@ 8.12 | Some Radio Waves Bounce
+Not all radio waves act the same way in Earth's air. FM and TV waves are not absorbed and travel easily through it. AM radio waves are absorbed or reflected by a layer at the top of our air called the ionosphere.
+! The ionosphere is a layer of charged particles.
+
+@ 6.2 | Judging People by Their Shoes
+The light our eyes can see is only a tiny fraction of the waves made in the universe. Studying something in space using only visible light is like hiding under the table at a big dinner party and judging all the guests by nothing but their shoes.
+! There is a lot more to each person than you can see from under the table.
+
+@ 30.7 | Everything Jiggles
+At the tiniest level, everything in nature is in motion. In a solid, atoms and molecules vibrate in place. In a gas, they fly about freely at high speed and bump into one another. The hotter something is, the faster its atoms and molecules move.
+! Temperature is a measure of the average motion energy of the particles that make something up.
+
+@ 5.8 | Hotter Means More Light
+As atoms and molecules move, collide, and vibrate, their electrons give off electromagnetic waves. The hotter the object, the more energetic those waves are on average. A hotter object gives off more power at every wavelength than a cooler one.
+! So hotter stars give off more energy at every wavelength than cooler stars do.
+
+@ 15.2 | The Stove Thermometer
+Turn an electric stove burner on low and it gives off only heat, which is infrared. It does not glow. Turn it higher and it starts to glow a dull red. Higher still, and it glows a brighter orange-red.
+! At even higher temperatures, which ordinary stoves cannot reach, metal can look brilliant yellow or even blue-white.
+
+@vs 5.8 | Red Stars vs. Blue Stars
+A | 🔴 Red star | Red is a longer wavelength of light. A star that looks red is a cooler star.
+B | 🔵 Blue star | Blue is a shorter wavelength of light. A star that looks blue is a hotter star.
+= In art, red is often called a "hot" color and blue a "cool" one, and faucets commonly use red for hot and blue for cold. In nature, it is the other way around.
+
+@ 15.7 | How Hot Is the Sun's Surface?
+The average temperature at the surface of the Sun is 5800 K. The K stands for kelvin, a temperature scale. On this scale, water freezes at 273 K and boils at 373 K.
+! At 0 K, all motion of molecules stops.
+
+@ 5.8 | Twice as Hot, 16 Times as Bright
+Raising a star's temperature has a tremendous effect on the power it gives off. If the Sun were twice as hot, it would give off 16 times more power than it does now.
+! Tripling the temperature would raise the power 81 times.
+
+@ 6.7 | Bounce and Bend
+Light can be reflected: it bounces off a surface such as a mirror. Light can also be refracted: it bends when it passes from one clear material into another, for example from air into a glass lens. These two behaviors make every optical instrument possible, from eyeglasses to giant telescopes.
+! Small devices like eyeglasses and binoculars generally use lenses. Large telescopes depend almost entirely on mirrors.
+
+@ 5.9 | Newton and the Prism
+In 1672, Isaac Newton described an experiment in the first paper he sent to the Royal Society. He let sunlight pass through a small hole and then through a prism. He found that sunlight, which looks white to us, is really a mixture of all the colors of the rainbow.
+
+@ 5.9 | Why a Prism Makes Colors
+When light enters a prism, its path is bent. But not all colors are bent by the same amount. Violet light is bent more than red. So each color follows a slightly different path through the glass, and they come out lined up side by side.
+! This spreading of light into its colors is called dispersion.
+
+@ 5.11 | Dark Lines in the Rainbow
+In 1802, William Wollaston built a better instrument for spreading out sunlight. He saw that some colors were missing, leaving dark bands in the Sun's spectrum. He wrongly thought they were natural borders between the colors.
+! In 1815, the German physicist Joseph Fraunhofer looked more carefully and found about 600 dark lines. That ruled out the border idea.
+
+@ 5.21 | Gases Steal Colors
+Researchers shined light through containers holding a little thin gas. The gas absorbed just a few exact colors and let the rest pass. Each element absorbed a different set of colors and so left different dark lines.
+! This discovery was one of the most important steps forward in the history of astronomy.
+
+@ 5.12 | Glowing Gases
+When the same thin gases were heated until they glowed, they gave off light at only certain colors. Pure hydrogen gave one pattern of colors. Pure sodium gave a different one. A mixture of the two gave both.
+! The colors a gas gives off when heated are the very same colors it absorbs when a light shines through it.
+
+@ 5.21 | Three Kinds of Spectra
+A lightbulb gives a continuous spectrum, with all the colors. Look at that light through a thinner cloud of gas and you see dark lines where the gas has absorbed certain colors. Look only at a cloud of glowing gas, with nothing bright behind it, and you see just a few bright lines.
+! The pattern of lines tells us which kinds of atoms are in the gas cloud.
+
+@ 5.11 | A Cooler Layer Around the Sun
+The dark lines in the Sun's spectrum mean that something between us and the Sun is absorbing those colors. The space between us and the Sun is pretty empty. So astronomers realized that the atoms doing the absorbing must be in a thin layer of cooler gas around the Sun itself.
+! That outer layer is not so different from the rest of the Sun, so it gives us a good clue to what the whole Sun is made of.
+
+@ 4.23 | The Element Found on the Sun First
+In 1860, the German physicist Gustav Kirchhoff became the first person to identify an element in the Sun using its spectrum. He found the signature of sodium gas. Later, the element helium was found first in the Sun, from its spectrum, and only afterward on Earth.
+! The word "helium" comes from helios, the Greek name for the Sun.
+
+@ 17.6 | Sampling the Stars
+Reading spectra is the key to modern astronomy. Only in this way can we "sample" the stars, which are too far away to visit. Once astronomers understood what the stars were made of, they could begin to form theories about what makes them shine.
+
+@ 5.13 | Red on the Outside
+Sunlight is bent as it enters a raindrop, and blue and violet light are bent more than red. Some of the light bounces off the back of the drop and comes out the front, spread into colors. From the drops high in the sky, the red light reaches your eye. From the drops lower down, the violet light does.
+! So a single rainbow always has red on the outside and violet on the inside.
+
+@ 5.15 | The First Piece of the Atom
+The idea that matter is made of tiny particles called atoms is at least 25 centuries old. People thought atoms were hard and could not be divided. Then, in 1897, the British physicist J. J. Thomson discovered a smaller particle inside the atom: the electron.
+! A flow of electrons makes electric current, whether in a lightning bolt or in the wire leading to your lamp.
+
+@ 5.14 | "Quite the Most Incredible Event"
+In 1911, Ernest Rutherford shot tiny particles at gold foil only about 400 atoms thick. Most passed straight through. But about 1 in 8000 bounced backward! Rutherford wrote that it was almost as incredible as if you fired a 15-inch shell at a piece of tissue paper and it came back and hit you.
+! The explanation: nearly all of an atom's mass is packed into a tiny center, the nucleus.
+
+@ 5.15 | The Simplest Atom
+Hydrogen is the simplest possible atom, and the most common one in the Sun and stars. Ordinary hydrogen has a single proton in its center, with a single electron moving around it.
+! An electron has nearly 2000 times less mass than a proton, but its electric charge is exactly as strong, and opposite.
+
+@ 5.16 | Helium
+Helium is the second most common element in the Sun. It has two protons in its nucleus, where hydrogen has one. The nucleus of the most common kind of helium also holds two neutrons. Neutrons have about the same mass as protons but no electric charge. Two electrons move around the nucleus.
+
+@ 5.17 | Atom Siblings
+Atoms of the same element do not all have the same number of neutrons. Most hydrogen atoms have no neutrons at all. Some have one, and others have two. These different kinds are called isotopes.
+! You can think of isotopes as siblings in the same element "family": closely related, but each a little different.
+
+@ 5.18 | Bohr's Daring Idea
+An electron circling a nucleus should lose energy and spiral into it. So why do atoms not collapse? The Danish physicist Niels Bohr suggested that only orbits of certain sizes are possible for the electron. As long as it stays in one of these allowed orbits, it gives off no energy.
+! A historian of science called this one of the most audacious ideas ever introduced in physics.
+
+@ 5.19 | Only Certain Speeds Allowed
+Imagine that nature let you walk at two steps per minute, five steps per minute, or 12 steps per minute, but at no speed in between. That would be bizarre! Luckily, no such rule applies to people. But inside the atom, experiment after experiment has confirmed that Bohr's strange idea is right.
+
+@ 5.20 | The Atom Apartment Tower
+Picture a tall apartment tower where the rent goes up with each floor. You can live on floor 2 or floor 20, but nobody can live on floor 5.37. In an atom, an electron's allowed orbits are like the floors. Each has its own energy, and there is nothing in between.
+! The "cheapest" place for an electron is the lowest level. It takes energy to move up.
+
+@ 5.19 | Jumping Electrons
+When an electron jumps to a higher level, it absorbs a photon with just the right energy. When it drops to a lower level, it gives off a photon carrying exactly the energy it no longer needs. Each jump has its own fixed amount of energy.
+! That is why atoms absorb and give off light at only certain exact colors.
+
+@ 5.18 | Max Planck
+The energy of a photon depends on the frequency of its wave. The number that links the two is called Planck's constant. It is named for Max Planck, the German physicist who was one of the founders of quantum theory.
+! Photons with more energy match waves with a higher frequency and a shorter wavelength.
+
+@ 5.20 | Each Atom Has Its Own Ladder
+Each type of atom has its own pattern of electron orbits, and no two sets are exactly alike. So each type of atom makes its own set of lines in a spectrum. Scientists learn the lines of each element in laboratories on Earth, and then look for them in the light from space.
+! This way we know what even very distant galaxies are made of, galaxies whose light started toward us long before Earth had formed.
+
+@ 5.19 | Excited Atoms
+Usually an atom has the lowest energy it can have. This is called its ground state. When it absorbs energy, it becomes "excited". It does not stay that way for long. After a very short time, typically a hundred-millionth of a second or so, it drops back down and gives off light.
+
+@ 5.21 | Why the Dark Lines Stay Dark
+Atoms that absorb light give it off again almost at once. So why do dark lines not fill back in? Because the atoms send the light out again in all directions. Only a small part of it heads the same way as the original beam, toward you.
+
+@ 17.5 | A Thermometer Made of Lines
+In a hotter gas, atoms move faster and crash together harder. The hotter the gas, the more likely its electrons are to sit in the outer, high-energy orbits. So the level where electrons start their upward jumps shows how hot the gas is.
+! In this way, the dark lines in a spectrum tell astronomers the temperature of the place the lines come from.
+
+@ 1.4 | Atoms That Lose Electrons
+If an atom absorbs enough energy, an electron can be knocked off completely. This is called ionization, and the atom that is left is called an ion. A hydrogen atom has only one electron to lose. A helium atom can lose two, and an oxygen atom up to eight.
+! We see a lot of this going on in places where hot young stars have recently formed.
+
+@ 5.16 | Catching an Electron Again
+An atom that has lost an electron is left with a positive charge. It pulls strongly on any free electron nearby. In time it captures one and becomes neutral again. When that happens, the atom gives off one or more photons.
+
+@ 5.22 | Musicians on a Train
+In 1842, Christian Doppler measured how motion changes waves. He hired a group of musicians to play on an open railroad car as it rolled along the track. Then he applied what he learned to all waves, including light.
+! When something giving off light comes toward you, its waves are crowded closer together. When it moves away, they are spread out.
+
+@vs 17.10 | Blueshift vs. Redshift
+A | 🔵 Blueshift | The source of light is moving toward you. Its waves get a bit shorter, so its colors shift toward the blue end of the spectrum.
+B | 🔴 Redshift | The source is moving away from you. Its waves get longer, so its colors shift toward the red end.
+= The faster the motion toward or away from us, the bigger the shift. Astronomers use the same two words for radio waves and X-rays.
+
+@ 5.22 | Sideways Does Not Count
+The Doppler effect happens only when something moves toward you or away from you. Motion like that is called radial velocity. Sideways motion does not change the waves.
+! In the book's diagram, the observer off to the side sees no change in the waves at all.
+
+@ 17.10 | Stars Do Not Turn Blue
+Unless a star is moving at tens of thousands of kilometers per second, it does not look noticeably bluer or redder than normal. But the dark lines in its spectrum can be measured accurately. Their shift is fairly simple to detect.
+
+@ 18.6 | The Pattern Survives
+Most objects in the universe are moving compared with the Sun, so their lines are shifted. Does that ruin the color code? No. Astronomers rarely identify an element by a single line. They use its whole pattern of lines. Motion shifts the whole pattern slightly toward red or blue, but the pattern is still easy to recognize.
+! And there is a bonus: the size of the shift tells us how fast the object is moving toward us or away from us.
+
+@ 6.16 | The Light Decoders
+Astronomers spend a lot of their training learning to decode light. A skillful "decoder" can learn the temperature of a star, what elements are in it, and even its speed toward us or away from us.
+! That is an impressive amount of information about stars that are light-years away.
+
+## Telescopes | 📡
 
 @ 6.2 | One Sky, Many Views
 This is the same part of the sky seen in three kinds of light. Each kind shows something different: stars, hot gas, or cold dust. Astronomers use them all to get the full story.

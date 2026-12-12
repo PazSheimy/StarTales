@@ -27,81 +27,86 @@
   },
   {
    "id": 5,
-   "name": "Luz y telescopios",
+   "name": "Luz y átomos",
    "emoji": "🌈"
   },
   {
    "id": 6,
+   "name": "Telescopios",
+   "emoji": "📡"
+  },
+  {
+   "id": 7,
    "name": "Sistema solar",
    "emoji": "🪐"
   },
   {
-   "id": 7,
+   "id": 8,
    "name": "La Tierra y la Luna",
    "emoji": "🌍"
   },
   {
-   "id": 8,
+   "id": 9,
    "name": "Marte y Venus",
    "emoji": "🔴"
   },
   {
-   "id": 9,
+   "id": 10,
    "name": "Planetas gigantes",
    "emoji": "🪐"
   },
   {
-   "id": 10,
+   "id": 11,
    "name": "Lunas y anillos",
    "emoji": "🌙"
   },
   {
-   "id": 11,
+   "id": 12,
    "name": "Rocas del espacio",
    "emoji": "☄️"
   },
   {
-   "id": 12,
+   "id": 13,
    "name": "El Sol",
    "emoji": "☀️"
   },
   {
-   "id": 13,
+   "id": 14,
    "name": "Estrellas",
    "emoji": "⭐"
   },
   {
-   "id": 14,
+   "id": 15,
    "name": "La vida de las estrellas",
    "emoji": "🌟"
   },
   {
-   "id": 15,
+   "id": 16,
    "name": "La muerte de las estrellas",
    "emoji": "💥"
   },
   {
-   "id": 16,
+   "id": 17,
    "name": "Agujeros negros",
    "emoji": "🕳️"
   },
   {
-   "id": 17,
+   "id": 18,
    "name": "Galaxias",
    "emoji": "🌀"
   },
   {
-   "id": 18,
+   "id": 19,
    "name": "Big Bang",
    "emoji": "🎆"
   },
   {
-   "id": 19,
+   "id": 20,
    "name": "Vida en el espacio",
    "emoji": "👽"
   },
   {
-   "id": 20,
+   "id": 21,
    "name": "Misterios",
    "emoji": "🕵️"
   }
@@ -4647,8 +4652,1150 @@
    "text": "Este es nuestro Sol fotografiado en luz ultravioleta, que nuestros ojos no pueden ver. Las computadoras le agregan colores para que podamos mirarlo. Muestra arcos y tormentas que son invisibles en la luz normal."
   },
   {
-   "id": "one-sky-many-views",
+   "id": "too-far-to-visit",
    "topic": 5,
+   "type": "fact",
+   "title": "Demasiado lejos para ir de visita",
+   "img": "18.3.jpg",
+   "w": 975,
+   "h": 327,
+   "imgTitle": "The Closest Stars",
+   "credit": "credit: modification of work by ESO",
+   "fig": "18.3",
+   "sec": "18.2 A Stellar Census",
+   "text": "La estrella más cercana está tan lejos que la nave espacial más rápida que han construido los humanos tardaría casi 100,000 años en llegar. Incluso la luz, que recorre 300,000 kilómetros cada segundo, tarda más de 4 años en llegar hasta nosotros desde esa estrella.",
+   "wow": "Así que, si queremos aprender sobre las estrellas, debemos encontrar maneras de estudiarlas a distancia."
+  },
+  {
+   "id": "messages-in-light",
+   "topic": 5,
+   "type": "fact",
+   "title": "Mensajes en la luz",
+   "img": "5.1.jpg",
+   "w": 1000,
+   "h": 421,
+   "imgTitle": "Our Sun in Ultraviolet Light",
+   "credit": "credit: modification of work by NASA",
+   "fig": "5.1",
+   "sec": "5.1 Thinking Ahead",
+   "text": "La luz y otras radiaciones del espacio traen mucha información variada sobre cómo son los objetos lejanos y cómo funcionan. Es como un código. Si sabemos leer el código, podemos aprender muchísimo sobre el universo sin salir nunca de la Tierra ni de sus alrededores."
+  },
+  {
+   "id": "what-radiation-means-here",
+   "topic": 5,
+   "type": "fact",
+   "title": "Qué significa \"radiación\" aquí",
+   "img": "15.7.jpg",
+   "w": 975,
+   "h": 394,
+   "imgTitle": "The Sun’s Atmosphere",
+   "credit": "credit: modification of work by NASA",
+   "fig": "15.7",
+   "sec": "15.2 The Structure and Composition of the Sun",
+   "text": "En el habla de todos los días, \"radiación\" suele significar las partículas con mucha energía que sueltan los materiales radiactivos. Eso no es lo que quieren decir los astrónomos. En astronomía, radiación es una palabra general para las ondas, incluidas las ondas de luz, que se extienden hacia afuera desde una fuente.",
+   "wow": "La luz visible es solo el miembro más conocido de una familia de radiación mucho más grande."
+  },
+  {
+   "id": "the-newton-of-electricity-and-magnetism",
+   "topic": 5,
+   "type": "fact",
+   "title": "El Newton de la electricidad y el magnetismo",
+   "img": "5.2.jpg",
+   "w": 325,
+   "h": 338,
+   "imgTitle": "James Clerk Maxwell (1831–1879)",
+   "credit": "",
+   "fig": "5.2",
+   "sec": "5.2 The Behavior of Light",
+   "text": "James Clerk Maxwell fue un físico que nació y estudió en Escocia. Creó una teoría que describe tanto la electricidad como el magnetismo con solo unas pocas ecuaciones elegantes. Esa teoría nos ayuda a entender qué es la luz y cómo se comporta.",
+   "wow": "Su papel en el estudio de la electricidad y el magnetismo se compara con el papel de Newton en el estudio de la gravedad."
+  },
+  {
+   "id": "opposites-attract",
+   "topic": 5,
+   "type": "fact",
+   "title": "Los opuestos se atraen",
+   "img": "5.15.jpg",
+   "w": 276,
+   "h": 231,
+   "imgTitle": "Hydrogen Atom",
+   "credit": "",
+   "fig": "5.15",
+   "sec": "5.5 The Structure of the Atom",
+   "text": "Muchas de las partículas de un átomo tienen una propiedad llamada carga eléctrica. Los protones, en el centro del átomo, tienen carga positiva. Los electrones, fuera del centro, tienen carga negativa. Las cargas opuestas se atraen. Las cargas iguales se empujan y se alejan."
+  },
+  {
+   "id": "what-makes-a-magnet",
+   "topic": 5,
+   "type": "fact",
+   "title": "¿Qué hace que algo sea un imán?",
+   "img": "5.2.jpg",
+   "w": 325,
+   "h": 338,
+   "imgTitle": "James Clerk Maxwell (1831–1879)",
+   "credit": "",
+   "fig": "5.2",
+   "sec": "5.2 The Behavior of Light",
+   "text": "La gente conocía el magnetismo desde hace gran parte de la historia escrita, pero su causa no se entendió hasta el siglo XIX. Los experimentos mostraron que el magnetismo viene de cargas eléctricas en movimiento.",
+   "wow": "En el tipo de imán que compras en una ferretería, muchos de los electrones dentro de los átomos giran más o menos en la misma dirección."
+  },
+  {
+   "id": "invisible-fields",
+   "topic": 5,
+   "type": "fact",
+   "title": "Campos invisibles",
+   "img": "8.5.jpg",
+   "w": 975,
+   "h": 454,
+   "imgTitle": "Earth’s Magnetosphere",
+   "credit": "",
+   "fig": "8.5",
+   "sec": "8.2 The Global Perspective",
+   "text": "Los físicos usan la palabra \"campo\" para la manera en que un objeto puede actuar sobre otros objetos a distancia. El campo gravitatorio del Sol controla la órbita de la Tierra, aunque el Sol y la Tierra nunca se tocan. De la misma manera, las cargas eléctricas que se quedan quietas crean campos eléctricos, y las cargas eléctricas en movimiento también crean campos magnéticos."
+  },
+  {
+   "id": "a-wave-made-of-electricity-and-magnetism",
+   "topic": 5,
+   "type": "fact",
+   "title": "Una onda hecha de electricidad y magnetismo",
+   "img": "5.3.jpg",
+   "w": 975,
+   "h": 500,
+   "imgTitle": "Making Waves",
+   "credit": "credit: modification of work by \"vastateparksstaff\"/Flickr",
+   "fig": "5.3",
+   "sec": "5.2 The Behavior of Light",
+   "text": "Maxwell se preguntó qué pasaría si las cargas eléctricas se movieran sin parar de un lado a otro. Descubrió que el patrón de campos eléctricos y magnéticos que crean se extendería y viajaría rápidamente por el espacio. Algo parecido pasa cuando una rana salta a un estanque: la perturbación se mueve hacia afuera en forma de onda.",
+   "wow": "Los átomos y las moléculas se mueven de un lado a otro todo el tiempo, así que estas ondas están entre las cosas más comunes del universo."
+  },
+  {
+   "id": "maxwell-s-big-surprise",
+   "topic": 5,
+   "type": "fact",
+   "title": "La gran sorpresa de Maxwell",
+   "img": "5.2.jpg",
+   "w": 325,
+   "h": 338,
+   "imgTitle": "James Clerk Maxwell (1831–1879)",
+   "credit": "",
+   "fig": "5.2",
+   "sec": "5.2 The Behavior of Light",
+   "text": "Maxwell calculó a qué velocidad se mueven sus ondas eléctricas y magnéticas por el espacio. ¡El resultado era igual a la velocidad de la luz, que ya se había medido en experimentos! A partir de eso, propuso que la luz es una forma de toda una familia de estas ondas, llamada radiación electromagnética.",
+   "wow": "Más tarde, los experimentos de laboratorio confirmaron su conclusión."
+  },
+  {
+   "id": "how-your-radio-works",
+   "topic": 5,
+   "type": "fact",
+   "title": "Cómo funciona tu radio",
+   "img": "6.17.jpg",
+   "w": 487,
+   "h": 360,
+   "imgTitle": "First Radio Telescope",
+   "credit": "",
+   "fig": "6.17",
+   "sec": "6.5 Radio Telescopes",
+   "text": "En una estación de radio, los electrones que se mueven en una antena transmisora crean ondas electromagnéticas. Un poco después, esas ondas mueven a un grupo de electrones en la antena de la radio de un auto. Así es como te llegan las noticias y el pronóstico del tiempo."
+  },
+  {
+   "id": "light-needs-nothing-to-travel-through",
+   "topic": 5,
+   "type": "fact",
+   "title": "La luz no necesita nada por donde viajar",
+   "img": "2.1.jpg",
+   "w": 1000,
+   "h": 421,
+   "imgTitle": "Night Sky",
+   "credit": "credit: modification of work by ESO/Y. Beletsky",
+   "fig": "2.1",
+   "sec": "2.1 Thinking Ahead",
+   "text": "Las olas necesitan agua. Las ondas de sonido necesitan aire. Pero las ondas electromagnéticas no necesitan ninguna de las dos cosas. Sus campos eléctricos y magnéticos se crean el uno al otro, así que pueden moverse por el espacio vacío.",
+   "wow": "Toda la luz de las estrellas que ves en una noche despejada cruzó el espacio vacío para llegar hasta ti."
+  },
+  {
+   "id": "the-stuff-that-was-never-there",
+   "topic": 5,
+   "type": "fact",
+   "title": "La sustancia que nunca existió",
+   "img": "5.3.jpg",
+   "w": 975,
+   "h": 500,
+   "imgTitle": "Making Waves",
+   "credit": "credit: modification of work by \"vastateparksstaff\"/Flickr",
+   "fig": "5.3",
+   "sec": "5.2 The Behavior of Light",
+   "text": "La idea de que la luz pudiera cruzar el espacio vacío molestaba a los científicos del siglo XIX. Así que inventaron una sustancia que llenaba todo el espacio, solo para que las ondas de luz tuvieran algo por donde viajar. La llamaron el éter. No había ni una sola prueba de que existiera.",
+   "wow": "Hoy sabemos que el éter no existe."
+  },
+  {
+   "id": "the-universe-s-speed-limit",
+   "topic": 5,
+   "type": "fact",
+   "title": "El límite de velocidad del universo",
+   "img": "5.4.jpg",
+   "w": 406,
+   "h": 225,
+   "imgTitle": "Characterizing Waves",
+   "credit": "",
+   "fig": "5.4",
+   "sec": "5.2 The Behavior of Light",
+   "text": "En el espacio vacío, todas las ondas electromagnéticas se mueven a la misma velocidad: la velocidad de la luz, unos 300,000 kilómetros por segundo. Resulta que es la velocidad más rápida posible en el universo.",
+   "wow": "No importa de dónde vengan las ondas ni de qué tipo sean: en el espacio vacío viajan a esta única velocidad."
+  },
+  {
+   "id": "roy-g-biv",
+   "topic": 5,
+   "type": "fact",
+   "title": "ROY G BIV",
+   "img": "5.10.jpg",
+   "w": 731,
+   "h": 167,
+   "imgTitle": "Continuous Spectrum",
+   "credit": "",
+   "fig": "5.10",
+   "sec": "5.4 Spectroscopy in Astronomy",
+   "text": "Nuestros ojos ven las distintas longitudes de onda de la luz como colores distintos. El rojo es la longitud de onda más larga que podemos ver y el violeta es la más corta. Para recordar los colores principales en orden, piensa en el nombre ROY G BIV, que viene de los nombres de los colores en inglés: rojo, naranja, amarillo, verde, azul, añil, violeta."
+  },
+  {
+   "id": "wavelength-vs-frequency",
+   "topic": 5,
+   "type": "vs",
+   "title": "Longitud de onda vs. frecuencia",
+   "img": "5.4.jpg",
+   "w": 406,
+   "h": 225,
+   "imgTitle": "Characterizing Waves",
+   "credit": "",
+   "fig": "5.4",
+   "sec": "5.2 The Behavior of Light",
+   "sides": [
+    {
+     "name": "📏 Longitud de onda",
+     "text": "El largo de un ciclo completo de una onda. En las olas del mar, es la distancia desde la cima de una ola hasta la siguiente."
+    },
+    {
+     "name": "⏱️ Frecuencia",
+     "text": "El número de ciclos de onda que pasan cada segundo. Si pasan 10 cimas de ola cada segundo, la frecuencia es de 10 ciclos por segundo."
+    }
+   ],
+   "sum": "Todas las ondas electromagnéticas viajan a la misma velocidad. Por eso, las ondas con longitudes de onda más largas tienen frecuencias más bajas."
+  },
+  {
+   "id": "what-is-a-hertz",
+   "topic": 5,
+   "type": "fact",
+   "title": "¿Qué es un hercio?",
+   "img": "6.22.jpg",
+   "w": 487,
+   "h": 364,
+   "imgTitle": "Largest Radio and Radar Dish",
+   "credit": "credit: National Astronomy and Ionosphere Center, Cornell U., NSF",
+   "fig": "6.22",
+   "sec": "6.5 Radio Telescopes",
+   "text": "Un ciclo de onda por segundo se llama hercio (hertz). Se llama así en honor a Heinrich Hertz, el físico que descubrió las ondas de radio. Cada estación de radio se conoce por su frecuencia, que normalmente se da en kilohercios (miles de hercios) o megahercios (millones de hercios)."
+  },
+  {
+   "id": "ponies-and-elephants",
+   "topic": 5,
+   "type": "fact",
+   "title": "Ponis y elefantes",
+   "img": "5.4.jpg",
+   "w": 406,
+   "h": 225,
+   "imgTitle": "Characterizing Waves",
+   "credit": "",
+   "fig": "5.4",
+   "sec": "5.2 The Behavior of Light",
+   "text": "Imagina un desfile en el que todos deben marchar exactamente a la misma velocidad. Primero pasan filas de ponis diminutos. Son pequeños y van muy juntos, así que muchos pasan frente a ti cada minuto. Después vienen filas de elefantes. Son grandes y van muy separados, así que pasan muchos menos frente a ti cada minuto.",
+   "wow": "Los ponis son como ondas cortas con una frecuencia alta. Los elefantes son como ondas largas con una frecuencia baja."
+  },
+  {
+   "id": "waves-across-a-room",
+   "topic": 5,
+   "type": "fact",
+   "title": "Ondas de un lado a otro de una habitación",
+   "img": "6.19.jpg",
+   "w": 975,
+   "h": 418,
+   "imgTitle": "Robert C",
+   "credit": "credit: modification of work by “b3nscott”/Flickr",
+   "fig": "6.19",
+   "sec": "6.5 Radio Telescopes",
+   "text": "En 1887, Heinrich Hertz creó ondas electromagnéticas invisibles en un lado de una habitación y las detectó en el otro lado. Hoy las llamamos ondas de radio.",
+   "wow": "Con el tiempo, su experimento llevó a la televisión, los teléfonos celulares y las redes inalámbricas que hoy hay por todo el mundo."
+  },
+  {
+   "id": "wave-vs-particle",
+   "topic": 5,
+   "type": "vs",
+   "title": "Onda vs. partícula",
+   "img": "5.3.jpg",
+   "w": 975,
+   "h": 500,
+   "imgTitle": "Making Waves",
+   "credit": "credit: modification of work by \"vastateparksstaff\"/Flickr",
+   "fig": "5.3",
+   "sec": "5.2 The Behavior of Light",
+   "sides": [
+    {
+     "name": "🌊 Onda",
+     "text": "Una perturbación que se repite y se extiende. Por su naturaleza, no está en un solo lugar."
+    },
+    {
+     "name": "⚪ Partícula",
+     "text": "Algo que solo puede estar en un lugar en cada momento."
+    }
+   ],
+   "sum": "Aunque suene extraño, muchísimos experimentos confirman que la luz a veces se comporta como una onda y otras veces como una partícula."
+  },
+  {
+   "id": "packets-of-light",
+   "topic": 5,
+   "type": "fact",
+   "title": "Paquetes de luz",
+   "img": "5.18.jpg",
+   "w": 974,
+   "h": 466,
+   "imgTitle": "Niels Bohr (1885–1962) and Max Planck (1858–1947)",
+   "credit": "",
+   "fig": "5.18",
+   "sec": "5.5 The Structure of the Atom",
+   "text": "A comienzos del siglo XX, los experimentos mostraron que la luz se comporta de ciertas maneras que la idea de las ondas no puede explicar. Los físicos tuvieron que aceptar que la luz a veces actúa como un paquete de energía completo en sí mismo. A ese paquete lo llamamos fotón.",
+   "wow": "El misterio de las ondas y las partículas se resolvió por fin con una teoría más complicada llamada mecánica cuántica."
+  },
+  {
+   "id": "which-light-packs-the-most-punch",
+   "topic": 5,
+   "type": "fact",
+   "title": "¿Qué luz tiene más fuerza?",
+   "img": "5.6.jpg",
+   "w": 976,
+   "h": 861,
+   "imgTitle": "Radiation and Earth’s Atmosphere",
+   "credit": "credit: modification of work by STScI/JHU/NASA",
+   "fig": "5.6",
+   "sec": "5.3 The Electromagnetic Spectrum",
+   "text": "La energía que tiene un fotón depende de su frecuencia. Una onda de radio tiene frecuencia baja y poca energía. Un rayo X del consultorio del dentista tiene frecuencia alta y mucha energía.",
+   "wow": "Entre los colores que podemos ver, los fotones violetas tienen la mayor energía y los fotones rojos tienen la menor."
+  },
+  {
+   "id": "why-far-lights-look-dim",
+   "topic": 5,
+   "type": "fact",
+   "title": "Por qué las luces lejanas se ven débiles",
+   "img": "5.5.jpg",
+   "w": 975,
+   "h": 406,
+   "imgTitle": "Inverse Square Law for Light",
+   "credit": "",
+   "fig": "5.5",
+   "sec": "5.2 The Behavior of Light",
+   "text": "La luz de una bombilla se extiende en todas las direcciones. Mientras viaja, la misma luz tiene que cubrir un área cada vez más grande, así que llega menos luz a cada lugar. Ponte al doble de distancia de una luz y tus ojos recibirán cuatro veces menos luz. Ponte 10 veces más lejos y recibirás 100 veces menos.",
+   "wow": "La gravedad se debilita con la distancia de la misma manera."
+  },
+  {
+   "id": "why-stars-look-like-pinpoints",
+   "topic": 5,
+   "type": "fact",
+   "title": "Por qué las estrellas parecen puntitos",
+   "img": "2.1.jpg",
+   "w": 1000,
+   "h": 421,
+   "imgTitle": "Night Sky",
+   "credit": "credit: modification of work by ESO/Y. Beletsky",
+   "fig": "2.1",
+   "sec": "2.1 Thinking Ahead",
+   "text": "Una de las estrellas más cercanas, Alfa Centauri A, emite más o menos la misma energía total que el Sol. Pero está unas 270,000 veces más lejos, así que se ve unas 73 mil millones de veces más débil. De cerca, las estrellas se verían más o menos como el Sol."
+  },
+  {
+   "id": "the-electromagnetic-spectrum",
+   "topic": 5,
+   "type": "fact",
+   "title": "El espectro electromagnético",
+   "img": "5.6.jpg",
+   "w": 976,
+   "h": 861,
+   "imgTitle": "Radiation and Earth’s Atmosphere",
+   "credit": "credit: modification of work by STScI/JHU/NASA",
+   "fig": "5.6",
+   "sec": "5.3 The Electromagnetic Spectrum",
+   "text": "Los objetos del universo envían una variedad enorme de ondas electromagnéticas. Los científicos llaman espectro electromagnético a toda esa variedad, y la dividen en bandas. De las ondas más cortas a las más largas, son: rayos gamma, rayos X, ultravioleta, luz visible, infrarrojo, microondas y ondas de radio."
+  },
+  {
+   "id": "gamma-rays",
+   "topic": 5,
+   "type": "fact",
+   "title": "Rayos gamma",
+   "img": "23.20.jpg",
+   "w": 900,
+   "h": 422,
+   "imgTitle": "Gamma-Ray Burst",
+   "credit": "credit: modification of work by Andrew Fruchter (STScI), Elena Pian (ITSRE-CNR), and NASA, ESA",
+   "fig": "23.20",
+   "sec": "23.7 The Mystery of the Gamma-Ray Bursts",
+   "text": "Los rayos gamma son las ondas electromagnéticas con las longitudes de onda más cortas. Llevan mucha energía, así que pueden ser peligrosos para los seres vivos. Se producen en lo profundo de las estrellas y en algunos de los sucesos más violentos del universo, como la muerte de las estrellas.",
+   "wow": "El aire de la Tierra absorbe los rayos gamma antes de que lleguen al suelo, lo cual es bueno para nuestra salud."
+  },
+  {
+   "id": "why-gamma",
+   "topic": 5,
+   "type": "fact",
+   "title": "¿Por qué \"gamma\"?",
+   "img": "23.19.jpg",
+   "w": 975,
+   "h": 342,
+   "imgTitle": "Compton Detects Gamma-Ray Bursts",
+   "credit": "credit a: modification of work by NASA; credit b: modification of work by NASA/GSFC",
+   "fig": "23.19",
+   "sec": "23.7 The Mystery of the Gamma-Ray Bursts",
+   "text": "El nombre viene de la tercera letra del alfabeto griego. Cuando los físicos estudiaron por primera vez los átomos radiactivos, los rayos gamma fueron el tercer tipo de radiación que descubrieron que salía de ellos."
+  },
+  {
+   "id": "x-rays",
+   "topic": 5,
+   "type": "fact",
+   "title": "Rayos X",
+   "img": "5.7.jpg",
+   "w": 975,
+   "h": 366,
+   "imgTitle": "X-Ray Sky",
+   "credit": "credit: modification of work by NASA",
+   "fig": "5.7",
+   "sec": "5.3 The Electromagnetic Spectrum",
+   "text": "Los rayos X tienen más energía que la luz visible. Pueden atravesar las partes blandas del cuerpo, pero no los huesos. Eso nos permite hacer imágenes de las sombras de los huesos que tenemos dentro.",
+   "wow": "Los rayos X del espacio son detenidos por la enorme cantidad de átomos que hay en el aire de la Tierra. La astronomía de rayos X tuvo que esperar hasta que pudimos enviar instrumentos por encima del aire."
+  },
+  {
+   "id": "the-sky-in-x-rays",
+   "topic": 5,
+   "type": "fact",
+   "title": "El cielo en rayos X",
+   "img": "5.7.jpg",
+   "w": 975,
+   "h": 366,
+   "imgTitle": "X-Ray Sky",
+   "credit": "credit: modification of work by NASA",
+   "fig": "5.7",
+   "sec": "5.3 The Electromagnetic Spectrum",
+   "text": "Este es un mapa del cielo hecho con ciertos tipos de rayos X, visto desde encima del aire de la Tierra por un satélite europeo llamado ROSAT. Los colores no son reales. Cada color muestra rayos X de una energía distinta.",
+   "wow": "El rojo muestra el brillo de una burbuja caliente de gas que nos rodea, inflada por una o más estrellas que explotaron en nuestra zona del espacio."
+  },
+  {
+   "id": "ultraviolet-the-sunburn-light",
+   "topic": 5,
+   "type": "fact",
+   "title": "Ultravioleta: la luz que quema la piel",
+   "img": "5.1.jpg",
+   "w": 1000,
+   "h": 421,
+   "imgTitle": "Our Sun in Ultraviolet Light",
+   "credit": "credit: modification of work by NASA",
+   "fig": "5.1",
+   "sec": "5.1 Thinking Ahead",
+   "text": "La luz ultravioleta está entre los rayos X y la luz visible. Nuestros ojos no pueden verla, así que fuera de la ciencia a veces la llaman \"luz negra\". La mayor parte del ultravioleta es bloqueada por la capa de ozono del aire de la Tierra. Pero una pequeña parte del ultravioleta del Sol logra pasar, y causa las quemaduras de sol."
+  },
+  {
+   "id": "why-we-see-the-light-we-see",
+   "topic": 5,
+   "type": "fact",
+   "title": "Por qué vemos la luz que vemos",
+   "img": "5.10.jpg",
+   "w": 731,
+   "h": 167,
+   "imgTitle": "Continuous Spectrum",
+   "credit": "",
+   "fig": "5.10",
+   "sec": "5.4 Spectroscopy in Astronomy",
+   "text": "La luz visible es la banda de ondas que los ojos humanos pueden captar. También es la banda que llega con más facilidad a la superficie de la Tierra. Eso no es una coincidencia. Los ojos humanos evolucionaron para ver los tipos de ondas que llegan mejor desde el Sol."
+  },
+  {
+   "id": "the-thermometer-beyond-the-red",
+   "topic": 5,
+   "type": "fact",
+   "title": "El termómetro más allá del rojo",
+   "img": "25.2.jpg",
+   "w": 325,
+   "h": 469,
+   "imgTitle": "William Herschel (1738–1822) and Caroline Herschel (1750–1848)",
+   "credit": "credit: modification of work by the Wellcome Library",
+   "fig": "25.2",
+   "sec": "25.2 The Architecture of the Galaxy",
+   "text": "En 1800, el astrónomo William Herschel separó la luz del Sol en sus colores e intentó medir la temperatura de cada uno. Por accidente, puso su termómetro justo más allá del color más rojo. ¡Aun así se calentó! Alguna energía invisible del Sol lo estaba calentando. Había descubierto el infrarrojo.",
+   "wow": "Fue la primera pista de que existen tipos de luz invisibles."
+  },
+  {
+   "id": "infrared-heat-you-can-feel",
+   "topic": 5,
+   "type": "fact",
+   "title": "Infrarrojo: calor que puedes sentir",
+   "img": "6.23.jpg",
+   "w": 487,
+   "h": 325,
+   "imgTitle": "Stratospheric Observatory for Infrared Astronomy (SOFIA)",
+   "credit": "credit: NASA",
+   "fig": "6.23",
+   "sec": "6.6 Observations outside Earth's Atmosphere",
+   "text": "Las ondas infrarrojas están entre la luz visible y las ondas de radio. Una lámpara de calor emite sobre todo infrarrojo, y las terminaciones nerviosas de nuestra piel pueden sentirlo. En el aire de la Tierra, el infrarrojo es absorbido por el agua y el dióxido de carbono, que son más abundantes en las partes bajas.",
+   "wow": "Por eso la astronomía infrarroja se hace mejor desde las cimas de montañas altas, desde aviones que vuelan muy alto y desde naves espaciales."
+  },
+  {
+   "id": "microwaves-and-your-tea",
+   "topic": 5,
+   "type": "fact",
+   "title": "Las microondas y tu té",
+   "img": "29.15.jpg",
+   "w": 732,
+   "h": 570,
+   "imgTitle": "Cosmic Microwave Background and Clouds Compared",
+   "credit": "credit: modification of work by NASA",
+   "fig": "29.15",
+   "sec": "29.5 The Cosmic Microwave Background",
+   "text": "El agua absorbe las microondas, y por eso son buenas para calentar la comida. El té está lleno de agua, así que se calienta rápido en un horno de microondas. Una taza de cerámica, que perdió su agua en el horno cuando la fabricaron, se queda fría en comparación.",
+   "wow": "\"Micro\" significa pequeño: las microondas son pequeñas comparadas con las ondas de radio, la siguiente banda del espectro."
+  },
+  {
+   "id": "radio-waves",
+   "topic": 5,
+   "type": "fact",
+   "title": "Ondas de radio",
+   "img": "6.20.jpg",
+   "w": 975,
+   "h": 273,
+   "imgTitle": "Atacama Large Millimeter/Submillimeter Array (ALMA)",
+   "credit": "credit: ESO/S. Guisard",
+   "fig": "6.20",
+   "sec": "6.5 Radio Telescopes",
+   "text": "Todas las ondas electromagnéticas más largas que las microondas se llaman ondas de radio. Las más conocidas tienen longitudes de onda desde más de un metro hasta cientos de metros, y otras ondas de radio pueden medir hasta varios kilómetros.",
+   "wow": "El radar es un tipo de onda de radio. Los agentes de tránsito usan pistolas de radar para saber a qué velocidad van los vehículos."
+  },
+  {
+   "id": "some-radio-waves-bounce",
+   "topic": 5,
+   "type": "fact",
+   "title": "Algunas ondas de radio rebotan",
+   "img": "8.12.jpg",
+   "w": 483,
+   "h": 506,
+   "imgTitle": "Structure of Earth’s Atmosphere",
+   "credit": "",
+   "fig": "8.12",
+   "sec": "8.4 Earth's Atmosphere",
+   "text": "No todas las ondas de radio se comportan igual en el aire de la Tierra. Las ondas de FM y de televisión no son absorbidas y lo atraviesan con facilidad. Las ondas de radio AM son absorbidas o reflejadas por una capa en lo más alto de nuestro aire llamada ionosfera.",
+   "wow": "La ionosfera es una capa de partículas con carga eléctrica."
+  },
+  {
+   "id": "judging-people-by-their-shoes",
+   "topic": 5,
+   "type": "fact",
+   "title": "Juzgar a la gente por sus zapatos",
+   "img": "6.2.jpg",
+   "w": 975,
+   "h": 410,
+   "imgTitle": "Orion Region at Different Wavelengths",
+   "credit": "credit a: modification of work by Howard McCallon/NASA/IRAS; credit b: modification of work by Howard McCallon/NASA/IRAS; credit c: modification of work by Michael F. Corcoran",
+   "fig": "6.2",
+   "sec": "6.2 Telescopes",
+   "text": "La luz que nuestros ojos pueden ver es solo una parte diminuta de las ondas que se producen en el universo. Estudiar algo del espacio usando solo la luz visible es como esconderte debajo de la mesa en una gran cena con invitados y juzgar a todos los invitados solo por sus zapatos.",
+   "wow": "En cada persona hay mucho más de lo que puedes ver desde debajo de la mesa."
+  },
+  {
+   "id": "everything-jiggles",
+   "topic": 5,
+   "type": "fact",
+   "title": "Todo vibra",
+   "img": "30.7.jpg",
+   "w": 487,
+   "h": 387,
+   "imgTitle": "Grand Prismatic Spring in Yellowstone National Park",
+   "credit": "credit: modification of work by Domenico Salvagnin",
+   "fig": "30.7",
+   "sec": "30.3 Astrobiology",
+   "text": "En el nivel más diminuto, todo en la naturaleza está en movimiento. En un sólido, los átomos y las moléculas vibran en su lugar. En un gas, vuelan libremente a gran velocidad y chocan unos con otros. Cuanto más caliente está algo, más rápido se mueven sus átomos y moléculas.",
+   "wow": "La temperatura es una medida de la energía de movimiento promedio de las partículas que forman algo."
+  },
+  {
+   "id": "hotter-means-more-light",
+   "topic": 5,
+   "type": "fact",
+   "title": "Más caliente significa más luz",
+   "img": "5.8.jpg",
+   "w": 896,
+   "h": 526,
+   "imgTitle": "Radiation Laws Illustrated",
+   "credit": "",
+   "fig": "5.8",
+   "sec": "5.3 The Electromagnetic Spectrum",
+   "text": "Cuando los átomos y las moléculas se mueven, chocan y vibran, sus electrones emiten ondas electromagnéticas. Cuanto más caliente está el objeto, más energía tienen esas ondas en promedio. Un objeto más caliente emite más potencia en todas las longitudes de onda que uno más frío.",
+   "wow": "Por eso las estrellas más calientes emiten más energía en todas las longitudes de onda que las estrellas más frías."
+  },
+  {
+   "id": "the-stove-thermometer",
+   "topic": 5,
+   "type": "fact",
+   "title": "El termómetro de la estufa",
+   "img": "15.2.jpg",
+   "w": 487,
+   "h": 544,
+   "imgTitle": "Earth and the Sun",
+   "credit": "credit: modification of work by SOHO/EIT/ESA",
+   "fig": "15.2",
+   "sec": "15.2 The Structure and Composition of the Sun",
+   "text": "Enciende al mínimo la hornilla de una estufa eléctrica y solo emite calor, que es infrarrojo. No brilla. Súbele la temperatura y empieza a brillar con un rojo apagado. Súbele todavía más, y brilla con un rojo anaranjado más vivo.",
+   "wow": "A temperaturas aún más altas, que las estufas comunes no pueden alcanzar, el metal puede verse de un amarillo brillante o incluso blanco azulado."
+  },
+  {
+   "id": "red-stars-vs-blue-stars",
+   "topic": 5,
+   "type": "vs",
+   "title": "Estrellas rojas vs. estrellas azules",
+   "img": "5.8.jpg",
+   "w": 896,
+   "h": 526,
+   "imgTitle": "Radiation Laws Illustrated",
+   "credit": "",
+   "fig": "5.8",
+   "sec": "5.3 The Electromagnetic Spectrum",
+   "sides": [
+    {
+     "name": "🔴 Estrella roja",
+     "text": "El rojo es una longitud de onda más larga de la luz. Una estrella que se ve roja es una estrella más fría."
+    },
+    {
+     "name": "🔵 Estrella azul",
+     "text": "El azul es una longitud de onda más corta de la luz. Una estrella que se ve azul es una estrella más caliente."
+    }
+   ],
+   "sum": "En el arte, al rojo se le suele llamar un color \"cálido\" y al azul uno \"frío\", y las llaves del agua suelen usar rojo para lo caliente y azul para lo frío. En la naturaleza es al revés."
+  },
+  {
+   "id": "how-hot-is-the-sun-s-surface",
+   "topic": 5,
+   "type": "fact",
+   "title": "¿Qué tan caliente es la superficie del Sol?",
+   "img": "15.7.jpg",
+   "w": 975,
+   "h": 394,
+   "imgTitle": "The Sun’s Atmosphere",
+   "credit": "credit: modification of work by NASA",
+   "fig": "15.7",
+   "sec": "15.2 The Structure and Composition of the Sun",
+   "text": "La temperatura promedio en la superficie del Sol es de 5800 K. La K significa kelvin, una escala de temperatura. En esta escala, el agua se congela a 273 K y hierve a 373 K.",
+   "wow": "A 0 K, todo el movimiento de las moléculas se detiene."
+  },
+  {
+   "id": "twice-as-hot-16-times-as-bright",
+   "topic": 5,
+   "type": "fact",
+   "title": "El doble de caliente, 16 veces más brillante",
+   "img": "5.8.jpg",
+   "w": 896,
+   "h": 526,
+   "imgTitle": "Radiation Laws Illustrated",
+   "credit": "",
+   "fig": "5.8",
+   "sec": "5.3 The Electromagnetic Spectrum",
+   "text": "Subir la temperatura de una estrella tiene un efecto enorme en la potencia que emite. Si el Sol fuera el doble de caliente, emitiría 16 veces más potencia que ahora.",
+   "wow": "Triplicar la temperatura aumentaría la potencia 81 veces."
+  },
+  {
+   "id": "bounce-and-bend",
+   "topic": 5,
+   "type": "fact",
+   "title": "Rebotar y desviarse",
+   "img": "6.7.jpg",
+   "w": 487,
+   "h": 305,
+   "imgTitle": "Large Telescope Mirror",
+   "credit": "credit: ESO/G. Huedepohl",
+   "fig": "6.7",
+   "sec": "6.3 Telescopes Today",
+   "text": "La luz puede reflejarse: rebota en una superficie, como un espejo. La luz también puede refractarse: se desvía cuando pasa de un material transparente a otro, por ejemplo del aire a una lente de vidrio. Estos dos comportamientos hacen posibles todos los instrumentos ópticos, desde los anteojos hasta los telescopios gigantes.",
+   "wow": "Los aparatos pequeños, como los anteojos y los binoculares, por lo general usan lentes. Los telescopios grandes dependen casi por completo de espejos."
+  },
+  {
+   "id": "newton-and-the-prism",
+   "topic": 5,
+   "type": "fact",
+   "title": "Newton y el prisma",
+   "img": "5.9.jpg",
+   "w": 487,
+   "h": 283,
+   "imgTitle": "Action of a Prism",
+   "credit": "",
+   "fig": "5.9",
+   "sec": "5.4 Spectroscopy in Astronomy",
+   "text": "En 1672, Isaac Newton describió un experimento en el primer artículo que envió a la Royal Society. Dejó pasar la luz del Sol por un agujero pequeño y luego por un prisma. Descubrió que la luz del Sol, que nos parece blanca, es en realidad una mezcla de todos los colores del arcoíris."
+  },
+  {
+   "id": "why-a-prism-makes-colors",
+   "topic": 5,
+   "type": "fact",
+   "title": "Por qué un prisma crea colores",
+   "img": "5.9.jpg",
+   "w": 487,
+   "h": 283,
+   "imgTitle": "Action of a Prism",
+   "credit": "",
+   "fig": "5.9",
+   "sec": "5.4 Spectroscopy in Astronomy",
+   "text": "Cuando la luz entra en un prisma, su camino se desvía. Pero no todos los colores se desvían lo mismo. La luz violeta se desvía más que la roja. Así, cada color sigue un camino un poco distinto a través del vidrio, y salen ordenados uno al lado del otro.",
+   "wow": "Esta separación de la luz en sus colores se llama dispersión."
+  },
+  {
+   "id": "dark-lines-in-the-rainbow",
+   "topic": 5,
+   "type": "fact",
+   "title": "Líneas oscuras en el arcoíris",
+   "img": "5.11.jpg",
+   "w": 487,
+   "h": 325,
+   "imgTitle": "Visible Spectrum of the Sun",
+   "credit": "credit: modification of work by Nigel Sharp, NOAO/National Solar Observatory at Kitt Peak/AURA, and the National Science Foundation",
+   "fig": "5.11",
+   "sec": "5.4 Spectroscopy in Astronomy",
+   "text": "En 1802, William Wollaston construyó un instrumento mejor para separar la luz del Sol. Vio que faltaban algunos colores, lo que dejaba bandas oscuras en el espectro del Sol. Pensó, equivocadamente, que eran fronteras naturales entre los colores.",
+   "wow": "En 1815, el físico alemán Joseph Fraunhofer miró con más cuidado y encontró unas 600 líneas oscuras. Eso descartó la idea de las fronteras."
+  },
+  {
+   "id": "gases-steal-colors",
+   "topic": 5,
+   "type": "fact",
+   "title": "Los gases roban colores",
+   "img": "5.21.jpg",
+   "w": 975,
+   "h": 465,
+   "imgTitle": "Three Kinds of Spectra",
+   "credit": "",
+   "fig": "5.21",
+   "sec": "5.6 Formation of Spectral Lines",
+   "text": "Los investigadores hicieron pasar luz a través de recipientes que contenían un poco de gas poco denso. El gas absorbía solo unos pocos colores exactos y dejaba pasar el resto. Cada elemento absorbía un conjunto distinto de colores y por eso dejaba líneas oscuras distintas.",
+   "wow": "Este descubrimiento fue uno de los avances más importantes en la historia de la astronomía."
+  },
+  {
+   "id": "glowing-gases",
+   "topic": 5,
+   "type": "fact",
+   "title": "Gases que brillan",
+   "img": "5.12.jpg",
+   "w": 900,
+   "h": 531,
+   "imgTitle": "Continuous Spectrum and Line Spectra from Different Elements",
+   "credit": "",
+   "fig": "5.12",
+   "sec": "5.4 Spectroscopy in Astronomy",
+   "text": "Cuando esos mismos gases poco densos se calentaron hasta que brillaron, emitieron luz solo en ciertos colores. El hidrógeno puro dio un patrón de colores. El sodio puro dio uno distinto. Una mezcla de los dos dio ambos.",
+   "wow": "Los colores que un gas emite cuando se calienta son exactamente los mismos colores que absorbe cuando una luz pasa a través de él."
+  },
+  {
+   "id": "three-kinds-of-spectra",
+   "topic": 5,
+   "type": "fact",
+   "title": "Tres tipos de espectros",
+   "img": "5.21.jpg",
+   "w": 975,
+   "h": 465,
+   "imgTitle": "Three Kinds of Spectra",
+   "credit": "",
+   "fig": "5.21",
+   "sec": "5.6 Formation of Spectral Lines",
+   "text": "Una bombilla da un espectro continuo, con todos los colores. Mira esa luz a través de una nube de gas menos densa y verás líneas oscuras donde el gas absorbió ciertos colores. Mira solo una nube de gas que brilla, sin nada brillante detrás, y verás apenas unas pocas líneas brillantes.",
+   "wow": "El patrón de líneas nos dice qué tipos de átomos hay en la nube de gas."
+  },
+  {
+   "id": "a-cooler-layer-around-the-sun",
+   "topic": 5,
+   "type": "fact",
+   "title": "Una capa más fría alrededor del Sol",
+   "img": "5.11.jpg",
+   "w": 487,
+   "h": 325,
+   "imgTitle": "Visible Spectrum of the Sun",
+   "credit": "credit: modification of work by Nigel Sharp, NOAO/National Solar Observatory at Kitt Peak/AURA, and the National Science Foundation",
+   "fig": "5.11",
+   "sec": "5.4 Spectroscopy in Astronomy",
+   "text": "Las líneas oscuras en el espectro del Sol significan que algo entre nosotros y el Sol está absorbiendo esos colores. El espacio entre nosotros y el Sol está bastante vacío. Así que los astrónomos se dieron cuenta de que los átomos que absorben la luz deben estar en una capa delgada de gas más frío alrededor del propio Sol.",
+   "wow": "Esa capa exterior no es tan distinta del resto del Sol, así que nos da una buena pista de qué está hecho todo el Sol."
+  },
+  {
+   "id": "the-element-found-on-the-sun-first",
+   "topic": 5,
+   "type": "fact",
+   "title": "El elemento que se encontró primero en el Sol",
+   "img": "4.23.jpg",
+   "w": 975,
+   "h": 425,
+   "imgTitle": "The Sun’s Corona",
+   "credit": "credit: modification of work by Lutfar Rahman Nirjhar",
+   "fig": "4.23",
+   "sec": "4.8 Eclipses of the Sun and Moon",
+   "text": "En 1860, el físico alemán Gustav Kirchhoff fue la primera persona en identificar un elemento en el Sol usando su espectro. Encontró la huella del gas sodio. Más tarde, el elemento helio se encontró primero en el Sol, a partir de su espectro, y solo después en la Tierra.",
+   "wow": "La palabra \"helio\" viene de helios, el nombre griego del Sol."
+  },
+  {
+   "id": "sampling-the-stars",
+   "topic": 5,
+   "type": "fact",
+   "title": "Tomar muestras de las estrellas",
+   "img": "17.6.jpg",
+   "w": 681,
+   "h": 343,
+   "imgTitle": "Spectra of Stars with Different Spectral Classes",
+   "credit": "",
+   "fig": "17.6",
+   "sec": "17.4 The Spectra of Stars (and Brown Dwarfs)",
+   "text": "Leer espectros es la clave de la astronomía moderna. Solo así podemos \"tomar muestras\" de las estrellas, que están demasiado lejos para visitarlas. Cuando los astrónomos entendieron de qué estaban hechas las estrellas, pudieron empezar a crear teorías sobre qué las hace brillar."
+  },
+  {
+   "id": "red-on-the-outside",
+   "topic": 5,
+   "type": "fact",
+   "title": "Rojo por fuera",
+   "img": "5.13.jpg",
+   "w": 900,
+   "h": 254,
+   "imgTitle": "Rainbow Refraction",
+   "credit": "",
+   "fig": "5.13",
+   "sec": "5.4 Spectroscopy in Astronomy",
+   "text": "La luz del Sol se desvía cuando entra en una gota de lluvia, y la luz azul y la violeta se desvían más que la roja. Parte de la luz rebota en el fondo de la gota y sale por el frente, separada en colores. De las gotas que están altas en el cielo, a tu ojo le llega la luz roja. De las gotas que están más abajo, le llega la luz violeta.",
+   "wow": "Por eso un arcoíris sencillo siempre tiene el rojo por fuera y el violeta por dentro."
+  },
+  {
+   "id": "the-first-piece-of-the-atom",
+   "topic": 5,
+   "type": "fact",
+   "title": "La primera pieza del átomo",
+   "img": "5.15.jpg",
+   "w": 276,
+   "h": 231,
+   "imgTitle": "Hydrogen Atom",
+   "credit": "",
+   "fig": "5.15",
+   "sec": "5.5 The Structure of the Atom",
+   "text": "La idea de que la materia está hecha de partículas diminutas llamadas átomos tiene al menos 25 siglos. La gente pensaba que los átomos eran duros y que no se podían dividir. Luego, en 1897, el físico británico J. J. Thomson descubrió una partícula más pequeña dentro del átomo: el electrón.",
+   "wow": "Un flujo de electrones forma la corriente eléctrica, ya sea en un rayo o en el cable que llega a tu lámpara."
+  },
+  {
+   "id": "quite-the-most-incredible-event",
+   "topic": 5,
+   "type": "fact",
+   "title": "\"El suceso más increíble de todos\"",
+   "img": "5.14.jpg",
+   "w": 974,
+   "h": 349,
+   "imgTitle": "Rutherford’s Experiment",
+   "credit": "",
+   "fig": "5.14",
+   "sec": "5.5 The Structure of the Atom",
+   "text": "En 1911, Ernest Rutherford disparó partículas diminutas contra una lámina de oro de solo unos 400 átomos de grosor. La mayoría la atravesó en línea recta. ¡Pero más o menos 1 de cada 8000 rebotó hacia atrás! Rutherford escribió que era casi tan increíble como si dispararas un proyectil de 15 pulgadas contra un trozo de papel de seda y regresara y te golpeara.",
+   "wow": "La explicación: casi toda la masa de un átomo está concentrada en un centro diminuto, el núcleo."
+  },
+  {
+   "id": "the-simplest-atom",
+   "topic": 5,
+   "type": "fact",
+   "title": "El átomo más simple",
+   "img": "5.15.jpg",
+   "w": 276,
+   "h": 231,
+   "imgTitle": "Hydrogen Atom",
+   "credit": "",
+   "fig": "5.15",
+   "sec": "5.5 The Structure of the Atom",
+   "text": "El hidrógeno es el átomo más simple posible, y el más común en el Sol y las estrellas. El hidrógeno común tiene un solo protón en su centro, con un solo electrón que se mueve a su alrededor.",
+   "wow": "Un electrón tiene casi 2000 veces menos masa que un protón, pero su carga eléctrica es exactamente igual de fuerte, y opuesta."
+  },
+  {
+   "id": "helium",
+   "topic": 5,
+   "type": "fact",
+   "title": "Helio",
+   "img": "5.16.jpg",
+   "w": 324,
+   "h": 231,
+   "imgTitle": "Helium Atom",
+   "credit": "",
+   "fig": "5.16",
+   "sec": "5.5 The Structure of the Atom",
+   "text": "El helio es el segundo elemento más común en el Sol. Tiene dos protones en su núcleo, mientras que el hidrógeno tiene uno. El núcleo del tipo más común de helio también tiene dos neutrones. Los neutrones tienen más o menos la misma masa que los protones, pero no tienen carga eléctrica. Dos electrones se mueven alrededor del núcleo."
+  },
+  {
+   "id": "atom-siblings",
+   "topic": 5,
+   "type": "fact",
+   "title": "Átomos hermanos",
+   "img": "5.17.jpg",
+   "w": 713,
+   "h": 242,
+   "imgTitle": "Isotopes of Hydrogen",
+   "credit": "",
+   "fig": "5.17",
+   "sec": "5.5 The Structure of the Atom",
+   "text": "Los átomos de un mismo elemento no tienen todos el mismo número de neutrones. La mayoría de los átomos de hidrógeno no tienen ningún neutrón. Algunos tienen uno, y otros tienen dos. Estos tipos distintos se llaman isótopos.",
+   "wow": "Puedes pensar en los isótopos como hermanos de la misma \"familia\" de un elemento: muy parecidos, pero cada uno un poco distinto."
+  },
+  {
+   "id": "bohr-s-daring-idea",
+   "topic": 5,
+   "type": "fact",
+   "title": "La idea atrevida de Bohr",
+   "img": "5.18.jpg",
+   "w": 974,
+   "h": 466,
+   "imgTitle": "Niels Bohr (1885–1962) and Max Planck (1858–1947)",
+   "credit": "",
+   "fig": "5.18",
+   "sec": "5.5 The Structure of the Atom",
+   "text": "Un electrón que da vueltas alrededor de un núcleo debería perder energía y caer en espiral hacia él. Entonces, ¿por qué los átomos no se derrumban? El físico danés Niels Bohr propuso que el electrón solo puede tener órbitas de ciertos tamaños. Mientras se quede en una de esas órbitas permitidas, no emite energía.",
+   "wow": "Un historiador de la ciencia dijo que esta era una de las ideas más audaces que se han presentado en la física."
+  },
+  {
+   "id": "only-certain-speeds-allowed",
+   "topic": 5,
+   "type": "fact",
+   "title": "Solo se permiten ciertas velocidades",
+   "img": "5.19.jpg",
+   "w": 700,
+   "h": 402,
+   "imgTitle": "Bohr Model for Hydrogen",
+   "credit": "",
+   "fig": "5.19",
+   "sec": "5.6 Formation of Spectral Lines",
+   "text": "Imagina que la naturaleza te dejara caminar a dos pasos por minuto, cinco pasos por minuto o 12 pasos por minuto, pero a ninguna velocidad intermedia. ¡Eso sería rarísimo! Por suerte, no hay ninguna regla así para las personas. Pero dentro del átomo, un experimento tras otro ha confirmado que la extraña idea de Bohr es correcta."
+  },
+  {
+   "id": "the-atom-apartment-tower",
+   "topic": 5,
+   "type": "fact",
+   "title": "El átomo como torre de apartamentos",
+   "img": "5.20.jpg",
+   "w": 975,
+   "h": 442,
+   "imgTitle": "Energy-Level Diagrams for Hydrogen",
+   "credit": "",
+   "fig": "5.20",
+   "sec": "5.6 Formation of Spectral Lines",
+   "text": "Imagina una torre de apartamentos muy alta donde el alquiler sube con cada piso. Puedes vivir en el piso 2 o en el piso 20, pero nadie puede vivir en el piso 5.37. En un átomo, las órbitas permitidas de un electrón son como los pisos. Cada una tiene su propia energía, y no hay nada en medio.",
+   "wow": "El lugar más \"barato\" para un electrón es el nivel más bajo. Subir cuesta energía."
+  },
+  {
+   "id": "jumping-electrons",
+   "topic": 5,
+   "type": "fact",
+   "title": "Electrones que saltan",
+   "img": "5.19.jpg",
+   "w": 700,
+   "h": 402,
+   "imgTitle": "Bohr Model for Hydrogen",
+   "credit": "",
+   "fig": "5.19",
+   "sec": "5.6 Formation of Spectral Lines",
+   "text": "Cuando un electrón salta a un nivel más alto, absorbe un fotón que tiene justo la energía necesaria. Cuando baja a un nivel más bajo, emite un fotón que lleva exactamente la energía que ya no necesita. Cada salto tiene su propia cantidad fija de energía.",
+   "wow": "Por eso los átomos absorben y emiten luz solo en ciertos colores exactos."
+  },
+  {
+   "id": "max-planck",
+   "topic": 5,
+   "type": "fact",
+   "title": "Max Planck",
+   "img": "5.18.jpg",
+   "w": 974,
+   "h": 466,
+   "imgTitle": "Niels Bohr (1885–1962) and Max Planck (1858–1947)",
+   "credit": "",
+   "fig": "5.18",
+   "sec": "5.5 The Structure of the Atom",
+   "text": "La energía de un fotón depende de la frecuencia de su onda. El número que une las dos cosas se llama constante de Planck. Lleva el nombre de Max Planck, el físico alemán que fue uno de los fundadores de la teoría cuántica.",
+   "wow": "Los fotones con más energía corresponden a ondas con una frecuencia más alta y una longitud de onda más corta."
+  },
+  {
+   "id": "each-atom-has-its-own-ladder",
+   "topic": 5,
+   "type": "fact",
+   "title": "Cada átomo tiene su propia escalera",
+   "img": "5.20.jpg",
+   "w": 975,
+   "h": 442,
+   "imgTitle": "Energy-Level Diagrams for Hydrogen",
+   "credit": "",
+   "fig": "5.20",
+   "sec": "5.6 Formation of Spectral Lines",
+   "text": "Cada tipo de átomo tiene su propio patrón de órbitas de electrones, y no hay dos conjuntos exactamente iguales. Por eso cada tipo de átomo produce su propio conjunto de líneas en un espectro. Los científicos aprenden las líneas de cada elemento en laboratorios de la Tierra, y luego las buscan en la luz que llega del espacio.",
+   "wow": "Así sabemos de qué están hechas incluso galaxias muy lejanas, galaxias cuya luz salió hacia nosotros mucho antes de que se formara la Tierra."
+  },
+  {
+   "id": "excited-atoms",
+   "topic": 5,
+   "type": "fact",
+   "title": "Átomos excitados",
+   "img": "5.19.jpg",
+   "w": 700,
+   "h": 402,
+   "imgTitle": "Bohr Model for Hydrogen",
+   "credit": "",
+   "fig": "5.19",
+   "sec": "5.6 Formation of Spectral Lines",
+   "text": "Normalmente un átomo tiene la energía más baja que puede tener. A esto se le llama su estado fundamental. Cuando absorbe energía, queda \"excitado\". No se queda así mucho tiempo. Después de un tiempo muy corto, normalmente más o menos una cienmillonésima de segundo, vuelve a bajar y emite luz."
+  },
+  {
+   "id": "why-the-dark-lines-stay-dark",
+   "topic": 5,
+   "type": "fact",
+   "title": "Por qué las líneas oscuras siguen oscuras",
+   "img": "5.21.jpg",
+   "w": 975,
+   "h": 465,
+   "imgTitle": "Three Kinds of Spectra",
+   "credit": "",
+   "fig": "5.21",
+   "sec": "5.6 Formation of Spectral Lines",
+   "text": "Los átomos que absorben luz la vuelven a emitir casi de inmediato. Entonces, ¿por qué las líneas oscuras no se vuelven a llenar? Porque los átomos envían la luz otra vez en todas las direcciones. Solo una pequeña parte va en la misma dirección que el rayo original, hacia ti."
+  },
+  {
+   "id": "a-thermometer-made-of-lines",
+   "topic": 5,
+   "type": "fact",
+   "title": "Un termómetro hecho de líneas",
+   "img": "17.5.jpg",
+   "w": 700,
+   "h": 516,
+   "imgTitle": "Absorption Lines in Stars of Different Temperatures",
+   "credit": "",
+   "fig": "17.5",
+   "sec": "17.4 The Spectra of Stars (and Brown Dwarfs)",
+   "text": "En un gas más caliente, los átomos se mueven más rápido y chocan con más fuerza. Cuanto más caliente está el gas, más probable es que sus electrones estén en las órbitas exteriores, de alta energía. Así, el nivel desde donde los electrones empiezan sus saltos hacia arriba muestra qué tan caliente está el gas.",
+   "wow": "De esta manera, las líneas oscuras de un espectro les dicen a los astrónomos la temperatura del lugar de donde vienen las líneas."
+  },
+  {
+   "id": "atoms-that-lose-electrons",
+   "topic": 5,
+   "type": "fact",
+   "title": "Átomos que pierden electrones",
+   "img": "1.4.jpg",
+   "w": 487,
+   "h": 487,
+   "imgTitle": "Orion Nebula",
+   "credit": "credit: NASA, ESA, M. Robberto (Space Telescope Science Institute/ESA) and the Hubble Space Telescope Orion Treasury Project Team",
+   "fig": "1.4",
+   "sec": "1.5 Numbers in Astronomy",
+   "text": "Si un átomo absorbe suficiente energía, un electrón puede ser arrancado por completo. Esto se llama ionización, y el átomo que queda se llama ion. Un átomo de hidrógeno solo tiene un electrón que perder. Un átomo de helio puede perder dos, y un átomo de oxígeno hasta ocho.",
+   "wow": "Vemos que esto pasa mucho en lugares donde hace poco se formaron estrellas jóvenes y calientes."
+  },
+  {
+   "id": "catching-an-electron-again",
+   "topic": 5,
+   "type": "fact",
+   "title": "Atrapar un electrón otra vez",
+   "img": "5.16.jpg",
+   "w": 324,
+   "h": 231,
+   "imgTitle": "Helium Atom",
+   "credit": "",
+   "fig": "5.16",
+   "sec": "5.5 The Structure of the Atom",
+   "text": "Un átomo que perdió un electrón queda con carga positiva. Atrae con fuerza a cualquier electrón libre que esté cerca. Con el tiempo atrapa uno y vuelve a ser neutro. Cuando eso pasa, el átomo emite uno o más fotones."
+  },
+  {
+   "id": "musicians-on-a-train",
+   "topic": 5,
+   "type": "fact",
+   "title": "Músicos en un tren",
+   "img": "5.22.jpg",
+   "w": 900,
+   "h": 528,
+   "imgTitle": "Doppler Effect",
+   "credit": "",
+   "fig": "5.22",
+   "sec": "5.7 The Doppler Effect",
+   "text": "En 1842, Christian Doppler midió cómo el movimiento cambia las ondas. Contrató a un grupo de músicos para que tocaran en un vagón de tren abierto mientras avanzaba por la vía. Después aplicó lo que aprendió a todas las ondas, incluida la luz.",
+   "wow": "Cuando algo que emite luz viene hacia ti, sus ondas se aprietan y quedan más juntas. Cuando se aleja, quedan más separadas."
+  },
+  {
+   "id": "blueshift-vs-redshift",
+   "topic": 5,
+   "type": "vs",
+   "title": "Corrimiento al azul vs. corrimiento al rojo",
+   "img": "17.10.jpg",
+   "w": 728,
+   "h": 460,
+   "imgTitle": "Doppler-Shifted Stars",
+   "credit": "",
+   "fig": "17.10",
+   "sec": "17.5 Using Spectra to Measure Stellar Radius, Composition,",
+   "sides": [
+    {
+     "name": "🔵 Corrimiento al azul",
+     "text": "La fuente de luz se mueve hacia ti. Sus ondas se vuelven un poco más cortas, así que sus colores se corren hacia el extremo azul del espectro."
+    },
+    {
+     "name": "🔴 Corrimiento al rojo",
+     "text": "La fuente se aleja de ti. Sus ondas se vuelven más largas, así que sus colores se corren hacia el extremo rojo."
+    }
+   ],
+   "sum": "Cuanto más rápido es el movimiento hacia nosotros o alejándose de nosotros, más grande es el corrimiento. Los astrónomos usan las mismas dos expresiones para las ondas de radio y los rayos X."
+  },
+  {
+   "id": "sideways-does-not-count",
+   "topic": 5,
+   "type": "fact",
+   "title": "El movimiento de lado no cuenta",
+   "img": "5.22.jpg",
+   "w": 900,
+   "h": 528,
+   "imgTitle": "Doppler Effect",
+   "credit": "",
+   "fig": "5.22",
+   "sec": "5.7 The Doppler Effect",
+   "text": "El efecto Doppler solo ocurre cuando algo se mueve hacia ti o se aleja de ti. Un movimiento así se llama velocidad radial. El movimiento de lado no cambia las ondas.",
+   "wow": "En el diagrama del libro, el observador que está a un lado no ve ningún cambio en las ondas."
+  },
+  {
+   "id": "stars-do-not-turn-blue",
+   "topic": 5,
+   "type": "fact",
+   "title": "Las estrellas no se vuelven azules",
+   "img": "17.10.jpg",
+   "w": 728,
+   "h": 460,
+   "imgTitle": "Doppler-Shifted Stars",
+   "credit": "",
+   "fig": "17.10",
+   "sec": "17.5 Using Spectra to Measure Stellar Radius, Composition,",
+   "text": "A menos que una estrella se mueva a decenas de miles de kilómetros por segundo, no se ve claramente más azul ni más roja de lo normal. Pero las líneas oscuras de su espectro se pueden medir con exactitud. Su corrimiento es bastante fácil de detectar."
+  },
+  {
+   "id": "the-pattern-survives",
+   "topic": 5,
+   "type": "fact",
+   "title": "El patrón sobrevive",
+   "img": "18.6.jpg",
+   "w": 975,
+   "h": 616,
+   "imgTitle": "Motions of Two Stars Orbiting Each Other and What the Spectrum Shows",
+   "credit": "",
+   "fig": "18.6",
+   "sec": "18.3 Measuring Stellar Masses",
+   "text": "La mayoría de los objetos del universo se mueven con respecto al Sol, así que sus líneas están corridas. ¿Eso arruina el código de colores? No. Los astrónomos casi nunca identifican un elemento por una sola línea. Usan todo su patrón de líneas. El movimiento corre todo el patrón un poco hacia el rojo o hacia el azul, pero el patrón sigue siendo fácil de reconocer.",
+   "wow": "Y hay algo extra: el tamaño del corrimiento nos dice qué tan rápido se mueve el objeto hacia nosotros o alejándose de nosotros."
+  },
+  {
+   "id": "the-light-decoders",
+   "topic": 5,
+   "type": "fact",
+   "title": "Los descifradores de la luz",
+   "img": "6.16.jpg",
+   "w": 976,
+   "h": 397,
+   "imgTitle": "Prism Spectrometer",
+   "credit": "",
+   "fig": "6.16",
+   "sec": "6.4 Visible-Light Detectors and Instruments",
+   "text": "Los astrónomos pasan gran parte de su formación aprendiendo a descifrar la luz. Un \"descifrador\" hábil puede averiguar la temperatura de una estrella, qué elementos hay en ella e incluso su velocidad hacia nosotros o alejándose de nosotros.",
+   "wow": "Es una cantidad impresionante de información sobre estrellas que están a años luz de distancia."
+  },
+  {
+   "id": "one-sky-many-views",
+   "topic": 6,
    "type": "fact",
    "title": "Un cielo, muchas vistas",
    "img": "6.2.jpg",
@@ -4662,7 +5809,7 @@
   },
   {
    "id": "bigger-mirror-fainter-stars",
-   "topic": 5,
+   "topic": 6,
    "type": "fact",
    "title": "Espejo más grande, estrellas más tenues",
    "img": "6.9.jpg",
@@ -4676,7 +5823,7 @@
   },
   {
    "id": "why-telescopes-live-on-mountains",
-   "topic": 5,
+   "topic": 6,
    "type": "fact",
    "title": "Por qué los telescopios viven en las montañas",
    "img": "6.12.jpg",
@@ -4690,7 +5837,7 @@
   },
   {
    "id": "taking-the-twinkle-out",
-   "topic": 5,
+   "topic": 6,
    "type": "fact",
    "title": "Quitarles el titileo a las estrellas",
    "img": "6.13.jpg",
@@ -4704,7 +5851,7 @@
   },
   {
    "id": "infrared-eyes",
-   "topic": 5,
+   "topic": 6,
    "type": "fact",
    "title": "Ojos infrarrojos",
    "img": "6.15.jpg",
@@ -4718,7 +5865,7 @@
   },
   {
    "id": "dishes-that-work-as-a-team",
-   "topic": 5,
+   "topic": 6,
    "type": "fact",
    "title": "Antenas que trabajan en equipo",
    "img": "6.20.jpg",
@@ -4732,7 +5879,7 @@
   },
   {
    "id": "hubble-a-telescope-in-space",
-   "topic": 5,
+   "topic": 6,
    "type": "fact",
    "title": "Hubble: un telescopio en el espacio",
    "img": "6.1.jpg",
@@ -4746,7 +5893,7 @@
   },
   {
    "id": "10-000-galaxies-in-a-speck-of-sky",
-   "topic": 5,
+   "topic": 6,
    "type": "fact",
    "title": "10,000 galaxias en un puntito de cielo",
    "img": "6.25.jpg",
@@ -4761,7 +5908,7 @@
   },
   {
    "id": "the-golden-mirror",
-   "topic": 5,
+   "topic": 6,
    "type": "fact",
    "title": "El espejo dorado",
    "img": "6.27.jpg",
@@ -4775,7 +5922,7 @@
   },
   {
    "id": "refractor-vs-reflector",
-   "topic": 5,
+   "topic": 6,
    "type": "vs",
    "title": "Refractor vs. reflector",
    "img": "6.5.jpg",
@@ -4799,7 +5946,7 @@
   },
   {
    "id": "a-flat-family",
-   "topic": 6,
+   "topic": 7,
    "type": "fact",
    "title": "Una familia plana",
    "img": "7.3.jpg",
@@ -4813,7 +5960,7 @@
   },
   {
    "id": "how-the-solar-system-was-born",
-   "topic": 6,
+   "topic": 7,
    "type": "fact",
    "title": "Cómo nació el sistema solar",
    "img": "7.17.jpg",
@@ -4827,7 +5974,7 @@
   },
   {
    "id": "counting-craters",
-   "topic": 6,
+   "topic": 7,
    "type": "fact",
    "title": "Contar cráteres",
    "img": "7.15.jpg",
@@ -4841,7 +5988,7 @@
   },
   {
    "id": "rock-clocks",
-   "topic": 6,
+   "topic": 7,
    "type": "fact",
    "title": "Relojes de roca",
    "img": "7.16.jpg",
@@ -4855,7 +6002,7 @@
   },
   {
    "id": "footsteps-on-another-world",
-   "topic": 6,
+   "topic": 7,
    "type": "fact",
    "title": "Pisadas en otro mundo",
    "img": "7.2.jpg",
@@ -4869,7 +6016,7 @@
   },
   {
    "id": "a-selfie-from-mars",
-   "topic": 6,
+   "topic": 7,
    "type": "fact",
    "title": "Una selfi desde Marte",
    "img": "7.1.jpg",
@@ -4883,7 +6030,7 @@
   },
   {
    "id": "a-comet-crashes-into-jupiter",
-   "topic": 6,
+   "topic": 7,
    "type": "fact",
    "title": "Un cometa choca contra Júpiter",
    "img": "7.14.jpg",
@@ -4897,7 +6044,7 @@
   },
   {
    "id": "what-is-a-dwarf-planet",
-   "topic": 6,
+   "topic": 7,
    "type": "fact",
    "title": "¿Qué es un planeta enano?",
    "img": "7.6.jpg",
@@ -4911,7 +6058,7 @@
   },
   {
    "id": "rocky-planets-vs-giant-planets",
-   "topic": 6,
+   "topic": 7,
    "type": "vs",
    "title": "Planetas rocosos vs. planetas gigantes",
    "img": "7.5.jpg",
@@ -4935,7 +6082,7 @@
   },
   {
    "id": "the-blue-marble",
-   "topic": 7,
+   "topic": 8,
    "type": "fact",
    "title": "La canica azul",
    "img": "8.2.jpg",
@@ -4949,7 +6096,7 @@
   },
   {
    "id": "inside-earth",
-   "topic": 7,
+   "topic": 8,
    "type": "fact",
    "title": "La Tierra por dentro",
    "img": "8.3.jpg",
@@ -4963,7 +6110,7 @@
   },
   {
    "id": "earth-s-invisible-shield",
-   "topic": 7,
+   "topic": 8,
    "type": "fact",
    "title": "El escudo invisible de la Tierra",
    "img": "8.5.jpg",
@@ -4977,7 +6124,7 @@
   },
   {
    "id": "the-ground-is-moving",
-   "topic": 7,
+   "topic": 8,
    "type": "fact",
    "title": "El suelo se mueve",
    "img": "8.7.jpg",
@@ -4991,7 +6138,7 @@
   },
   {
    "id": "an-ocean-of-air",
-   "topic": 7,
+   "topic": 8,
    "type": "fact",
    "title": "Un océano de aire",
    "img": "8.12.jpg",
@@ -5005,7 +6152,7 @@
   },
   {
    "id": "earth-s-blanket",
-   "topic": 7,
+   "topic": 8,
    "type": "fact",
    "title": "La cobija de la Tierra",
    "img": "8.17.jpg",
@@ -5019,7 +6166,7 @@
   },
   {
    "id": "meteor-crater",
-   "topic": 7,
+   "topic": 8,
    "type": "fact",
    "title": "El Cráter del Meteorito",
    "img": "8.21.jpg",
@@ -5033,7 +6180,7 @@
   },
   {
    "id": "the-day-the-dinosaurs-died",
-   "topic": 7,
+   "topic": 8,
    "type": "fact",
    "title": "El día que murieron los dinosaurios",
    "img": "8.22.jpg",
@@ -5047,7 +6194,7 @@
   },
   {
    "id": "the-tunguska-blast",
-   "topic": 7,
+   "topic": 8,
    "type": "fact",
    "title": "La explosión de Tunguska",
    "img": "8.20.jpg",
@@ -5061,7 +6208,7 @@
   },
   {
    "id": "footprints-that-last",
-   "topic": 7,
+   "topic": 8,
    "type": "fact",
    "title": "Huellas que duran",
    "img": "9.1.jpg",
@@ -5075,7 +6222,7 @@
   },
   {
    "id": "the-two-faces-of-the-moon",
-   "topic": 7,
+   "topic": 8,
    "type": "fact",
    "title": "Las dos caras de la Luna",
    "img": "9.2.jpg",
@@ -5089,7 +6236,7 @@
   },
   {
    "id": "how-to-make-a-crater",
-   "topic": 7,
+   "topic": 8,
    "type": "fact",
    "title": "Cómo se hace un cráter",
    "img": "9.14.jpg",
@@ -5104,7 +6251,7 @@
   },
   {
    "id": "where-did-the-moon-come-from",
-   "topic": 7,
+   "topic": 8,
    "type": "fact",
    "title": "¿De dónde salió la Luna?",
    "img": "7.15.jpg",
@@ -5118,7 +6265,7 @@
   },
   {
    "id": "the-moon-is-darker-than-you-think",
-   "topic": 7,
+   "topic": 8,
    "type": "fact",
    "title": "La Luna es más oscura de lo que crees",
    "img": "9.17.jpg",
@@ -5132,7 +6279,7 @@
   },
   {
    "id": "speedy-mercury",
-   "topic": 7,
+   "topic": 8,
    "type": "fact",
    "title": "El veloz Mercurio",
    "img": "9.22.jpg",
@@ -5147,7 +6294,7 @@
   },
   {
    "id": "mercury-s-giant-metal-heart",
-   "topic": 7,
+   "topic": 8,
    "type": "fact",
    "title": "El gigantesco corazón de metal de Mercurio",
    "img": "9.20.jpg",
@@ -5161,7 +6308,7 @@
   },
   {
    "id": "venus-the-cloud-wrapped-planet",
-   "topic": 8,
+   "topic": 9,
    "type": "fact",
    "title": "Venus: el planeta envuelto en nubes",
    "img": "10.2.jpg",
@@ -5175,7 +6322,7 @@
   },
   {
    "id": "hotter-than-an-oven",
-   "topic": 8,
+   "topic": 9,
    "type": "fact",
    "title": "Más caliente que un horno",
    "img": "10.11.jpg",
@@ -5189,7 +6336,7 @@
   },
   {
    "id": "seeing-through-the-clouds",
-   "topic": 8,
+   "topic": 9,
    "type": "fact",
    "title": "Ver a través de las nubes",
    "img": "10.6.jpg",
@@ -5203,7 +6350,7 @@
   },
   {
    "id": "a-backward-planet",
-   "topic": 8,
+   "topic": 9,
    "type": "fact",
    "title": "Un planeta al revés",
    "img": "10.6.jpg",
@@ -5218,7 +6365,7 @@
   },
   {
    "id": "why-is-mars-red",
-   "topic": 8,
+   "topic": 9,
    "type": "fact",
    "title": "¿Por qué Marte es rojo?",
    "img": "10.13.jpg",
@@ -5232,7 +6379,7 @@
   },
   {
    "id": "the-biggest-volcano",
-   "topic": 8,
+   "topic": 9,
    "type": "fact",
    "title": "El volcán más grande",
    "img": "10.18.jpg",
@@ -5246,7 +6393,7 @@
   },
   {
    "id": "a-canyon-as-wide-as-a-continent",
-   "topic": 8,
+   "topic": 9,
    "type": "fact",
    "title": "Un cañón tan ancho como un continente",
    "img": "10.19.jpg",
@@ -5260,7 +6407,7 @@
   },
   {
    "id": "rivers-that-dried-up",
-   "topic": 8,
+   "topic": 9,
    "type": "fact",
    "title": "Ríos que se secaron",
    "img": "10.27.jpg",
@@ -5274,7 +6421,7 @@
   },
   {
    "id": "ice-caps-on-mars",
-   "topic": 8,
+   "topic": 9,
    "type": "fact",
    "title": "Casquetes de hielo en Marte",
    "img": "10.25.jpg",
@@ -5288,7 +6435,7 @@
   },
   {
    "id": "dust-devils",
-   "topic": 8,
+   "topic": 9,
    "type": "fact",
    "title": "Remolinos de polvo",
    "img": "10.23.jpg",
@@ -5302,7 +6449,7 @@
   },
   {
    "id": "the-face-on-mars",
-   "topic": 8,
+   "topic": 9,
    "type": "fact",
    "title": "La \"cara\" de Marte",
    "img": "10.31.jpg",
@@ -5316,7 +6463,7 @@
   },
   {
    "id": "canals-that-never-were",
-   "topic": 8,
+   "topic": 9,
    "type": "fact",
    "title": "Los canales que nunca existieron",
    "img": "10.4.jpg",
@@ -5330,7 +6477,7 @@
   },
   {
    "id": "flying-on-another-world",
-   "topic": 8,
+   "topic": 9,
    "type": "fact",
    "title": "Volar en otro mundo",
    "img": "10.32.jpg",
@@ -5344,7 +6491,7 @@
   },
   {
    "id": "free-samples-from-mars",
-   "topic": 8,
+   "topic": 9,
    "type": "fact",
    "title": "Muestras gratis de Marte",
    "img": "10.16.jpg",
@@ -5358,7 +6505,7 @@
   },
   {
    "id": "jupiter-king-of-the-planets",
-   "topic": 9,
+   "topic": 10,
    "type": "fact",
    "title": "Júpiter, el rey de los planetas",
    "img": "11.2.jpg",
@@ -5372,7 +6519,7 @@
   },
   {
    "id": "a-storm-bigger-than-earth",
-   "topic": 9,
+   "topic": 10,
    "type": "fact",
    "title": "Una tormenta más grande que la Tierra",
    "img": "11.19.jpg",
@@ -5386,7 +6533,7 @@
   },
   {
    "id": "no-ground-to-stand-on",
-   "topic": 9,
+   "topic": 10,
    "type": "fact",
    "title": "Sin suelo donde pararse",
    "img": "11.7.jpg",
@@ -5400,7 +6547,7 @@
   },
   {
    "id": "diving-into-jupiter",
-   "topic": 9,
+   "topic": 10,
    "type": "fact",
    "title": "Un clavado en Júpiter",
    "img": "11.3.jpg",
@@ -5414,7 +6561,7 @@
   },
   {
    "id": "saturn-could-float",
-   "topic": 9,
+   "topic": 10,
    "type": "fact",
    "title": "Saturno podría flotar",
    "img": "11.11.jpg",
@@ -5428,7 +6575,7 @@
   },
   {
    "id": "saturn-s-six-sided-storm",
-   "topic": 9,
+   "topic": 10,
    "type": "fact",
    "title": "La tormenta de seis lados de Saturno",
    "img": "11.14.jpg",
@@ -5442,7 +6589,7 @@
   },
   {
    "id": "earth-from-saturn",
-   "topic": 9,
+   "topic": 10,
    "type": "fact",
    "title": "La Tierra vista desde Saturno",
    "img": "11.4.jpg",
@@ -5456,7 +6603,7 @@
   },
   {
    "id": "the-sideways-planet",
-   "topic": 9,
+   "topic": 10,
    "type": "fact",
    "title": "El planeta acostado",
    "img": "11.6.jpg",
@@ -5470,7 +6617,7 @@
   },
   {
    "id": "windy-neptune",
-   "topic": 9,
+   "topic": 10,
    "type": "fact",
    "title": "Neptuno, el planeta ventoso",
    "img": "11.15.jpg",
@@ -5484,7 +6631,7 @@
   },
   {
    "id": "jupiter-s-stripes",
-   "topic": 9,
+   "topic": 10,
    "type": "fact",
    "title": "Las franjas de Júpiter",
    "img": "11.10.jpg",
@@ -5498,7 +6645,7 @@
   },
   {
    "id": "gas-giants-vs-ice-giants",
-   "topic": 9,
+   "topic": 10,
    "type": "vs",
    "title": "Gigantes gaseosos vs. gigantes de hielo",
    "img": "11.1.jpg",
@@ -5522,7 +6669,7 @@
   },
   {
    "id": "so-many-moons",
-   "topic": 10,
+   "topic": 11,
    "type": "fact",
    "title": "¡Cuántas lunas!",
    "img": "12.2.jpg",
@@ -5536,7 +6683,7 @@
   },
   {
    "id": "io-the-volcano-moon",
-   "topic": 10,
+   "topic": 11,
    "type": "fact",
    "title": "Ío, la luna de los volcanes",
    "img": "12.8.jpg",
@@ -5550,7 +6697,7 @@
   },
   {
    "id": "europa-s-hidden-ocean",
-   "topic": 10,
+   "topic": 11,
    "type": "fact",
    "title": "El océano escondido de Europa",
    "img": "12.5.jpg",
@@ -5565,7 +6712,7 @@
   },
   {
    "id": "the-biggest-moon",
-   "topic": 10,
+   "topic": 11,
    "type": "fact",
    "title": "La luna más grande",
    "img": "12.4.jpg",
@@ -5579,7 +6726,7 @@
   },
   {
    "id": "titan-s-lakes",
-   "topic": 10,
+   "topic": 11,
    "type": "fact",
    "title": "Los lagos de Titán",
    "img": "12.14.jpg",
@@ -5594,7 +6741,7 @@
   },
   {
    "id": "the-fountains-of-enceladus",
-   "topic": 10,
+   "topic": 11,
    "type": "fact",
    "title": "Las fuentes de Encélado",
    "img": "12.29.jpg",
@@ -5608,7 +6755,7 @@
   },
   {
    "id": "triton-the-backward-moon",
-   "topic": 10,
+   "topic": 11,
    "type": "fact",
    "title": "Tritón, la luna que va al revés",
    "img": "12.16.jpg",
@@ -5622,7 +6769,7 @@
   },
   {
    "id": "what-are-saturn-s-rings",
-   "topic": 10,
+   "topic": 11,
    "type": "fact",
    "title": "¿Qué son los anillos de Saturno?",
    "img": "12.26.jpg",
@@ -5637,7 +6784,7 @@
   },
   {
    "id": "rings-everywhere",
-   "topic": 10,
+   "topic": 11,
    "type": "fact",
    "title": "Anillos por todas partes",
    "img": "12.25.jpg",
@@ -5651,7 +6798,7 @@
   },
   {
    "id": "shepherd-moons",
-   "topic": 10,
+   "topic": 11,
    "type": "fact",
    "title": "Lunas pastoras",
    "img": "12.32.jpg",
@@ -5665,7 +6812,7 @@
   },
   {
    "id": "pluto-up-close",
-   "topic": 10,
+   "topic": 11,
    "type": "fact",
    "title": "Plutón de cerca",
    "img": "12.21.jpg",
@@ -5679,7 +6826,7 @@
   },
   {
    "id": "finding-pluto",
-   "topic": 10,
+   "topic": 11,
    "type": "fact",
    "title": "El hallazgo de Plutón",
    "img": "12.19.jpg",
@@ -5694,7 +6841,7 @@
   },
   {
    "id": "pluto-s-partner",
-   "topic": 10,
+   "topic": 11,
    "type": "fact",
    "title": "El compañero de Plutón",
    "img": "12.24.jpg",
@@ -5708,7 +6855,7 @@
   },
   {
    "id": "the-asteroid-belt",
-   "topic": 11,
+   "topic": 12,
    "type": "fact",
    "title": "El cinturón de asteroides",
    "img": "13.2.jpg",
@@ -5723,7 +6870,7 @@
   },
   {
    "id": "ceres-and-vesta",
-   "topic": 11,
+   "topic": 12,
    "type": "fact",
    "title": "Ceres y Vesta",
    "img": "13.11.jpg",
@@ -5737,7 +6884,7 @@
   },
   {
    "id": "an-asteroid-with-a-moon",
-   "topic": 11,
+   "topic": 12,
    "type": "fact",
    "title": "Un asteroide con luna",
    "img": "13.6.jpg",
@@ -5751,7 +6898,7 @@
   },
   {
    "id": "a-flying-pile-of-rubble",
-   "topic": 11,
+   "topic": 12,
    "type": "fact",
    "title": "Un montón de escombros volador",
    "img": "13.9.jpg",
@@ -5765,7 +6912,7 @@
   },
   {
    "id": "anatomy-of-a-comet",
-   "topic": 11,
+   "topic": 12,
    "type": "fact",
    "title": "Las partes de un cometa",
    "img": "13.18.jpg",
@@ -5780,7 +6927,7 @@
   },
   {
    "id": "which-way-does-the-tail-point",
-   "topic": 11,
+   "topic": 12,
    "type": "fact",
    "title": "¿Hacia dónde apunta la cola?",
    "img": "13.22.jpg",
@@ -5794,7 +6941,7 @@
   },
   {
    "id": "halley-s-comet",
-   "topic": 11,
+   "topic": 12,
    "type": "fact",
    "title": "El cometa Halley",
    "img": "13.16.jpg",
@@ -5809,7 +6956,7 @@
   },
   {
    "id": "landing-on-a-comet",
-   "topic": 11,
+   "topic": 12,
    "type": "fact",
    "title": "Aterrizar en un cometa",
    "img": "13.24.jpg",
@@ -5823,7 +6970,7 @@
   },
   {
    "id": "where-comets-come-from",
-   "topic": 11,
+   "topic": 12,
    "type": "fact",
    "title": "De dónde vienen los cometas",
    "img": "13.27.jpg",
@@ -5837,7 +6984,7 @@
   },
   {
    "id": "could-one-hit-us",
-   "topic": 11,
+   "topic": 12,
    "type": "fact",
    "title": "¿Podría chocar una contra nosotros?",
    "img": "13.13.jpg",
@@ -5851,7 +6998,7 @@
   },
   {
    "id": "shooting-stars-are-not-stars",
-   "topic": 11,
+   "topic": 12,
    "type": "fact",
    "title": "Las estrellas fugaces no son estrellas",
    "img": "14.5.jpg",
@@ -5866,7 +7013,7 @@
   },
   {
    "id": "rocks-from-space",
-   "topic": 11,
+   "topic": 12,
    "type": "fact",
    "title": "Rocas llegadas del espacio",
    "img": "14.9.jpg",
@@ -5880,7 +7027,7 @@
   },
   {
    "id": "hunting-meteorites-on-ice",
-   "topic": 11,
+   "topic": 12,
    "type": "fact",
    "title": "A la caza de meteoritos en el hielo",
    "img": "14.7.jpg",
@@ -5894,7 +7041,7 @@
   },
   {
    "id": "a-meteorite-full-of-surprises",
-   "topic": 11,
+   "topic": 12,
    "type": "fact",
    "title": "Un meteorito lleno de sorpresas",
    "img": "14.10.jpg",
@@ -5908,7 +7055,7 @@
   },
   {
    "id": "a-baby-solar-system",
-   "topic": 11,
+   "topic": 12,
    "type": "fact",
    "title": "Un sistema solar bebé",
    "img": "14.15.jpg",
@@ -5922,7 +7069,7 @@
   },
   {
    "id": "asteroid-vs-comet",
-   "topic": 11,
+   "topic": 12,
    "type": "vs",
    "title": "Asteroide vs. cometa",
    "img": "13.5.jpg",
@@ -5946,7 +7093,7 @@
   },
   {
    "id": "meteor-vs-meteorite",
-   "topic": 11,
+   "topic": 12,
    "type": "vs",
    "title": "Meteoro vs. meteorito",
    "img": "14.2.jpg",
@@ -5970,7 +7117,7 @@
   },
   {
    "id": "how-big-is-the-sun",
-   "topic": 12,
+   "topic": 13,
    "type": "fact",
    "title": "¿Qué tan grande es el Sol?",
    "img": "15.2.jpg",
@@ -5985,7 +7132,7 @@
   },
   {
    "id": "layers-of-the-sun",
-   "topic": 12,
+   "topic": 13,
    "type": "fact",
    "title": "Las capas del Sol",
    "img": "15.4.jpg",
@@ -5999,7 +7146,7 @@
   },
   {
    "id": "the-bubbling-surface",
-   "topic": 12,
+   "topic": 13,
    "type": "fact",
    "title": "La superficie burbujeante",
    "img": "15.6.jpg",
@@ -6013,7 +7160,7 @@
   },
   {
    "id": "sunspots",
-   "topic": 12,
+   "topic": 13,
    "type": "fact",
    "title": "Manchas solares",
    "img": "15.13.jpg",
@@ -6027,7 +7174,7 @@
   },
   {
    "id": "the-sun-s-11-year-beat",
-   "topic": 12,
+   "topic": 13,
    "type": "fact",
    "title": "El ritmo de 11 años del Sol",
    "img": "15.22.jpg",
@@ -6041,7 +7188,7 @@
   },
   {
    "id": "loops-of-fire",
-   "topic": 12,
+   "topic": 13,
    "type": "fact",
    "title": "Arcos de fuego",
    "img": "15.19.jpg",
@@ -6055,7 +7202,7 @@
   },
   {
    "id": "storms-from-the-sun",
-   "topic": 12,
+   "topic": 13,
    "type": "fact",
    "title": "Tormentas que vienen del Sol",
    "img": "15.21.jpg",
@@ -6069,7 +7216,7 @@
   },
   {
    "id": "northern-and-southern-lights",
-   "topic": 12,
+   "topic": 13,
    "type": "fact",
    "title": "Luces del norte y del sur",
    "img": "15.12.jpg",
@@ -6083,7 +7230,7 @@
   },
   {
    "id": "the-corona-mystery",
-   "topic": 12,
+   "topic": 13,
    "type": "fact",
    "title": "El misterio de la corona",
    "img": "15.7.jpg",
@@ -6097,7 +7244,7 @@
   },
   {
    "id": "she-found-what-stars-are-made-of",
-   "topic": 12,
+   "topic": 13,
    "type": "fact",
    "title": "Ella descubrió de qué están hechas las estrellas",
    "img": "15.3.jpg",
@@ -6111,7 +7258,7 @@
   },
   {
    "id": "how-the-sun-shines",
-   "topic": 12,
+   "topic": 13,
    "type": "fact",
    "title": "Cómo brilla el Sol",
    "img": "16.5.jpg",
@@ -6126,7 +7273,7 @@
   },
   {
    "id": "light-s-long-trip-out",
-   "topic": 12,
+   "topic": 13,
    "type": "fact",
    "title": "El largo viaje de la luz hacia afuera",
    "img": "16.13.jpg",
@@ -6140,7 +7287,7 @@
   },
   {
    "id": "a-giant-balancing-act",
-   "topic": 12,
+   "topic": 13,
    "type": "fact",
    "title": "Un equilibrio gigante",
    "img": "16.11.jpg",
@@ -6154,7 +7301,7 @@
   },
   {
    "id": "ghost-particles",
-   "topic": 12,
+   "topic": 13,
    "type": "fact",
    "title": "Partículas fantasma",
    "img": "16.14.jpg",
@@ -6169,7 +7316,7 @@
   },
   {
    "id": "the-sun-rings-like-a-bell",
-   "topic": 12,
+   "topic": 13,
    "type": "fact",
    "title": "El Sol suena como una campana",
    "img": "16.17.jpg",
@@ -6183,7 +7330,7 @@
   },
   {
    "id": "how-long-will-the-sun-last",
-   "topic": 12,
+   "topic": 13,
    "type": "fact",
    "title": "¿Cuánto durará el Sol?",
    "img": "16.1.jpg",
@@ -6197,7 +7344,7 @@
   },
   {
    "id": "stars-come-in-colors",
-   "topic": 13,
+   "topic": 14,
    "type": "fact",
    "title": "Hay estrellas de colores",
    "img": "17.1.jpg",
@@ -6211,7 +7358,7 @@
   },
   {
    "id": "the-star-alphabet",
-   "topic": 13,
+   "topic": 14,
    "type": "fact",
    "title": "El alfabeto de las estrellas",
    "img": "17.6.jpg",
@@ -6226,7 +7373,7 @@
   },
   {
    "id": "the-woman-who-sorted-the-stars",
-   "topic": 13,
+   "topic": 14,
    "type": "fact",
    "title": "La mujer que ordenó las estrellas",
    "img": "17.7.jpg",
@@ -6240,7 +7387,7 @@
   },
   {
    "id": "the-big-dipper-is-changing",
-   "topic": 13,
+   "topic": 14,
    "type": "fact",
    "title": "El Carro está cambiando",
    "img": "17.12.jpg",
@@ -6254,7 +7401,7 @@
   },
   {
    "id": "our-nearest-star-neighbors",
-   "topic": 13,
+   "topic": 14,
    "type": "fact",
    "title": "Nuestras estrellas vecinas más cercanas",
    "img": "18.3.jpg",
@@ -6268,7 +7415,7 @@
   },
   {
    "id": "stars-with-partners",
-   "topic": 13,
+   "topic": 14,
    "type": "fact",
    "title": "Estrellas con pareja",
    "img": "18.5.jpg",
@@ -6282,7 +7429,7 @@
   },
   {
    "id": "the-family-portrait-of-stars",
-   "topic": 13,
+   "topic": 14,
    "type": "fact",
    "title": "El retrato de familia de las estrellas",
    "img": "18.14.jpg",
@@ -6296,7 +7443,7 @@
   },
   {
    "id": "giants-and-dwarfs",
-   "topic": 13,
+   "topic": 14,
    "type": "fact",
    "title": "Gigantes y enanas",
    "img": "18.16.jpg",
@@ -6310,7 +7457,7 @@
   },
   {
    "id": "the-thumb-trick",
-   "topic": 13,
+   "topic": 14,
    "type": "fact",
    "title": "El truco del pulgar",
    "img": "19.6.jpg",
@@ -6324,7 +7471,7 @@
   },
   {
    "id": "the-star-ruler",
-   "topic": 13,
+   "topic": 14,
    "type": "fact",
    "title": "La regla de las estrellas",
    "img": "19.10.jpg",
@@ -6338,7 +7485,7 @@
   },
   {
    "id": "a-ball-of-stars",
-   "topic": 13,
+   "topic": 14,
    "type": "fact",
    "title": "Una bola de estrellas",
    "img": "19.1.jpg",
@@ -6352,7 +7499,7 @@
   },
   {
    "id": "space-is-not-empty",
-   "topic": 13,
+   "topic": 14,
    "type": "fact",
    "title": "El espacio no está vacío",
    "img": "20.2.jpg",
@@ -6366,7 +7513,7 @@
   },
   {
    "id": "a-hole-in-the-sky",
-   "topic": 13,
+   "topic": 14,
    "type": "fact",
    "title": "¿Un agujero en el cielo?",
    "img": "20.9.jpg",
@@ -6380,7 +7527,7 @@
   },
   {
    "id": "the-horsehead-nebula",
-   "topic": 13,
+   "topic": 14,
    "type": "fact",
    "title": "La nebulosa Cabeza de Caballo",
    "img": "20.11.jpg",
@@ -6394,7 +7541,7 @@
   },
   {
    "id": "why-this-nebula-is-blue",
-   "topic": 13,
+   "topic": 14,
    "type": "fact",
    "title": "Por qué esta nebulosa es azul",
    "img": "20.13.jpg",
@@ -6408,7 +7555,7 @@
   },
   {
    "id": "the-great-space-recycling",
-   "topic": 13,
+   "topic": 14,
    "type": "fact",
    "title": "El gran reciclaje espacial",
    "img": "20.7.jpg",
@@ -6422,7 +7569,7 @@
   },
   {
    "id": "how-bright-it-looks-vs-how-bright-it-is",
-   "topic": 13,
+   "topic": 14,
    "type": "vs",
    "title": "Qué tan brillante se ve y qué tan brillante es",
    "img": "17.2.jpg",
@@ -6446,7 +7593,7 @@
   },
   {
    "id": "star-vs-brown-dwarf-vs-planet",
-   "topic": 13,
+   "topic": 14,
    "type": "vs",
    "title": "Estrella vs. enana marrón vs. planeta",
    "img": "17.8.jpg",
@@ -6470,7 +7617,7 @@
   },
   {
    "id": "open-cluster-vs-globular-cluster",
-   "topic": 13,
+   "topic": 14,
    "type": "vs",
    "title": "Cúmulo abierto vs. cúmulo globular",
    "img": "22.7.jpg",
@@ -6494,7 +7641,7 @@
   },
   {
    "id": "pillars-of-gas-and-dust",
-   "topic": 14,
+   "topic": 15,
    "type": "fact",
    "title": "Pilares de gas y polvo",
    "img": "21.2.jpg",
@@ -6508,7 +7655,7 @@
   },
   {
    "id": "how-a-star-is-born",
-   "topic": 14,
+   "topic": 15,
    "type": "fact",
    "title": "Cómo nace una estrella",
    "img": "21.8.jpg",
@@ -6522,7 +7669,7 @@
   },
   {
    "id": "baby-stars-blow-jets",
-   "topic": 14,
+   "topic": 15,
    "type": "fact",
    "title": "Las estrellas bebé lanzan chorros",
    "img": "21.9.jpg",
@@ -6536,7 +7683,7 @@
   },
   {
    "id": "the-orion-nursery",
-   "topic": 14,
+   "topic": 15,
    "type": "fact",
    "title": "La guardería de Orión",
    "img": "21.4.jpg",
@@ -6550,7 +7697,7 @@
   },
   {
    "id": "disks-that-build-planets",
-   "topic": 14,
+   "topic": 15,
    "type": "fact",
    "title": "Discos que construyen planetas",
    "img": "21.13.jpg",
@@ -6564,7 +7711,7 @@
   },
   {
    "id": "finding-planets-by-their-tug",
-   "topic": 14,
+   "topic": 15,
    "type": "fact",
    "title": "Encontrar planetas por su tirón",
    "img": "21.16.jpg",
@@ -6578,7 +7725,7 @@
   },
   {
    "id": "finding-planets-by-their-shadow",
-   "topic": 14,
+   "topic": 15,
    "type": "fact",
    "title": "Encontrar planetas por su sombra",
    "img": "21.19.jpg",
@@ -6592,7 +7739,7 @@
   },
   {
    "id": "hot-jupiters",
-   "topic": 14,
+   "topic": 15,
    "type": "fact",
    "title": "Júpiteres calientes",
    "img": "21.18.jpg",
@@ -6606,7 +7753,7 @@
   },
   {
    "id": "a-photo-of-other-worlds",
-   "topic": 14,
+   "topic": 15,
    "type": "fact",
    "title": "Una foto de otros mundos",
    "img": "21.21.jpg",
@@ -6620,7 +7767,7 @@
   },
   {
    "id": "planets-everywhere",
-   "topic": 14,
+   "topic": 15,
    "type": "fact",
    "title": "Planetas por todas partes",
    "img": "21.27.jpg",
@@ -6634,7 +7781,7 @@
   },
   {
    "id": "when-a-star-runs-low-on-fuel",
-   "topic": 14,
+   "topic": 15,
    "type": "fact",
    "title": "Cuando a una estrella se le acaba el combustible",
    "img": "22.2.jpg",
@@ -6649,7 +7796,7 @@
   },
   {
    "id": "betelgeuse-the-red-supergiant",
-   "topic": 14,
+   "topic": 15,
    "type": "fact",
    "title": "Betelgeuse, la supergigante roja",
    "img": "22.4.jpg",
@@ -6663,7 +7810,7 @@
   },
   {
    "id": "live-fast-die-young",
-   "topic": 14,
+   "topic": 15,
    "type": "fact",
    "title": "Vive rápido, muere joven",
    "img": "22.3.jpg",
@@ -6677,7 +7824,7 @@
   },
   {
    "id": "planetary-nebulae",
-   "topic": 14,
+   "topic": 15,
    "type": "fact",
    "title": "Nebulosas planetarias",
    "img": "22.18.jpg",
@@ -6692,7 +7839,7 @@
   },
   {
    "id": "a-monster-star",
-   "topic": 14,
+   "topic": 15,
    "type": "fact",
    "title": "Una estrella monstruo",
    "img": "22.20.jpg",
@@ -6706,7 +7853,7 @@
   },
   {
    "id": "the-life-cycle-of-stars",
-   "topic": 14,
+   "topic": 15,
    "type": "fact",
    "title": "El ciclo de vida de las estrellas",
    "img": "23.1.jpg",
@@ -6720,7 +7867,7 @@
   },
   {
    "id": "white-dwarfs",
-   "topic": 15,
+   "topic": 16,
    "type": "fact",
    "title": "Enanas blancas",
    "img": "23.5.jpg",
@@ -6735,7 +7882,7 @@
   },
   {
    "id": "an-onion-made-of-fire",
-   "topic": 15,
+   "topic": 16,
    "type": "fact",
    "title": "Una cebolla hecha de fuego",
    "img": "23.6.jpg",
@@ -6749,7 +7896,7 @@
   },
   {
    "id": "supernova",
-   "topic": 15,
+   "topic": 16,
    "type": "fact",
    "title": "¡Supernova!",
    "img": "23.7.jpg",
@@ -6763,7 +7910,7 @@
   },
   {
    "id": "the-supernova-of-1987",
-   "topic": 15,
+   "topic": 16,
    "type": "fact",
    "title": "La supernova de 1987",
    "img": "23.11.jpg",
@@ -6777,7 +7924,7 @@
   },
   {
    "id": "the-crab-nebula",
-   "topic": 15,
+   "topic": 16,
    "type": "fact",
    "title": "La nebulosa del Cangrejo",
    "img": "23.14.jpg",
@@ -6791,7 +7938,7 @@
   },
   {
    "id": "neutron-stars",
-   "topic": 15,
+   "topic": 16,
    "type": "fact",
    "title": "Estrellas de neutrones",
    "img": "23.16.jpg",
@@ -6806,7 +7953,7 @@
   },
   {
    "id": "pulsars-space-lighthouses",
-   "topic": 15,
+   "topic": 16,
    "type": "fact",
    "title": "Púlsares: faros del espacio",
    "img": "23.15.jpg",
@@ -6821,7 +7968,7 @@
   },
   {
    "id": "gamma-ray-bursts",
-   "topic": 15,
+   "topic": 16,
    "type": "fact",
    "title": "Estallidos de rayos gamma",
    "img": "23.20.jpg",
@@ -6835,7 +7982,7 @@
   },
   {
    "id": "you-are-made-of-star-stuff",
-   "topic": 15,
+   "topic": 16,
    "type": "fact",
    "title": "Estás hecho de material de estrellas",
    "img": "23.8.jpg",
@@ -6849,7 +7996,7 @@
   },
   {
    "id": "nova-vs-supernova",
-   "topic": 15,
+   "topic": 16,
    "type": "vs",
    "title": "Nova vs. supernova",
    "img": "23.10.jpg",
@@ -6873,7 +8020,7 @@
   },
   {
    "id": "two-kinds-of-supernova",
-   "topic": 15,
+   "topic": 16,
    "type": "vs",
    "title": "Dos tipos de supernova",
    "img": "23.9.jpg",
@@ -6897,7 +8044,7 @@
   },
   {
    "id": "white-dwarf-vs-neutron-star-vs-black-hole",
-   "topic": 15,
+   "topic": 16,
    "type": "vs",
    "title": "Enana blanca vs. estrella de neutrones vs. agujero negro",
    "img": "23.1.jpg",
@@ -6921,7 +8068,7 @@
   },
   {
    "id": "supernova-remnant-vs-fermi-bubbles",
-   "topic": 15,
+   "topic": 16,
    "type": "vs",
    "title": "Remanente de supernova vs. burbujas de Fermi",
    "img": "27.11.jpg",
@@ -6945,7 +8092,7 @@
   },
   {
    "id": "what-is-a-black-hole",
-   "topic": 16,
+   "topic": 17,
    "type": "fact",
    "title": "¿Qué es un agujero negro?",
    "img": "24.1.jpg",
@@ -6959,7 +8106,7 @@
   },
   {
    "id": "the-point-of-no-return",
-   "topic": 16,
+   "topic": 17,
    "type": "fact",
    "title": "El punto sin retorno",
    "img": "24.12.jpg",
@@ -6974,7 +8121,7 @@
   },
   {
    "id": "black-holes-are-not-vacuum-cleaners",
-   "topic": 16,
+   "topic": 17,
    "type": "fact",
    "title": "Los agujeros negros no son aspiradoras",
    "img": "24.16.jpg",
@@ -6988,7 +8135,7 @@
   },
   {
    "id": "spaghettification",
-   "topic": 16,
+   "topic": 17,
    "type": "fact",
    "title": "Espaguetización",
    "img": "24.1.jpg",
@@ -7002,7 +8149,7 @@
   },
   {
    "id": "gravity-bends-space",
-   "topic": 16,
+   "topic": 17,
    "type": "fact",
    "title": "La gravedad curva el espacio",
    "img": "24.8.jpg",
@@ -7016,7 +8163,7 @@
   },
   {
    "id": "starlight-takes-a-curve",
-   "topic": 16,
+   "topic": 17,
    "type": "fact",
    "title": "La luz de las estrellas toma una curva",
    "img": "24.10.jpg",
@@ -7030,7 +8177,7 @@
   },
   {
    "id": "time-runs-slower-in-strong-gravity",
-   "topic": 16,
+   "topic": 17,
    "type": "fact",
    "title": "El tiempo pasa más lento donde la gravedad es fuerte",
    "img": "24.11.jpg",
@@ -7044,7 +8191,7 @@
   },
   {
    "id": "einstein-s-happiest-thought",
-   "topic": 16,
+   "topic": 17,
    "type": "fact",
    "title": "El pensamiento más feliz de Einstein",
    "img": "24.4.jpg",
@@ -7058,7 +8205,7 @@
   },
   {
    "id": "catching-ripples-in-space",
-   "topic": 16,
+   "topic": 17,
    "type": "fact",
    "title": "Atrapar ondas en el espacio",
    "img": "24.17.jpg",
@@ -7073,7 +8220,7 @@
   },
   {
    "id": "how-do-we-find-black-holes",
-   "topic": 16,
+   "topic": 17,
    "type": "fact",
    "title": "¿Cómo encontramos agujeros negros?",
    "img": "24.19.jpg",
@@ -7087,7 +8234,7 @@
   },
   {
    "id": "star-size-vs-supermassive-black-holes",
-   "topic": 16,
+   "topic": 17,
    "type": "vs",
    "title": "Agujeros negros estelares vs. supermasivos",
    "img": "27.8.jpg",
@@ -7111,7 +8258,7 @@
   },
   {
    "id": "map-of-the-milky-way",
-   "topic": 17,
+   "topic": 18,
    "type": "fact",
    "title": "Mapa de la Vía Láctea",
    "img": "25.8.jpg",
@@ -7125,7 +8272,7 @@
   },
   {
    "id": "our-galaxy-has-arms",
-   "topic": 17,
+   "topic": 18,
    "type": "fact",
    "title": "Nuestra galaxia tiene brazos",
    "img": "25.10.jpg",
@@ -7139,7 +8286,7 @@
   },
   {
    "id": "the-galactic-year",
-   "topic": 17,
+   "topic": 18,
    "type": "fact",
    "title": "El año galáctico",
    "img": "25.19.jpg",
@@ -7154,7 +8301,7 @@
   },
   {
    "id": "the-monster-in-the-middle",
-   "topic": 17,
+   "topic": 18,
    "type": "fact",
    "title": "El monstruo del centro",
    "img": "25.17.jpg",
@@ -7168,7 +8315,7 @@
   },
   {
    "id": "the-fermi-bubbles",
-   "topic": 17,
+   "topic": 18,
    "type": "fact",
    "title": "Las burbujas de Fermi",
    "img": "27.11.jpg",
@@ -7183,7 +8330,7 @@
   },
   {
    "id": "our-galaxy-eats-its-neighbors",
-   "topic": 17,
+   "topic": 18,
    "type": "fact",
    "title": "Nuestra galaxia se come a sus vecinas",
    "img": "25.22.jpg",
@@ -7197,7 +8344,7 @@
   },
   {
    "id": "a-crash-in-the-far-future",
-   "topic": 17,
+   "topic": 18,
    "type": "fact",
    "title": "Un choque en el futuro lejano",
    "img": "25.25.jpg",
@@ -7211,7 +8358,7 @@
   },
   {
    "id": "the-day-the-universe-got-bigger",
-   "topic": 17,
+   "topic": 18,
    "type": "fact",
    "title": "El día en que el universo se hizo más grande",
    "img": "26.2.jpg",
@@ -7225,7 +8372,7 @@
   },
   {
    "id": "how-many-galaxies-are-there",
-   "topic": 17,
+   "topic": 18,
    "type": "fact",
    "title": "¿Cuántas galaxias hay?",
    "img": "26.10.jpg",
@@ -7239,7 +8386,7 @@
   },
   {
    "id": "the-raisin-bread-universe",
-   "topic": 17,
+   "topic": 18,
    "type": "fact",
    "title": "El universo de pan con pasas",
    "img": "26.17.jpg",
@@ -7253,7 +8400,7 @@
   },
   {
    "id": "farther-means-faster",
-   "topic": 17,
+   "topic": 18,
    "type": "fact",
    "title": "Más lejos, más rápido",
    "img": "26.15.jpg",
@@ -7267,7 +8414,7 @@
   },
   {
    "id": "quasars",
-   "topic": 17,
+   "topic": 18,
    "type": "fact",
    "title": "Cuásares",
    "img": "27.2.jpg",
@@ -7281,7 +8428,7 @@
   },
   {
    "id": "a-jet-thousands-of-light-years-long",
-   "topic": 17,
+   "topic": 18,
    "type": "fact",
    "title": "Un chorro de miles de años luz de largo",
    "img": "27.7.jpg",
@@ -7296,7 +8443,7 @@
   },
   {
    "id": "a-black-hole-snacks-on-a-star",
-   "topic": 17,
+   "topic": 18,
    "type": "fact",
    "title": "Un agujero negro merienda una estrella",
    "img": "27.17.jpg",
@@ -7310,7 +8457,7 @@
   },
   {
    "id": "when-galaxies-collide",
-   "topic": 17,
+   "topic": 18,
    "type": "fact",
    "title": "Cuando las galaxias chocan",
    "img": "28.7.jpg",
@@ -7324,7 +8471,7 @@
   },
   {
    "id": "our-galactic-neighborhood",
-   "topic": 17,
+   "topic": 18,
    "type": "fact",
    "title": "Nuestro vecindario galáctico",
    "img": "28.14.jpg",
@@ -7338,7 +8485,7 @@
   },
   {
    "id": "nature-s-magnifying-glass",
-   "topic": 17,
+   "topic": 18,
    "type": "fact",
    "title": "La lupa de la naturaleza",
    "img": "28.24.jpg",
@@ -7352,7 +8499,7 @@
   },
   {
    "id": "the-cosmic-web",
-   "topic": 17,
+   "topic": 18,
    "type": "fact",
    "title": "La telaraña cósmica",
    "img": "28.21.jpg",
@@ -7366,7 +8513,7 @@
   },
   {
    "id": "the-mystery-of-dark-matter",
-   "topic": 17,
+   "topic": 18,
    "type": "fact",
    "title": "El misterio de la materia oscura",
    "img": "28.23.jpg",
@@ -7380,7 +8527,7 @@
   },
   {
    "id": "baby-galaxies",
-   "topic": 17,
+   "topic": 18,
    "type": "fact",
    "title": "Galaxias bebé",
    "img": "28.6.jpg",
@@ -7394,7 +8541,7 @@
   },
   {
    "id": "spiral-vs-elliptical-galaxies",
-   "topic": 17,
+   "topic": 18,
    "type": "vs",
    "title": "Galaxias espirales vs. elípticas",
    "img": "26.6.jpg",
@@ -7418,7 +8565,7 @@
   },
   {
    "id": "quasar-vs-pulsar",
-   "topic": 17,
+   "topic": 18,
    "type": "vs",
    "title": "Cuásar vs. púlsar",
    "img": "27.2.jpg",
@@ -7442,7 +8589,7 @@
   },
   {
    "id": "dark-matter-vs-dark-energy",
-   "topic": 17,
+   "topic": 18,
    "type": "vs",
    "title": "Materia oscura vs. energía oscura",
    "img": "29.23.jpg",
@@ -7466,7 +8613,7 @@
   },
   {
    "id": "the-story-of-the-universe",
-   "topic": 18,
+   "topic": 19,
    "type": "fact",
    "title": "La historia del universo",
    "img": "29.24.jpg",
@@ -7480,7 +8627,7 @@
   },
   {
    "id": "not-an-explosion-in-space",
-   "topic": 18,
+   "topic": 19,
    "type": "fact",
    "title": "No fue una explosión en el espacio",
    "img": "29.7.jpg",
@@ -7494,7 +8641,7 @@
   },
   {
    "id": "the-first-three-minutes",
-   "topic": 18,
+   "topic": 19,
    "type": "fact",
    "title": "Los primeros tres minutos",
    "img": "29.13.jpg",
@@ -7508,7 +8655,7 @@
   },
   {
    "id": "the-hiss-that-won-a-nobel-prize",
-   "topic": 18,
+   "topic": 19,
    "type": "fact",
    "title": "El siseo que ganó un Premio Nobel",
    "img": "29.16.jpg",
@@ -7522,7 +8669,7 @@
   },
   {
    "id": "the-universe-s-baby-picture",
-   "topic": 18,
+   "topic": 19,
    "type": "fact",
    "title": "La foto de bebé del universo",
    "img": "29.18.jpg",
@@ -7536,7 +8683,7 @@
   },
   {
    "id": "what-is-the-universe-made-of",
-   "topic": 18,
+   "topic": 19,
    "type": "fact",
    "title": "¿De qué está hecho el universo?",
    "img": "29.21.jpg",
@@ -7551,7 +8698,7 @@
   },
   {
    "id": "speeding-up",
-   "topic": 18,
+   "topic": 19,
    "type": "fact",
    "title": "Cada vez más rápido",
    "img": "29.4.jpg",
@@ -7565,7 +8712,7 @@
   },
   {
    "id": "a-super-fast-growth-spurt",
-   "topic": 18,
+   "topic": 19,
    "type": "fact",
    "title": "Un estirón superrápido",
    "img": "29.26.jpg",
@@ -7579,7 +8726,7 @@
   },
   {
    "id": "the-priest-who-imagined-the-beginning",
-   "topic": 18,
+   "topic": 19,
    "type": "fact",
    "title": "El sacerdote que imaginó el comienzo",
    "img": "29.11.jpg",
@@ -7593,7 +8740,7 @@
   },
   {
    "id": "the-oldest-stars",
-   "topic": 18,
+   "topic": 19,
    "type": "fact",
    "title": "Las estrellas más viejas",
    "img": "29.5.jpg",
@@ -7607,7 +8754,7 @@
   },
   {
    "id": "ingredients-for-life",
-   "topic": 19,
+   "topic": 20,
    "type": "fact",
    "title": "Ingredientes para la vida",
    "img": "30.4.jpg",
@@ -7621,7 +8768,7 @@
   },
   {
    "id": "earth-s-oldest-fossils",
-   "topic": 19,
+   "topic": 20,
    "type": "fact",
    "title": "Los fósiles más antiguos de la Tierra",
    "img": "30.5.jpg",
@@ -7635,7 +8782,7 @@
   },
   {
    "id": "life-in-extreme-places",
-   "topic": 19,
+   "topic": 20,
    "type": "fact",
    "title": "Vida en lugares extremos",
    "img": "30.7.jpg",
@@ -7649,7 +8796,7 @@
   },
   {
    "id": "an-ancient-lake-on-mars",
-   "topic": 19,
+   "topic": 20,
    "type": "fact",
    "title": "Un lago antiguo en Marte",
    "img": "30.11.jpg",
@@ -7663,7 +8810,7 @@
   },
   {
    "id": "ocean-worlds",
-   "topic": 19,
+   "topic": 20,
    "type": "fact",
    "title": "Mundos con océanos",
    "img": "30.13.jpg",
@@ -7677,7 +8824,7 @@
   },
   {
    "id": "the-goldilocks-zone",
-   "topic": 19,
+   "topic": 20,
    "type": "fact",
    "title": "La zona Ricitos de Oro",
    "img": "21.26.jpg",
@@ -7691,7 +8838,7 @@
   },
   {
    "id": "the-pale-blue-dot",
-   "topic": 19,
+   "topic": 20,
    "type": "fact",
    "title": "El punto azul pálido",
    "img": "30.16.jpg",
@@ -7705,7 +8852,7 @@
   },
   {
    "id": "messages-in-a-bottle",
-   "topic": 19,
+   "topic": 20,
    "type": "fact",
    "title": "Mensajes en una botella",
    "img": "30.18.jpg",
@@ -7719,7 +8866,7 @@
   },
   {
    "id": "listening-for-aliens",
-   "topic": 19,
+   "topic": 20,
    "type": "fact",
    "title": "Escuchar a los extraterrestres",
    "img": "30.19.jpg",
@@ -7733,7 +8880,7 @@
   },
   {
    "id": "how-many-civilizations",
-   "topic": 19,
+   "topic": 20,
    "type": "fact",
    "title": "¿Cuántas civilizaciones?",
    "img": "30.21.jpg",
@@ -7747,7 +8894,7 @@
   },
   {
    "id": "sniffing-alien-air",
-   "topic": 19,
+   "topic": 20,
    "type": "fact",
    "title": "Olfatear aire extraterrestre",
    "img": "30.17.jpg",
@@ -7761,7 +8908,7 @@
   },
   {
    "id": "what-is-dark-matter",
-   "topic": 20,
+   "topic": 21,
    "type": "fact",
    "title": "¿Qué es la materia oscura?",
    "img": "28.23.jpg",
@@ -7776,7 +8923,7 @@
   },
   {
    "id": "what-is-dark-energy",
-   "topic": 20,
+   "topic": 21,
    "type": "fact",
    "title": "¿Qué es la energía oscura?",
    "img": "29.21.jpg",
@@ -7791,7 +8938,7 @@
   },
   {
    "id": "four-ideas-about-the-moon",
-   "topic": 20,
+   "topic": 21,
    "type": "fact",
    "title": "Cuatro ideas sobre la Luna",
    "img": "9.2.jpg",
@@ -7806,7 +8953,7 @@
   },
   {
    "id": "why-does-venus-spin-backward",
-   "topic": 20,
+   "topic": 21,
    "type": "fact",
    "title": "¿Por qué Venus gira al revés?",
    "img": "10.2.jpg",
@@ -7821,7 +8968,7 @@
   },
   {
    "id": "where-is-everybody",
-   "topic": 20,
+   "topic": 21,
    "type": "fact",
    "title": "¿Dónde están todos?",
    "img": "30.1.jpg",
@@ -7836,7 +8983,7 @@
   },
   {
    "id": "where-did-earth-s-water-come-from",
-   "topic": 20,
+   "topic": 21,
    "type": "fact",
    "title": "¿De dónde vino el agua de la Tierra?",
    "img": "8.2.jpg",
@@ -7851,7 +8998,7 @@
   },
   {
    "id": "how-did-giant-black-holes-grow",
-   "topic": 20,
+   "topic": 21,
    "type": "fact",
    "title": "¿Cómo crecieron los agujeros negros gigantes?",
    "img": "27.4.jpg",
@@ -7866,7 +9013,7 @@
   },
   {
    "id": "solved-the-missing-neutrinos",
-   "topic": 20,
+   "topic": 21,
    "type": "fact",
    "title": "Resuelto: los neutrinos perdidos",
    "img": "16.19.jpg",
@@ -7881,7 +9028,7 @@
   },
   {
    "id": "the-mystery-flashes",
-   "topic": 20,
+   "topic": 21,
    "type": "fact",
    "title": "Los destellos misteriosos",
    "img": "23.22.jpg",
@@ -7896,7 +9043,7 @@
   },
   {
    "id": "are-there-other-universes",
-   "topic": 20,
+   "topic": 21,
    "type": "fact",
    "title": "¿Hay otros universos?",
    "img": "29.26.jpg",
@@ -7911,7 +9058,7 @@
   },
   {
    "id": "a-lucky-leftover",
-   "topic": 20,
+   "topic": 21,
    "type": "fact",
    "title": "Un sobrante afortunado",
    "img": "29.14.jpg",
