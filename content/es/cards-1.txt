@@ -836,23 +836,23 @@ Como nuestros relojes siguen al Sol, cada estrella sale 4 minutos antes cada dí
 @ 4.7 | Qué significan a.m. y p.m.
 El meridiano es una línea imaginaria que cruza el cielo y pasa justo sobre tu cabeza. En la primera mitad del día, el Sol todavía no ha llegado a ella. Esas horas son a.m., la abreviatura de "ante meridiem", que significa antes del mediodía. Las horas siguientes son p.m., "post meridiem".
 
-@ 4.10 | El problema de los relojes de sol
+@ sundial | El problema de los relojes de sol
 La hora que se mide por la posición real del Sol es la que muestra un reloj de sol. Probablemente fue la primera forma en que los pueblos antiguos midieron el tiempo. Pero no avanza de manera pareja. La duración exacta de un día según el Sol cambia un poco durante el año.
 ! Una razón: la velocidad de la Tierra cambia un poco mientras recorre su órbita ovalada.
 
-@ 4.11 | Cada pueblo tenía su propia hora
+@ time-zones | Cada pueblo tenía su propia hora
 El mediodía es el momento en que el Sol está más alto en el cielo. Como la Tierra es redonda, ese momento llega a horas distintas a medida que te mueves hacia el este o hacia el oeste. Hasta casi el final del siglo XIX, cada ciudad y cada pueblo de Estados Unidos tenía su propia hora local.
 ! Con esa clase de hora, Oyster Bay, en Long Island, está unos 1.6 minutos adelantada con respecto a la cercana Manhattan.
 
-@ 4.11 | Los trenes cambiaron los relojes
+@ time-zones | Los trenes cambiaron los relojes
 Con los ferrocarriles y el telégrafo, quedó claro que hacía falta alguna norma común. En 1883, Estados Unidos se dividió en cuatro husos horarios estándar. Todos los que están dentro de un huso tienen la misma hora.
 ! Para 1900, la mayor parte del mundo usaba el sistema de 24 husos horarios.
 
-@ 4.11 | Rarezas de los husos horarios
+@ time-zones | Rarezas de los husos horarios
 Casi todos los países han adoptado uno o más husos horarios estándar. La India eligió medio huso: su hora está a 5.5 horas de la hora de Greenwich. China usa oficialmente un solo huso horario, así que todos los relojes de ese país marcan la misma hora.
 ! En el Tíbet, el Sol sale cuando los relojes, que marcan la hora de Pekín, dicen que ya es media mañana.
 
-@ 4.7 | ¿El horario de verano ahorra luz?
+@ time-zones | ¿El horario de verano ahorra luz?
 El horario de verano es simplemente la hora estándar de un lugar más 1 hora. Muchos lugares lo usan en primavera y verano para alargar la luz del Sol hacia las horas de la tarde.
 ! No "ahorra" nada de luz. La cantidad de luz solar no depende de lo que hagamos con nuestros relojes.
 
@@ -876,25 +876,25 @@ Los mayas de América Central florecieron hace más de mil años. Su calendario 
 Los antiguos chinos crearon un calendario especialmente complejo. Además de los movimientos de la Tierra y de la Luna, incluyeron el ciclo de unos 12 años del planeta Júpiter.
 ! Parte de ese sistema sigue vivo en el ciclo de 12 "años": el Año del Dragón, el Año del Cerdo y así sucesivamente.
 
-@ 2.15 | El año bisiesto de César
+@ julius-caesar | El año bisiesto de César
 El calendario juliano fue introducido por Julio César. Los romanos le dieron a cada año 365 días, menos a uno de cada cuatro. Ese, el año bisiesto, recibía un día extra. El año promedio duraba entonces 365.25 días, bastante cerca del valor real de 365.2422.
 
 @ 9.16 | Calendarios que siguen a la Luna
 Los romanos abandonaron la tarea casi imposible de basar su calendario en la Luna además del Sol. Pero los calendarios lunares se siguieron usando en otras culturas. Los calendarios islámicos, por ejemplo, todavía son sobre todo lunares y no solares.
 ! En el nuestro queda una huella de los antiguos calendarios de la Luna: nuestros meses duran en promedio unos 30 días.
 
-@ 4.5 | Once minutos de más
+@ calendar-1582 | Once minutos de más
 El año promedio del calendario juliano era distinto del año real por unos 11 minutos. Es muy poco, pero a lo largo de los siglos se fue sumando. Para 1582, el primer día de la primavera caía el 11 de marzo y no el 21 de marzo.
 
-@ 2.15 | Los diez días que desaparecieron
+@ pope-gregory-xiii | Los diez días que desaparecieron
 Para arreglar el calendario, el papa Gregorio XIII le quitó 10 días. Por orden suya, el día siguiente al 4 de octubre de 1582 pasó a ser el 15 de octubre.
 ! El calendario corregido se llama calendario gregoriano.
 
-@ 4.5 | La regla del 400
+@ calendar-1582 | La regla del 400
 El papa Gregorio también cambió la regla de los años bisiestos. Los años que cierran un siglo son bisiestos solo si se pueden dividir entre 400. Por eso 1700, 1800 y 1900 no fueron años bisiestos, pero 1600 y 2000 sí.
 ! Con esta regla, el calendario es correcto con un error de cerca de 1 día en 3300 años.
 
-@ 2.15 | "¡Devuélvannos nuestros días!"
+@ calendar-1582 | "¡Devuélvannos nuestros días!"
 Los países católicos usaron enseguida el nuevo calendario gregoriano. Inglaterra y sus colonias americanas no cambiaron hasta 1752. Ese año, después del 2 de septiembre vino el 14 de septiembre. Hubo disturbios, y la gente exigía que le devolvieran sus 12 días.
 ! Rusia esperó hasta la época de la revolución bolchevique. Para entonces, tuvo que quitar 13 días.
 
@@ -1021,15 +1021,15 @@ En los pocos minutos justo antes de que el Sol quede totalmente cubierto, el cie
 @ 4.23 | La corona escondida del Sol
 La corona es la atmósfera exterior del Sol. Está hecha de gases muy poco densos que se extienden millones de millas en todas direcciones. Normalmente no podemos verla, porque su luz es débil comparada con la luz de las capas del Sol que están debajo. Se ve solo cuando la Luna tapa el disco brillante del Sol en un eclipse total.
 
-@ 15.2 | ¡Protege tus ojos!
+@ eclipse-glasses | ¡Protege tus ojos!
 Es extremadamente peligroso mirar directamente al Sol. Incluso una mirada breve puede dañar tus ojos. Cuando la Luna cubre una parte del Sol, la parte descubierta es tan peligrosa como siempre. Usa lentes hechos especialmente para eclipses.
 ! Los lentes de sol, el vidrio ahumado y muchos otros filtros caseros NO son seguros.
 
-@ 4.21 | Una forma segura de mirar
+@ colander-eclipse | Una forma segura de mirar
 Haz un agujero pequeño, de cerca de 1 milímetro de ancho, en un pedazo de cartón. Sostén el cartón a varios pies por encima de una superficie clara, como una hoja de papel blanco, con el agujero "apuntando" al Sol. El agujero forma en el papel una imagen borrosa, pero suficientemente buena, del Sol eclipsado.
 ! Un colador de cocina también es un excelente proyector de agujeritos.
 
-@ 4.21 | Cientos de soles diminutos
+@ crescent-suns | Cientos de soles diminutos
 Durante un eclipse parcial, en la época adecuada del año, los espacios diminutos entre las hojas de un árbol pueden funcionar como agujeritos. Cada uno forma una pequeña imagen del Sol en una pared o en la acera.
 ! Ver cientos de pequeños soles en forma de medialuna bailando con la brisa puede ser fascinante.
 

@@ -73,6 +73,8 @@ def parse(folder):
                     if x is not None:
                         card.update(img=x["img"], w=x["w"], h=x["h"], imgTitle=x["title"],
                                     credit=x["credit"], src=x["source"])
+                        if x.get("pictureOnly"):
+                            card["picOnly"] = True  # text is from the book; only the picture is from elsewhere
                     elif f is None:
                         errors.append(f"{where}: no figure {fig}")
                     else:

@@ -61,5 +61,85 @@
   "credit": "NASA, STScI, Caltech/IPAC; Image Processing: Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Alyssa Pagan (STScI), Dario Fadda (STScI), Maxime Rizzo (NASA Goddard)",
   "source": "NASA news release, Dec. 7, 2026 (nasa.gov)",
   "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+ },
+ "sundial": {
+  "img": "sundial.jpg",
+  "w": 1000,
+  "h": 1000,
+  "title": "Horizontal sundial",
+  "credit": "George (?) Davis; photo: The Metropolitan Museum of Art (CC0)",
+  "source": "Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Horizontal_sundial_(Stationary)_MET_DP-13122-005.jpg",
+  "pictureOnly": true
+ },
+ "time-zones": {
+  "img": "time-zones.jpg",
+  "w": 1000,
+  "h": 534,
+  "title": "Standard time zones of the world, 2013",
+  "credit": "United States Central Intelligence Agency (CIA) (public domain)",
+  "source": "Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Standard_Time_Zones_of_the_World_(August_2013).svg",
+  "pictureOnly": true
+ },
+ "calendar-1582": {
+  "img": "calendar-1582.jpg",
+  "w": 689,
+  "h": 1000,
+  "title": "Printed calendar of 1582 with the Gregorian reform",
+  "credit": "Aloysius Lilius, 1582 (public domain)",
+  "source": "Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Reforma_Gregoriana_del_Calendario_Juliano.jpg",
+  "pictureOnly": true
+ },
+ "julius-caesar": {
+  "img": "julius-caesar.jpg",
+  "w": 667,
+  "h": 1000,
+  "title": "Head of Julius Caesar from Tusculum",
+  "credit": "Marie-Lan Taÿ Pamart (public domain)",
+  "source": "Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Head_of_Julius_Caesar_from_Tusculum_MAntTorino_2089_n01.jpg",
+  "pictureOnly": true
+ },
+ "pope-gregory-xiii": {
+  "img": "pope-gregory-xiii.jpg",
+  "w": 834,
+  "h": 1000,
+  "title": "Portrait of Pope Gregory XIII",
+  "credit": "Lavinia Fontana (public domain)",
+  "source": "Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Lavinia_Fontana_-_Portrait_of_Pope_Gregory_XIII.jpg",
+  "pictureOnly": true
+ },
+ "eclipse-glasses": {
+  "img": "eclipse-glasses.jpg",
+  "w": 1000,
+  "h": 679,
+  "title": "Watching the 2024 total solar eclipse",
+  "credit": "NASA/Bill Ingalls (public domain)",
+  "source": "Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:2024_Total_Solar_Eclipse_(NHQ202404080205).jpg",
+  "pictureOnly": true
+ },
+ "colander-eclipse": {
+  "img": "colander-eclipse.jpg",
+  "w": 1000,
+  "h": 844,
+  "title": "Colander shadow during an eclipse",
+  "credit": "Mx. Granger (CC0)",
+  "source": "Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Colander_shadow_during_an_eclipse.jpg",
+  "pictureOnly": true
+ },
+ "crescent-suns": {
+  "img": "crescent-suns.jpg",
+  "w": 1000,
+  "h": 664,
+  "title": "Crescent Suns under a tree, 2017 solar eclipse",
+  "credit": "Jarek Tuszyński (CC BY 4.0)",
+  "source": "Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Solar_eclipse_of_2017_at_Enargy_Lake,_Kentucky_-_shadows_-_2.jpg",
+  "pictureOnly": true
  }
 }

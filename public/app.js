@@ -30,7 +30,7 @@ const TEXT = {
     errorTitle: "Houston, we have a problem", errorText: "The cards could not be loaded. Check your internet connection and try again.",
     aboutTitle: "About Star Tales",
     about1: "Swipe up to discover the universe one small card at a time. Tap ❤️ to save a card, 🔊 to hear it read aloud and 📤 to share it. Your saved cards and progress stay on this device only.",
-    about2: "The pictures and facts come from the free textbook <a href=\"https://openstax.org/details/books/astronomy\" target=\"_blank\" rel=\"noopener\"><em>Astronomy</em> by OpenStax</a> (LibreTexts edition), licensed <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>. The text was shortened and rewritten for young readers. Cards in “Space News” come from NASA news releases instead. Each card shows its picture credit and its source.",
+    about2: "The pictures and facts come from the free textbook <a href=\"https://openstax.org/details/books/astronomy\" target=\"_blank\" rel=\"noopener\"><em>Astronomy</em> by OpenStax</a> (LibreTexts edition), licensed <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>. The text was shortened and rewritten for young readers. Cards in “Space News” come from NASA news releases instead. A few cards use free pictures from Wikimedia Commons. Each card shows its picture credit and its source.",
     reset: "Reset my progress", back: "Back to space 🚀",
     helpTitle: "Put Star Tales on your home screen", helpIntro: "On an iPhone or iPad:",
     help1: "Tap the <strong>Share</strong> button (the square with an arrow pointing up).",
@@ -51,7 +51,7 @@ const TEXT = {
     errorTitle: "Houston, tenemos un problema", errorText: "No se pudieron cargar las tarjetas. Revisa tu conexión a internet e inténtalo de nuevo.",
     aboutTitle: "Acerca de Star Tales",
     about1: "Desliza hacia arriba para descubrir el universo, una tarjeta a la vez. Toca ❤️ para guardar una tarjeta, 🔊 para escucharla y 📤 para compartirla. Tus tarjetas guardadas y tu progreso se quedan solo en este dispositivo.",
-    about2: "Las imágenes y los datos vienen del libro de texto gratuito <a href=\"https://openstax.org/details/books/astronomy\" target=\"_blank\" rel=\"noopener\"><em>Astronomy</em> de OpenStax</a> (edición de LibreTexts), con licencia <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>. El texto fue resumido, reescrito para lectores jóvenes y traducido al español. Las tarjetas de “Noticias del espacio” vienen de comunicados de la NASA. Cada tarjeta muestra el crédito de su imagen y su fuente.",
+    about2: "Las imágenes y los datos vienen del libro de texto gratuito <a href=\"https://openstax.org/details/books/astronomy\" target=\"_blank\" rel=\"noopener\"><em>Astronomy</em> de OpenStax</a> (edición de LibreTexts), con licencia <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>. El texto fue resumido, reescrito para lectores jóvenes y traducido al español. Las tarjetas de “Noticias del espacio” vienen de comunicados de la NASA. Algunas tarjetas usan imágenes libres de Wikimedia Commons. Cada tarjeta muestra el crédito de su imagen y su fuente.",
     reset: "Reiniciar mi progreso", back: "Volver al espacio 🚀",
     helpTitle: "Pon Star Tales en tu pantalla de inicio", helpIntro: "En un iPhone o iPad:",
     help1: "Toca el botón <strong>Compartir</strong> (el cuadrado con una flecha hacia arriba).",
@@ -216,9 +216,10 @@ function buildCard(card, isFirst) {
   actions.append(share);
 
   let who = card.credit ? card.credit.replace(/^credit[^:]*:\s*/, "") : "OpenStax Astronomy";
-  if (lang === "es") who = who.replace(/modification of work by/g, "modificación del trabajo de").replace("Image Processing", "Procesamiento de imagen");
+  if (lang === "es") who = who.replace(/modification of work by/g, "modificación del trabajo de").replace("Image Processing", "Procesamiento de imagen").replace("public domain", "dominio público").replace("photo:", "foto:");
   const credit = el("div", "credit", card.fig
     ? `${T.picture}: ${who} · ${T.book}: Fig. ${card.fig}, ${T.section} ${card.sec}`
+    : card.picOnly ? `${T.picture}: ${who}, ${card.src}`
     : `${T.source}: ${card.src} · ${T.picture}: ${who}`); // news cards: the source comes first
 
   node.append(media, body, actions, credit);
