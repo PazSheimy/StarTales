@@ -220,35 +220,6 @@ En 1610 Galileo apuntó un telescopio al cielo. Vio montañas en la Luna, cuatro
 @ 2.18 | Venus también tiene fases
 Visto con un telescopio, Venus cambia de forma como la Luna: lleno, a la mitad y creciente. Galileo lo vio, y eso solo tiene sentido si Venus gira alrededor del Sol y no alrededor de la Tierra.
 
-@ 4.5 | Por qué tenemos estaciones
-Las estaciones no ocurren porque la Tierra se acerque al Sol. Ocurren porque la Tierra está inclinada 23.5 grados. Cuando tu mitad de la Tierra se inclina hacia el Sol, tienes verano.
-! ¡En realidad, la Tierra está más cerca del Sol en enero!
-
-@ 4.14 | Por qué la Luna cambia de forma
-El Sol siempre ilumina la mitad de la Luna. Mientras la Luna gira alrededor de la Tierra cada mes, vemos partes distintas de esa mitad brillante. Esas son las fases de la Luna.
-
-@ 4.15 | El lado oculto de la Luna
-La Luna gira sobre sí misma exactamente una vez cada vez que da una vuelta a la Tierra. Por eso siempre nos muestra la misma cara. Nadie vio el lado lejano hasta que una nave espacial lo fotografió en 1959.
-
-@ 4.18 | La Luna mueve el océano
-La gravedad de la Luna jala los océanos de la Tierra y forma dos bultos de agua. Cuando la Tierra gira y pasa por ellos, el mar sube y baja. Por eso la mayoría de las playas tienen dos mareas altas al día.
-! Estas dos fotos muestran el mismo lugar de la bahía de Fundy, en Canadá, con marea alta y con marea baja.
-
-@ 4.23 | Cuando el día se vuelve noche
-En un eclipse solar total, la Luna se desliza exactamente delante del Sol. El cielo se oscurece y aparece la corona, la fantasmal atmósfera exterior del Sol.
-! El Sol es unas 400 veces más ancho que la Luna, pero también está unas 400 veces más lejos. ¡Por eso parecen del mismo tamaño!
-
-@ 4.4 | La prueba de que la Tierra gira
-Un péndulo de Foucault es una bola pesada que se balancea colgada de un cable largo. A lo largo del día, su balanceo parece girar poco a poco. ¡En realidad, el péndulo mantiene su dirección y la Tierra gira debajo de él!
-
-@ 4.12 | Un calendario de piedra
-Stonehenge, en Inglaterra, se construyó hace miles de años. Sus piedras gigantes se alinean con el Sol y la Luna en momentos especiales del año. Los pueblos antiguos usaban el cielo como calendario.
-
-@vs 4.24 | Eclipse solar vs. eclipse lunar
-A | ☀️ Eclipse solar | La Luna pasa entre el Sol y la Tierra y tapa el Sol. Solo pueden verlo las personas que están en la sombra de la Luna.
-B | 🌕 Eclipse lunar | La Tierra pasa entre el Sol y la Luna, y la sombra de la Tierra cubre la Luna. Pueden verlo todos los que están en el lado nocturno de la Tierra.
-= Solar: la Luna tapa el Sol. Lunar: la sombra de la Tierra esconde la Luna.
-
 @vs 2.15 | Astronomía vs. astrología
 A | 🔭 Astronomía | Una ciencia. Los astrónomos miden y ponen a prueba ideas sobre las estrellas, los planetas y las galaxias.
 B | ♌ Astrología | Una creencia antigua que dice que los planetas deciden tu futuro. Las pruebas cuidadosas muestran que no funciona.
@@ -718,6 +689,379 @@ El descubrimiento de Neptuno fue un gran triunfo para la teoría de la gravedad.
 @ 3.6 | Los poetas conocen a Newton
 La nueva ciencia cambió mucho más que la ciencia. Los poetas debatieron si la nueva imagen del mundo era atractiva o aterradora. Cuando Newton murió, el poeta Alexander Pope escribió un pareado famoso.
 ! "La naturaleza y sus leyes yacían ocultas en la noche. Dijo Dios: ¡Que exista Newton! Y todo fue luz."
+
+## Estaciones y eclipses | 🌗
+
+@ 4.5 | Por qué tenemos estaciones
+Las estaciones no ocurren porque la Tierra se acerque al Sol. Ocurren porque la Tierra está inclinada 23.5 grados. Cuando tu mitad de la Tierra se inclina hacia el Sol, tienes verano.
+! ¡En realidad, la Tierra está más cerca del Sol en enero!
+
+@ 4.14 | Por qué la Luna cambia de forma
+El Sol siempre ilumina la mitad de la Luna. Mientras la Luna gira alrededor de la Tierra cada mes, vemos partes distintas de esa mitad brillante. Esas son las fases de la Luna.
+
+@ 4.15 | El lado oculto de la Luna
+La Luna gira sobre sí misma exactamente una vez cada vez que da una vuelta a la Tierra. Por eso siempre nos muestra la misma cara. Nadie vio el lado lejano hasta que una nave espacial lo fotografió en 1959.
+
+@ 4.18 | La Luna mueve el océano
+La gravedad de la Luna jala los océanos de la Tierra y forma dos bultos de agua. Cuando la Tierra gira y pasa por ellos, el mar sube y baja. Por eso la mayoría de las playas tienen dos mareas altas al día.
+! Estas dos fotos muestran el mismo lugar de la bahía de Fundy, en Canadá, con marea alta y con marea baja.
+
+@ 4.23 | Cuando el día se vuelve noche
+En un eclipse solar total, la Luna se desliza exactamente delante del Sol. El cielo se oscurece y aparece la corona, la fantasmal atmósfera exterior del Sol.
+! El Sol es unas 400 veces más ancho que la Luna, pero también está unas 400 veces más lejos. ¡Por eso parecen del mismo tamaño!
+
+@ 4.4 | La prueba de que la Tierra gira
+Un péndulo de Foucault es una bola pesada que se balancea colgada de un cable largo. A lo largo del día, su balanceo parece girar poco a poco. ¡En realidad, el péndulo mantiene su dirección y la Tierra gira debajo de él!
+
+@ 4.12 | Un calendario de piedra
+Stonehenge, en Inglaterra, se construyó hace miles de años. Sus piedras gigantes se alinean con el Sol y la Luna en momentos especiales del año. Los pueblos antiguos usaban el cielo como calendario.
+
+@vs 4.24 | Eclipse solar vs. eclipse lunar
+A | ☀️ Eclipse solar | La Luna pasa entre el Sol y la Tierra y tapa el Sol. Solo pueden verlo las personas que están en la sombra de la Luna.
+B | 🌕 Eclipse lunar | La Tierra pasa entre el Sol y la Luna, y la sombra de la Tierra cubre la Luna. Pueden verlo todos los que están en el lado nocturno de la Tierra.
+= Solar: la Luna tapa el Sol. Lunar: la sombra de la Tierra esconde la Luna.
+
+@ 4.1 | Verano en diciembre
+En esta foto, tomada desde el transbordador espacial el 9 de diciembre de 1993, la Tierra aparece suspendida sobre el telescopio espacial Hubble. La tierra rojiza es Australia. Allí es verano en este día de diciembre, porque las estaciones en la mitad sur de la Tierra son las opuestas a las de la mitad norte.
+! El tamaño y la forma de Australia se ven raros porque la foto se tomó con un lente especial de ojo de pez.
+
+@ 2.19 | "Y sin embargo se mueve"
+Se cuenta una historia sobre Galileo. Acababa de retractarse de su enseñanza de que la Tierra gira y da vueltas alrededor del Sol. Al salir de la sala, se dice que susurró: "Y sin embargo se mueve".
+! Los historiadores no están seguros de que la historia sea cierta. Pero Galileo sin duda sabía que la Tierra estaba en movimiento.
+
+@vs 4.2 | Latitud vs. longitud
+A | ↕️ Latitud | Tu ubicación de norte a sur. Es el número de grados que te separan del ecuador, de 0° a 90°. El Polo Norte está a 90° N.
+B | ↔️ Longitud | Tu ubicación de este a oeste. Es el número de grados al este o al oeste de la línea que pasa por Greenwich, Inglaterra, de 0° a 180°.
+= Con estos dos números puedes encontrar cualquier lugar en un globo terráqueo. Washington, DC, está a 38° N y 77° W.
+
+@ 4.3 | Donde empieza la longitud
+La longitud se cuenta desde una línea llamada primer meridiano. Pasa por Greenwich, Inglaterra. ¡Cada país quería que la línea pasara por su propia capital! Hicieron falta muchas reuniones para que los países del mundo se pusieran de acuerdo.
+! En el Real Observatorio de Greenwich, los turistas pueden pararse con un pie a cada lado de la línea exacta.
+
+@ 4.3 | ¿Por qué Greenwich?
+En Greenwich estaba el antiguo Real Observatorio. Se eligió para la línea cero de la longitud porque quedaba entre la Europa continental y Estados Unidos. También fue allí donde se desarrolló gran parte del método para medir la longitud en el mar.
+
+@ 4.9 | El lugar sin este ni oeste
+En casi cualquier punto de la Tierra, el norte, el sur, el este y el oeste están claros, aunque nuestro planeta sea redondo. El este es la dirección hacia la que gira la Tierra, y el oeste es la dirección opuesta. Las únicas excepciones están exactamente en el Polo Norte y en el Polo Sur. Allí, el este y el oeste no están claros, porque los puntos que están exactamente en los polos no giran.
+
+@ 2.3 | Un mapa para el cielo
+Los astrónomos encuentran cosas en el cielo de una forma parecida a como encontramos lugares en la Tierra. En vez de latitud y longitud, usan declinación y ascensión recta. La declinación se mide al norte o al sur del ecuador celeste, igual que la latitud se mide al norte o al sur del ecuador de la Tierra.
+! Polaris, la estrella que está cerca del polo norte celeste, tiene una declinación de casi +90°.
+
+@ 2.4 | Posiciones del cielo medidas en horas
+La ascensión recta es como la longitud del cielo. ¡Se puede dar en grados o en unidades de tiempo! El cielo parece dar una vuelta alrededor de la Tierra una vez al día, así que los 360° del cielo se pueden igualar a 24 horas.
+! Cada 15° de cielo equivalen a 1 hora de tiempo.
+
+@ 2.3 | El foco dentro de la Tierra
+Esta es una forma de imaginar las líneas que los astrónomos dibujan en el cielo. Imagina que la Tierra es una bola transparente con sus polos, su ecuador y otras líneas del mapa pintadas con pintura oscura. Ahora imagina un foco muy brillante en el centro. Las líneas pintadas proyectarían sombras oscuras en el cielo que nos rodea. Esas sombras son las líneas del mapa del cielo.
+
+@ 4.4 | El péndulo gigante de Foucault
+En 1851, el físico francés Jean Foucault colgó un péndulo de 60 metros de largo de la cúpula del Panteón de París. Su peso tenía una masa de unos 25 kilogramos. Lo puso a oscilar de manera uniforme. Después de unos minutos, pudo ver que la dirección de su vaivén iba girando.
+! No era el péndulo lo que se movía de lugar. La Tierra giraba debajo de él.
+
+@ 2.5 | El cielo o la Tierra: ¿cuál gira?
+Las estrellas salen y se ponen cada noche. Eso podría pasar si el cielo girara alrededor de una Tierra quieta, o si la Tierra misma girara. Desde el siglo XVII, se acepta en general que es la Tierra la que gira. Pero una demostración clara no llegó hasta el siglo XIX, con el péndulo de Foucault.
+! Hoy puedes encontrar péndulos como ese en muchos museos de ciencias y planetarios.
+
+@ 4.5 | Solo un 3 por ciento
+Mucha gente ha creído que el verano llega cuando la Tierra está más cerca del Sol. Suena razonable. Pero la distancia de la Tierra al Sol cambia solo cerca de un 3% durante el año. Eso no alcanza para cambiar de verdad cuánto nos calienta el Sol.
+! Y si la distancia fuera la causa, ¿por qué las dos mitades de la Tierra tendrían estaciones opuestas?
+
+@ 4.5 | Siempre apunta hacia el mismo lado
+El eje de la Tierra está inclinado 23.5°, y apunta hacia la misma dirección del cielo durante todo el año. Por eso, en junio la mitad norte de la Tierra se inclina hacia el Sol. En diciembre lo hace la mitad sur. En septiembre y marzo, la Tierra se inclina "de lado", y las dos mitades reciben la misma cantidad de sol.
+
+@ 4.6 | El truco de la linterna
+Apunta una linterna de frente a una pared y verás una mancha de luz fuerte y brillante. Sostén la linterna inclinada y la mancha se extiende. La luz del Sol funciona igual. Cuando tu mitad de la Tierra se inclina hacia el Sol, la luz solar llega al suelo de forma más directa y lo calienta mejor.
+! En invierno el Sol está bajo en el cielo. Sus rayos se reparten sobre un área mucho más grande, así que calientan menos el suelo.
+
+@ 4.7 | Más horas para calentar
+En verano, el Sol también pasa más tiempo sobre el horizonte. En junio sube alto en el cielo y se queda arriba hasta 15 horas en Estados Unidos. Así, el Sol nos calienta con rayos más directos, y tiene más tiempo para hacerlo cada día.
+! En diciembre, Estados Unidos y el sur de Europa pueden recibir solo 9 o 10 horas de sol al día.
+
+@vs 4.8 | 21 de junio vs. 21 de diciembre
+A | ☀️ Cerca del 21 de junio | El Sol ilumina de forma más directa la mitad norte de la Tierra. El Polo Norte tiene sol durante 24 horas. Los días son más largos en el norte.
+B | ❄️ Cerca del 21 de diciembre | Ahora la mitad sur recibe el sol más directo. El Polo Norte tiene 24 horas de noche. Los días son más largos en el sur y más cortos en el norte.
+= Estas dos fechas se llaman solsticios. El día exacto puede caer uno o dos días antes o después, según el año.
+
+@ 4.8 | El Sol justo sobre tu cabeza
+Cerca del 21 de junio, el Sol pasa justo sobre la cabeza al mediodía para la gente que está en la latitud 23° N, cerca de Hawái, por ejemplo. Esta latitud se llama Trópico de Cáncer.
+! Cerca del 21 de diciembre, pasa lo mismo en la latitud 23° S. Esa línea se llama Trópico de Capricornio.
+
+@ 4.8 | La tierra del Sol de medianoche
+Cerca del 21 de junio, la inclinación de la Tierra permite que el Sol ilumine todo el contorno del Polo Norte. Todos los lugares que están a menos de 23° del polo tienen sol durante 24 horas completas. El borde de esa región, a 67° N, se llama Círculo Polar Ártico.
+! Ese mismo día, los lugares dentro del Círculo Polar Antártico, alrededor del Polo Sur, no ven el Sol en absoluto.
+
+@ 4.8 | Seis meses de luz
+En el Polo Norte, el Sol sale cerca del 21 de marzo y no se pone hasta cerca del 21 de septiembre. Cada año hay 6 meses de sol en cada polo, seguidos de 6 meses de oscuridad.
+
+@ 4.7 | Día y noche iguales
+A mitad de camino entre los solsticios, cerca del 21 de marzo y del 21 de septiembre, el Sol no favorece a ninguna de las dos mitades de la Tierra. Todos los lugares de la Tierra reciben entonces más o menos 12 horas de sol y 12 horas de noche.
+! Los puntos del cielo donde está el Sol en esas fechas se llaman equinoccios de primavera y de otoño.
+
+@ 8.2 | Estaciones hechas de lluvia
+Cerca del ecuador, todas las estaciones se parecen mucho. Todos los días del año, el Sol está arriba cerca de la mitad del tiempo. La gente que vive allí define las estaciones por la cantidad de lluvia, con una estación lluviosa y una estación seca, y no por la cantidad de luz solar.
+! A medida que viajas hacia el norte o hacia el sur desde el ecuador, las estaciones se vuelven más marcadas.
+
+@ 4.12 | Fiestas para el Sol
+Muchas culturas antiguas hacían celebraciones especiales cerca del solsticio de verano para festejar los días más largos. Para saber cuál era el día correcto, la gente tenía que llevar la cuenta de la duración de los días y de cuánto se había movido el Sol hacia el norte.
+! Tú también puedes hacerlo. Durante varias semanas, observa desde el mismo lugar por dónde sale o se pone el Sol comparado con un punto de referencia.
+
+@ 4.12 | Que vuelva la luz
+Muchas culturas que crecieron a cierta distancia al norte del ecuador tienen una celebración cerca del 21 de diciembre, cuando los días son más cortos. Hace mucho tiempo, esta solía ser una época para juntarse con la familia y los amigos, compartir comida y pedir a los dioses que devolvieran la luz y el calor.
+! Stonehenge, en Inglaterra, es probablemente una de las construcciones que la gente hizo para saber cuándo se acercaba el día más corto.
+
+@ 4.5 | ¿Y si la Tierra se inclinara menos?
+Si la Tierra estuviera menos inclinada, las estaciones serían menos extremas. A lo largo del año, la duración del día y lo directa que llega la luz solar cambiarían muy poco, y el camino diario del Sol en el cielo no variaría mucho.
+
+@ 5.13 | Ver más allá del horizonte
+El aire de la Tierra desvía la luz. Esto tiene un efecto curioso: nos deja ver un poquito "más allá del horizonte". Por eso, y porque el Sol es un disco y no un punto, el Sol parece salir más temprano y ponerse más tarde de lo que lo haría si la Tierra no tuviera aire.
+! En los polos de la Tierra, el Sol se puede ver más de una semana antes de que llegue al ecuador celeste.
+
+@ 2.2 | Por qué no oscurece justo después de la puesta del Sol
+El aire dispersa la luz. Por eso nos llega algo de resplandor, llamado crepúsculo, incluso cuando el Sol está debajo del horizonte.
+! Los astrónomos dicen que el crepúsculo de la mañana empieza cuando el Sol está 18° debajo del horizonte.
+
+@ 4.6 | Por qué junio no es el mes más caluroso
+El 21 de junio es el día más largo en la mitad norte de la Tierra, pero no el más caluroso. Los meses más calurosos allí son julio y agosto. El aire y el agua que cubren la Tierra no se calientan al instante.
+! Un estanque no está tibio en el momento en que sale el Sol. Está más tibio al final de la tarde, después de haber tenido tiempo de absorber el calor del Sol.
+
+@vs 4.10 | Día solar vs. día sideral
+A | ☀️ Día solar | El tiempo que tarda la Tierra en dar una vuelta comparada con el Sol. Nuestros relojes se ajustan a él.
+B | ⭐ Día sideral | El tiempo que tarda la Tierra en dar una vuelta comparada con las estrellas. Los astrónomos lo usan para planear sus observaciones.
+= El día solar es unos 4 minutos más largo. En un día, la Tierra también avanza en su camino alrededor del Sol, así que debe girar un poquito más para que el Sol vuelva a estar en el mismo lugar.
+
+@ 2.8 | Las estrellas salen 4 minutos antes cada día
+Como nuestros relojes siguen al Sol, cada estrella sale 4 minutos antes cada día. Eso suma unas 2 horas al mes. Así, una constelación que sale al atardecer en invierno saldrá al amanecer cuando llegue el verano, y no será fácil verla en el cielo nocturno.
+
+@ 4.7 | Qué significan a.m. y p.m.
+El meridiano es una línea imaginaria que cruza el cielo y pasa justo sobre tu cabeza. En la primera mitad del día, el Sol todavía no ha llegado a ella. Esas horas son a.m., la abreviatura de "ante meridiem", que significa antes del mediodía. Las horas siguientes son p.m., "post meridiem".
+
+@ 4.10 | El problema de los relojes de sol
+La hora que se mide por la posición real del Sol es la que muestra un reloj de sol. Probablemente fue la primera forma en que los pueblos antiguos midieron el tiempo. Pero no avanza de manera pareja. La duración exacta de un día según el Sol cambia un poco durante el año.
+! Una razón: la velocidad de la Tierra cambia un poco mientras recorre su órbita ovalada.
+
+@ 4.11 | Cada pueblo tenía su propia hora
+El mediodía es el momento en que el Sol está más alto en el cielo. Como la Tierra es redonda, ese momento llega a horas distintas a medida que te mueves hacia el este o hacia el oeste. Hasta casi el final del siglo XIX, cada ciudad y cada pueblo de Estados Unidos tenía su propia hora local.
+! Con esa clase de hora, Oyster Bay, en Long Island, está unos 1.6 minutos adelantada con respecto a la cercana Manhattan.
+
+@ 4.11 | Los trenes cambiaron los relojes
+Con los ferrocarriles y el telégrafo, quedó claro que hacía falta alguna norma común. En 1883, Estados Unidos se dividió en cuatro husos horarios estándar. Todos los que están dentro de un huso tienen la misma hora.
+! Para 1900, la mayor parte del mundo usaba el sistema de 24 husos horarios.
+
+@ 4.11 | Rarezas de los husos horarios
+Casi todos los países han adoptado uno o más husos horarios estándar. La India eligió medio huso: su hora está a 5.5 horas de la hora de Greenwich. China usa oficialmente un solo huso horario, así que todos los relojes de ese país marcan la misma hora.
+! En el Tíbet, el Sol sale cuando los relojes, que marcan la hora de Pekín, dicen que ya es media mañana.
+
+@ 4.7 | ¿El horario de verano ahorra luz?
+El horario de verano es simplemente la hora estándar de un lugar más 1 hora. Muchos lugares lo usan en primavera y verano para alargar la luz del Sol hacia las horas de la tarde.
+! No "ahorra" nada de luz. La cantidad de luz solar no depende de lo que hagamos con nuestros relojes.
+
+@ 4.11 | El viajero que ganó un día
+Imagina que viajas hacia el este hasta dar la vuelta completa al mundo. En cada nuevo huso horario adelantas tu reloj una hora. Cuando llegas a casa, lo has adelantado 24 horas completas. ¡Has ganado un día con respecto a la gente que se quedó en casa!
+! La solución es la línea internacional de cambio de fecha. Por acuerdo, allí la fecha del calendario cambia un día.
+
+@ 4.11 | La línea en el océano
+La línea internacional de cambio de fecha baja por el medio del océano Pacífico, más o menos a lo largo de la línea de 180° de longitud. Está puesta donde la superficie de la Tierra es casi toda agua, para que los vecinos no tengan días distintos.
+! La línea se desvía un poco en algunos lugares para no cortar grupos de islas ni Alaska.
+
+@ 9.16 | Tres ritmos que no encajan
+Nuestro calendario se construye con el día (una vuelta de la Tierra), el mes (un ciclo de las formas de la Luna) y el año (un viaje de la Tierra alrededor del Sol). El problema es que ninguno cabe un número exacto de veces en otro. El mes dura 29.5306 días. El año dura 365.2422 días.
+! Este es el desafío histórico del calendario. Distintas culturas lo resolvieron de distintas maneras.
+
+@ 4.13 | Un calendario para contar días
+Los mayas de América Central florecieron hace más de mil años. Su calendario era un sistema para llevar la cuenta de los días que pasaban y para contar el tiempo muy lejos hacia el pasado o el futuro. No intentaron hacerlo coincidir exactamente con la duración del año ni con la del mes de la Luna.
+! Este observatorio maya, llamado El Caracol, es de alrededor del año 1000.
+
+@ 7.11 | Júpiter y el Año del Dragón
+Los antiguos chinos crearon un calendario especialmente complejo. Además de los movimientos de la Tierra y de la Luna, incluyeron el ciclo de unos 12 años del planeta Júpiter.
+! Parte de ese sistema sigue vivo en el ciclo de 12 "años": el Año del Dragón, el Año del Cerdo y así sucesivamente.
+
+@ 2.15 | El año bisiesto de César
+El calendario juliano fue introducido por Julio César. Los romanos le dieron a cada año 365 días, menos a uno de cada cuatro. Ese, el año bisiesto, recibía un día extra. El año promedio duraba entonces 365.25 días, bastante cerca del valor real de 365.2422.
+
+@ 9.16 | Calendarios que siguen a la Luna
+Los romanos abandonaron la tarea casi imposible de basar su calendario en la Luna además del Sol. Pero los calendarios lunares se siguieron usando en otras culturas. Los calendarios islámicos, por ejemplo, todavía son sobre todo lunares y no solares.
+! En el nuestro queda una huella de los antiguos calendarios de la Luna: nuestros meses duran en promedio unos 30 días.
+
+@ 4.5 | Once minutos de más
+El año promedio del calendario juliano era distinto del año real por unos 11 minutos. Es muy poco, pero a lo largo de los siglos se fue sumando. Para 1582, el primer día de la primavera caía el 11 de marzo y no el 21 de marzo.
+
+@ 2.15 | Los diez días que desaparecieron
+Para arreglar el calendario, el papa Gregorio XIII le quitó 10 días. Por orden suya, el día siguiente al 4 de octubre de 1582 pasó a ser el 15 de octubre.
+! El calendario corregido se llama calendario gregoriano.
+
+@ 4.5 | La regla del 400
+El papa Gregorio también cambió la regla de los años bisiestos. Los años que cierran un siglo son bisiestos solo si se pueden dividir entre 400. Por eso 1700, 1800 y 1900 no fueron años bisiestos, pero 1600 y 2000 sí.
+! Con esta regla, el calendario es correcto con un error de cerca de 1 día en 3300 años.
+
+@ 2.15 | "¡Devuélvannos nuestros días!"
+Los países católicos usaron enseguida el nuevo calendario gregoriano. Inglaterra y sus colonias americanas no cambiaron hasta 1752. Ese año, después del 2 de septiembre vino el 14 de septiembre. Hubo disturbios, y la gente exigía que le devolvieran sus 12 días.
+! Rusia esperó hasta la época de la revolución bolchevique. Para entonces, tuvo que quitar 13 días.
+
+@ 9.17 | Luz prestada
+Después del Sol, la Luna es el objeto más brillante y más fácil de notar en el cielo. Pero la Luna no brilla con energía propia. Solo resplandece con la luz del Sol que refleja. Su superficie oscura y rocosa no emite luz propia.
+
+@ 4.14 | No es la sombra de la Tierra
+Incluso hoy, mucha gente piensa que las formas cambiantes de la Luna se deben de algún modo a la sombra de la Tierra. No es así. En todas las posiciones, la Luna está mitad iluminada y mitad oscura, como debe estar una pelota a la luz del Sol. Lo que cambia es qué parte de la Luna mira hacia la Tierra.
+! Los momentos en que la sombra de la Tierra sí cae sobre la Luna se llaman eclipses lunares.
+
+@ 4.14 | Haz tus propias fases de la Luna
+Prueba esto. En un cuarto completamente oscuro, párate a unos 6 pies frente a una lámpara brillante. Sostén una pelota pequeña, como una pelota de tenis o una naranja. Tu cabeza es la Tierra, la lámpara es el Sol y la pelota es la Luna. Mueve la pelota alrededor de tu cabeza y observa.
+! Verás en la pelota fases iguales a las de la Luna.
+
+@ 4.14 | La Luna que no puedes ver
+Se dice que la Luna es "nueva" cuando está más o menos en la misma dirección del cielo que el Sol. Su lado brillante mira hacia el otro lado y su lado oscuro mira hacia nosotros. En esta fase, la Luna es invisible para nosotros.
+! La luna nueva sale al amanecer y se pone al atardecer.
+
+@vs 4.14 | Cuarto creciente vs. cuarto menguante
+A | 🌓 Cuarto creciente | Cerca de una semana después de la luna nueva. La Luna ha recorrido un cuarto de su órbita. Sale cerca del mediodía y se pone cerca de la medianoche.
+B | 🌗 Cuarto menguante | Cerca de una semana después de la luna llena. La Luna ha recorrido tres cuartos de su órbita. Sale cerca de la medianoche y se pone cerca del mediodía.
+= La palabra "cuarto" indica cuánto de su órbita ha recorrido la Luna, no cuánto de ella está iluminado. En las dos fases vemos iluminada la mitad de la cara de la Luna.
+
+@ 9.16 | Despierta toda la noche
+Cuando hay luna llena, la Luna está en el lado del cielo opuesto al Sol. Así que hace lo contrario de lo que hace el Sol. Sale al atardecer, se queda en el cielo toda la noche y se pone al amanecer. Está en su punto más alto del cielo a la medianoche.
+! El vampiro Drácula tiene el mismo horario: se levanta al atardecer y debe estar de vuelta en su ataúd al amanecer.
+
+@ 4.14 | La Luna jorobada
+Durante la semana que sigue al cuarto creciente, vemos cada vez más de la mitad de la Luna iluminada por el Sol. Esta fase se llama gibosa creciente. Creciente significa que crece. Gibosa viene de la palabra latina "gibbus", que significa joroba.
+
+@ 7.15 | ¿Locura de luna llena?
+Las creencias populares dicen que la gente se porta de forma más alocada cuando hay luna llena. Hasta la palabra "lunático" viene de la Luna. Pero estudios con miles de registros de salas de urgencias de hospitales y de archivos de la policía no muestran ninguna relación entre cómo se porta la gente y las fases de la Luna.
+! La mayoría de los investigadores piensa que simplemente es más probable que notemos o recordemos conductas raras bajo una Luna brillante que está arriba toda la noche.
+
+@ 9.17 | Más tarde cada noche
+La Luna se mueve hacia el este por el cielo en su camino mensual. Por eso, sale cada día más y más tarde. El retraso de un día al siguiente es en promedio de unos 50 minutos.
+! Incluso en una sola noche, puedes ver cómo la Luna avanza poco a poco hacia el este entre las estrellas. Recorre su propio ancho en un poco menos de 1 hora.
+
+@ 9.2 | Dos clases de mes
+Medida con respecto a las estrellas, la Luna da una vuelta a la Tierra en un poco más de 27 días. Pero sus formas se repiten, de luna llena a luna llena, aproximadamente cada 29.5 días. La diferencia se debe al movimiento de la propia Tierra alrededor del Sol. La Luna debe dar más de una vuelta completa alrededor de la Tierra, que también se mueve, para volver a la misma fase.
+
+@ 2.14 | Siete errantes, siete días
+En la cultura occidental, los siete días de la semana llevan los nombres de los siete "errantes" que los antiguos veían en el cielo: el Sol, la Luna y los cinco planetas que se pueden ver sin telescopio. En inglés, Sunday (día del Sol), Monday (día de la Luna) y Saturday (día de Saturno) son fáciles de reconocer.
+! Los otros días en inglés llevan los nombres de las versiones nórdicas de los dioses romanos que dieron su nombre a los planetas.
+
+@ 10.13 | El martes es de Marte
+En los idiomas más cercanos al latín, es más fácil oír los planetas en los nombres de los días. En español, martes viene de Marte y miércoles, de Mercurio. En italiano, el jueves es giovedi, por Júpiter (o Jove). En francés, el viernes es vendredi, por Venus.
+
+@ 11.2 | ¿Por qué siete días?
+La semana no parece depender de los movimientos del cielo. Su duración quizá se basó en el tiempo que pasa entre los cuartos de la Luna. No hay ninguna razón para que una semana tenga siete días y no cinco u ocho.
+! Si viviéramos en un sistema planetario donde se pudieran ver más planetas sin telescopio, bien podríamos haber tenido ocho días a la semana.
+
+@ 4.15 | Pruébalo: gira alrededor de un amigo
+Ponte frente a un amigo. Ahora camina en círculo alrededor de tu amigo, y da un giro completo con los hombros exactamente en el tiempo que tardas en dar una vuelta. Estarás mirando a tu amigo todo el camino. Así se mueve la Luna alrededor de la Tierra.
+! Los científicos llaman a esto rotación sincrónica. Nuestra Luna no es el único mundo que lo hace.
+
+@ 9.2 | No existe el "lado oscuro" de la Luna
+A veces la gente llama "lado oscuro" a la cara de atrás de la Luna. Eso es un malentendido. La Luna rota, así que el Sol sale y se pone en todos sus lados. La cara de atrás no está oscura más seguido que la cara de adelante.
+
+@ 4.17 | Una pista en la salida de la Luna
+Cualquiera que viva cerca del mar sabe que las mareas suben y bajan dos veces al día. Desde muy temprano en la historia, estaba claro que las mareas debían de estar relacionadas con la Luna. Cada día, la marea alta llega más tarde, con el mismo retraso que la salida de la Luna.
+! Una buena explicación tuvo que esperar a la teoría de la gravedad, que aportó Newton.
+
+@ 4.16 | La Tierra se estira
+La Tierra es grande, así que sus partes no están todas a la misma distancia de la Luna. El lado más cercano a la Luna es atraído con más fuerza que el centro de la Tierra, y el centro es atraído con más fuerza que el lado más lejano. Estas diferencias tienden a estirar un poco la Tierra, con su lado largo apuntando hacia la Luna.
+! Hasta la Tierra sólida cambia de forma, pero solo unos 20 centímetros como máximo.
+
+@ 4.17 | El agua fluye, no se levanta
+La Luna no levanta el océano "lejos de la Tierra", y tampoco aprieta ni estira el agua. Las mareas se deben a que el agua realmente fluye sobre la superficie de la Tierra. Fluye hacia dos regiones, una debajo de la Luna y otra en el lado opuesto de la Tierra, y allí se acumula y queda más profunda.
+
+@vs 4.19 | Mareas vivas vs. mareas muertas
+A | 🌊 Mareas vivas | En luna nueva y en luna llena, el Sol y la Luna están alineados. Sus mareas se suman y son más grandes de lo normal.
+B | 〰️ Mareas muertas | En cuarto creciente y en cuarto menguante, la Luna está en ángulo recto con respecto al Sol. Las mareas del Sol anulan en parte las de la Luna, así que las mareas son más bajas de lo habitual.
+= El Sol también produce mareas, pero su efecto es menos de la mitad del de la Luna. En inglés, las mareas vivas se llaman "spring tides", y "spring" aquí no es la estación (la primavera). Viene de la idea de que las mareas más altas "brotan" hacia arriba.
+
+@ 4.18 | Por qué las mareas cambian de un lugar a otro
+Las mareas reales son complicadas. La tierra firme estorba al agua que fluye. Los océanos rozan contra su fondo. La profundidad del mar varía, y el viento sopla. Por eso algunos lugares tienen mareas muy pequeñas, mientras que en otros las mareas enormes se vuelven atracciones turísticas.
+! Las tablas de mareas se tienen que calcular para cada lugar. Un solo conjunto de predicciones no sirve para todo el planeta.
+
+@ 8.4 | El día se está alargando
+El agua de las mareas, al rozar sobre la superficie de la Tierra, gasta una enorme cantidad de energía. A lo largo de mucho tiempo, este roce está frenando el giro de la Tierra. Nuestro día se alarga unos 0.002 segundos cada siglo.
+! Parece muy poco, pero esos cambios tan pequeños se suman a lo largo de millones y miles de millones de años.
+
+@ 4.20 | George Darwin
+George Darwin era hijo del naturalista Charles Darwin. Estudió derecho durante seis años, pero nunca trabajó como abogado. Volvió a la ciencia y llegó a ser profesor en la Universidad de Cambridge. Hace más de un siglo, calculó lo que las mareas le hacen al sistema Tierra-Luna: la Luna se irá alejando lentamente de la Tierra en espiral.
+
+@ 9.1 | La Luna se está alejando
+Los astronautas del Apolo 11 colocaron espejos en la Luna. Las mediciones hechas con ellos muestran que la Luna se aleja de la Tierra 3.8 centímetros por año. Esto confirmó los cálculos de George Darwin.
+! A medida que la Luna se aleje, dará sus vueltas con menos rapidez, así que el mes se hará más largo.
+
+@ 12.24 | Un mes tan largo como un día
+Dentro de miles de millones de años, el día de la Tierra y el mes durarán lo mismo: unos 47 de nuestros días actuales. Entonces la Luna se quedará en el cielo sobre el mismo punto de la Tierra. Algunas partes de la Tierra verán la Luna y otras no la verán nunca.
+! Esto ya pasa con Plutón y su luna Caronte.
+
+@ 4.23 | Una época afortunada para vivir
+Vivimos en una época en que la Luna se ve casi del mismo tamaño que el Sol en nuestro cielo. Es una coincidencia, y no va a durar. A medida que la Luna se aleje de la Tierra, llegará el día en que ya no se podrán ver eclipses totales de Sol desde la Tierra.
+
+@vs 4.21 | Umbra vs. penumbra
+A | ⚫ Umbra | La parte en forma de cono de una sombra, donde es más oscura.
+B | 🌫️ Penumbra | La región de oscuridad más clara y borrosa que rodea a la umbra.
+= Tanto la sombra de la Tierra como la de la Luna tienen estas dos partes. Los eclipses más espectaculares ocurren cuando algo entra en la umbra.
+
+@ 4.24 | ¿Por qué no hay un eclipse cada mes?
+La órbita de la Luna está inclinada unos 5° comparada con la órbita de la Tierra alrededor del Sol. Imagina dos aros de hula-hula con el mismo centro, uno un poco inclinado. En la mayoría de los meses, la Luna pasa por encima o por debajo de la alineación y no hay eclipse.
+! Los dos caminos se cruzan dos veces al año. Entonces es "temporada de eclipses", y los eclipses son posibles.
+
+@ 4.21 | El eclipse de anillo
+Los tamaños del Sol y de la Luna en nuestro cielo cambian un poco cuando cambian sus distancias a la Tierra. Gran parte del tiempo, la Luna se ve un poco más pequeña que el Sol y no puede taparlo por completo, ni siquiera cuando los dos se alinean perfectamente. Entonces se ve un anillo de luz alrededor de la Luna oscura.
+! Esto se llama eclipse anular.
+
+@vs 4.22 | Eclipse solar total vs. parcial
+A | 🌑 Total | Estás en la pequeña zona cubierta por la punta de la sombra más oscura de la Luna. Durante unos minutos, no puedes ver el Sol en absoluto.
+B | 🌘 Parcial | Estás en la zona más grande cubierta por la sombra más clara. Ves solo una parte del Sol tapada por la Luna.
+= El mismo eclipse puede ser total para unas personas y parcial para otras. Depende de dónde estés.
+
+@ 4.22 | Una sombra que corre por la Tierra
+Durante un eclipse solar total, la punta de la sombra de la Luna recorre la Tierra hacia el este a unos 1500 kilómetros por hora. Sigue una franja delgada llamada trayectoria del eclipse. La sombra no tarda mucho en pasar por un lugar.
+! El tiempo en que el Sol está totalmente oculto puede ser apenas un breve instante. Nunca puede durar más de unos 7 minutos.
+
+@ 4.25 | Cuando las gallinas se acuestan de día
+En los pocos minutos justo antes de que el Sol quede totalmente cubierto, el cielo se oscurece de forma notable. Algunas flores se cierran, y las gallinas pueden irse a dormir. Los animales y las personas pueden confundirse con ese crepúsculo tan extraño.
+! Durante el eclipse total, el cielo está lo bastante oscuro para que se vean los planetas, y por lo general también las estrellas más brillantes.
+
+@ 4.23 | La corona escondida del Sol
+La corona es la atmósfera exterior del Sol. Está hecha de gases muy poco densos que se extienden millones de millas en todas direcciones. Normalmente no podemos verla, porque su luz es débil comparada con la luz de las capas del Sol que están debajo. Se ve solo cuando la Luna tapa el disco brillante del Sol en un eclipse total.
+
+@ 15.2 | ¡Protege tus ojos!
+Es extremadamente peligroso mirar directamente al Sol. Incluso una mirada breve puede dañar tus ojos. Cuando la Luna cubre una parte del Sol, la parte descubierta es tan peligrosa como siempre. Usa lentes hechos especialmente para eclipses.
+! Los lentes de sol, el vidrio ahumado y muchos otros filtros caseros NO son seguros.
+
+@ 4.21 | Una forma segura de mirar
+Haz un agujero pequeño, de cerca de 1 milímetro de ancho, en un pedazo de cartón. Sostén el cartón a varios pies por encima de una superficie clara, como una hoja de papel blanco, con el agujero "apuntando" al Sol. El agujero forma en el papel una imagen borrosa, pero suficientemente buena, del Sol eclipsado.
+! Un colador de cocina también es un excelente proyector de agujeritos.
+
+@ 4.21 | Cientos de soles diminutos
+Durante un eclipse parcial, en la época adecuada del año, los espacios diminutos entre las hojas de un árbol pueden funcionar como agujeritos. Cada uno forma una pequeña imagen del Sol en una pared o en la acera.
+! Ver cientos de pequeños soles en forma de medialuna bailando con la brisa puede ser fascinante.
+
+@ 4.23 | Los cazadores de eclipses
+Un eclipse total de Sol es tan espectacular que algunas personas tienen como pasatiempo "cazar eclipses". Presumen de cuántos han visto en su vida. Gran parte de la superficie de la Tierra es agua, así que cazar eclipses puede significar largos viajes en barco y en avión.
+
+@ 4.23 | Esconderse del eclipse
+Las viejas creencias populares dicen que los eclipses son momentos peligrosos para estar al aire libre. Eso no es cierto. Mientras no mires directamente al Sol, la parte parcial de un eclipse no es más peligrosa que estar afuera a la luz del Sol. Durante dos eclipses totales en Australia en el siglo XX, los escolares se escondieron bajo techo con la cabeza debajo de sus pupitres.
+! Qué lástima. Se perdieron lo que habría sido una de las experiencias más memorables de su vida.
+
+@ 4.25 | El gran eclipse de 2017
+El 21 de agosto de 2017, se pudo ver un eclipse total de Sol a lo largo de una gran franja de Estados Unidos. Lo vieron millones de personas de todo el país y del mundo.
+! La foto de la izquierda combina exposiciones cortas, medianas y largas. Ninguna exposición sola puede captar la enorme variedad de brillo que muestra el Sol.
+
+@ 4.25 | La Luna de color rojo cobre
+Incluso cuando la Luna está totalmente dentro de la sombra de la Tierra, todavía se ve débilmente. Por lo general se ve de un rojo cobrizo apagado. La luz que le llega es luz del Sol que se desvió hacia la sombra de la Tierra al pasar por el aire de la Tierra.
+! Las fotos de la derecha muestran un eclipse total de Luna visto sobre California el 31 de enero de 2018.
+
+@ 4.24 | El eclipse para todos
+Un eclipse de Sol se puede ver solo desde ciertas zonas de la Tierra. Un eclipse de Luna lo pueden ver todos los que están en el lado nocturno de la Tierra y pueden ver la Luna. Por eso, desde un mismo lugar, los eclipses de Luna se ven mucho más seguido que los eclipses de Sol.
+! Y como no es peligroso mirar la luna llena, todos pueden verlo completo sin preocuparse.
+
+@ 4.24 | Un espectáculo lento
+Los eclipses de Luna duran más que los eclipses de Sol. Si la Luna pasa por el centro de la sombra de la Tierra, puede quedar totalmente eclipsada hasta 1 hora y 40 minutos.
+! Los eclipses totales de Luna ocurren, en promedio, cerca de una vez cada dos o tres años.
+
+@ 4.24 | La larga sombra de la Tierra
+La sombra oscura de la Tierra mide unos 1.4 millones de kilómetros de largo. La Luna está, en promedio, a 384,000 kilómetros de distancia. A esa distancia, la sombra es lo bastante ancha para cubrir unas cuatro lunas llenas.
+! Cuando la Luna empieza a entrar en la sombra, pronto puedes ver sobre ella la forma curva de la sombra de la Tierra.
+
+@ 3.6 | Eclipses con horario
+Hace mucho tiempo, la gente se asustaba cuando el Sol o la Luna se oscurecían, por temor a que los dioses estuvieran disgustados. Hoy, gracias a lo que entendemos de la gravedad y el movimiento, los eclipses se pueden predecir con siglos de anticipación.
 
 ## Luz y telescopios | 🌈
 

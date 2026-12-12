@@ -22,81 +22,86 @@
   },
   {
    "id": 4,
+   "name": "Seasons & Eclipses",
+   "emoji": "🌗"
+  },
+  {
+   "id": 5,
    "name": "Light & Telescopes",
    "emoji": "🌈"
   },
   {
-   "id": 5,
+   "id": 6,
    "name": "Solar System",
    "emoji": "🪐"
   },
   {
-   "id": 6,
+   "id": 7,
    "name": "Earth & Moon",
    "emoji": "🌍"
   },
   {
-   "id": 7,
+   "id": 8,
    "name": "Mars & Venus",
    "emoji": "🔴"
   },
   {
-   "id": 8,
+   "id": 9,
    "name": "Giant Planets",
    "emoji": "🪐"
   },
   {
-   "id": 9,
+   "id": 10,
    "name": "Moons & Rings",
    "emoji": "🌙"
   },
   {
-   "id": 10,
+   "id": 11,
    "name": "Space Rocks",
    "emoji": "☄️"
   },
   {
-   "id": 11,
+   "id": 12,
    "name": "The Sun",
    "emoji": "☀️"
   },
   {
-   "id": 12,
+   "id": 13,
    "name": "Stars",
    "emoji": "⭐"
   },
   {
-   "id": 13,
+   "id": 14,
    "name": "Star Lives",
    "emoji": "🌟"
   },
   {
-   "id": 14,
+   "id": 15,
    "name": "Star Deaths",
    "emoji": "💥"
   },
   {
-   "id": 15,
+   "id": 16,
    "name": "Black Holes",
    "emoji": "🕳️"
   },
   {
-   "id": 16,
+   "id": 17,
    "name": "Galaxies",
    "emoji": "🌀"
   },
   {
-   "id": 17,
+   "id": 18,
    "name": "Big Bang",
    "emoji": "🎆"
   },
   {
-   "id": 18,
+   "id": 19,
    "name": "Life in Space",
    "emoji": "👽"
   },
   {
-   "id": 19,
+   "id": 20,
    "name": "Mysteries",
    "emoji": "🕵️"
   }
@@ -1110,131 +1115,6 @@
    "fig": "2.18",
    "sec": "2.5 The Birth of Modern Astronomy",
    "text": "Through a telescope, Venus changes shape like the Moon: full, half, and crescent. Galileo saw this, and it only makes sense if Venus goes around the Sun, not around Earth."
-  },
-  {
-   "id": "why-we-have-seasons",
-   "topic": 2,
-   "type": "fact",
-   "title": "Why We Have Seasons",
-   "img": "4.5.jpg",
-   "w": 975,
-   "h": 427,
-   "imgTitle": "Seasons",
-   "credit": "",
-   "fig": "4.5",
-   "sec": "4.3 The Seasons",
-   "text": "Seasons do not happen because Earth gets closer to the Sun. They happen because Earth is tilted by 23.5 degrees. When your half of Earth leans toward the Sun, you get summer.",
-   "wow": "Earth is actually closest to the Sun in January!"
-  },
-  {
-   "id": "why-the-moon-changes-shape",
-   "topic": 2,
-   "type": "fact",
-   "title": "Why the Moon Changes Shape",
-   "img": "4.14.jpg",
-   "w": 975,
-   "h": 482,
-   "imgTitle": "Phases of the Moon",
-   "credit": "credit: modification of work by NASA",
-   "fig": "4.14",
-   "sec": "4.6 Phases and Motions of the Moon",
-   "text": "The Sun always lights up half of the Moon. As the Moon circles Earth each month, we see different amounts of the bright half. Those are the Moon's phases."
-  },
-  {
-   "id": "the-moon-s-hidden-side",
-   "topic": 2,
-   "type": "fact",
-   "title": "The Moon's Hidden Side",
-   "img": "4.15.jpg",
-   "w": 859,
-   "h": 900,
-   "imgTitle": "The Moon without and with Rotation",
-   "credit": "",
-   "fig": "4.15",
-   "sec": "4.6 Phases and Motions of the Moon",
-   "text": "The Moon spins exactly once each time it goes around Earth. Because of that, the same side always faces us. Nobody saw the far side until a spacecraft photographed it in 1959."
-  },
-  {
-   "id": "the-moon-moves-the-ocean",
-   "topic": 2,
-   "type": "fact",
-   "title": "The Moon Moves the Ocean",
-   "img": "4.18.jpg",
-   "w": 975,
-   "h": 344,
-   "imgTitle": "High and Low Tides",
-   "credit": "credit a, b: modification of work by Dylan Kereluk",
-   "fig": "4.18",
-   "sec": "4.7 Ocean Tides and the Moon",
-   "text": "The Moon's gravity pulls on Earth's oceans and makes two bulges of water. As Earth spins through them, the sea rises and falls. That is why most beaches get two high tides a day.",
-   "wow": "These two photos show the same spot in Canada's Bay of Fundy at high tide and at low tide."
-  },
-  {
-   "id": "when-day-turns-to-night",
-   "topic": 2,
-   "type": "fact",
-   "title": "When Day Turns to Night",
-   "img": "4.23.jpg",
-   "w": 975,
-   "h": 425,
-   "imgTitle": "The Sun’s Corona",
-   "credit": "credit: modification of work by Lutfar Rahman Nirjhar",
-   "fig": "4.23",
-   "sec": "4.8 Eclipses of the Sun and Moon",
-   "text": "In a total solar eclipse, the Moon slides exactly in front of the Sun. The sky goes dark and the Sun's ghostly outer atmosphere, the corona, appears.",
-   "wow": "The Sun is about 400 times wider than the Moon but also about 400 times farther away, so they look the same size!"
-  },
-  {
-   "id": "proof-that-earth-spins",
-   "topic": 2,
-   "type": "fact",
-   "title": "Proof That Earth Spins",
-   "img": "4.4.jpg",
-   "w": 731,
-   "h": 487,
-   "imgTitle": "Foucault’s Pendulum",
-   "credit": "credit: Manuel M. Vicente",
-   "fig": "4.4",
-   "sec": "4.2 Earth and Sky",
-   "text": "A Foucault pendulum is a heavy ball swinging on a long wire. All day long its swing seems to slowly turn. Really, the pendulum keeps its direction and Earth turns underneath it!"
-  },
-  {
-   "id": "a-stone-calendar",
-   "topic": 2,
-   "type": "fact",
-   "title": "A Stone Calendar",
-   "img": "4.12.jpg",
-   "w": 731,
-   "h": 389,
-   "imgTitle": "Stonehenge",
-   "credit": "credit: modification of work by Adriano Aurelio Araujo",
-   "fig": "4.12",
-   "sec": "4.5 The Calendar",
-   "text": "Stonehenge in England was built thousands of years ago. Its giant stones line up with the Sun and Moon at special times of the year. Ancient people used the sky as their calendar."
-  },
-  {
-   "id": "solar-eclipse-vs-lunar-eclipse",
-   "topic": 2,
-   "type": "vs",
-   "title": "Solar Eclipse vs. Lunar Eclipse",
-   "img": "4.24.jpg",
-   "w": 975,
-   "h": 435,
-   "imgTitle": "Geometry of a Lunar Eclipse",
-   "credit": "",
-   "fig": "4.24",
-   "sec": "4.8 Eclipses of the Sun and Moon",
-   "sides": [
-    {
-     "name": "☀️ Solar eclipse",
-     "text": "The Moon moves between the Sun and Earth and blocks the Sun. Only people standing in the Moon's shadow can see it."
-    },
-    {
-     "name": "🌕 Lunar eclipse",
-     "text": "Earth moves between the Sun and Moon, and Earth's shadow covers the Moon. Everyone on the night side of Earth can see it."
-    }
-   ],
-   "sum": "Solar: the Moon blocks the Sun. Lunar: Earth's shadow hides the Moon."
   },
   {
    "id": "astronomy-vs-astrology",
@@ -3139,8 +3019,1510 @@
    "wow": "\"Nature, and nature's laws lay hid in night. God said, Let Newton be! And all was light.\""
   },
   {
-   "id": "light-is-a-wave",
+   "id": "why-we-have-seasons",
    "topic": 4,
+   "type": "fact",
+   "title": "Why We Have Seasons",
+   "img": "4.5.jpg",
+   "w": 975,
+   "h": 427,
+   "imgTitle": "Seasons",
+   "credit": "",
+   "fig": "4.5",
+   "sec": "4.3 The Seasons",
+   "text": "Seasons do not happen because Earth gets closer to the Sun. They happen because Earth is tilted by 23.5 degrees. When your half of Earth leans toward the Sun, you get summer.",
+   "wow": "Earth is actually closest to the Sun in January!"
+  },
+  {
+   "id": "why-the-moon-changes-shape",
+   "topic": 4,
+   "type": "fact",
+   "title": "Why the Moon Changes Shape",
+   "img": "4.14.jpg",
+   "w": 975,
+   "h": 482,
+   "imgTitle": "Phases of the Moon",
+   "credit": "credit: modification of work by NASA",
+   "fig": "4.14",
+   "sec": "4.6 Phases and Motions of the Moon",
+   "text": "The Sun always lights up half of the Moon. As the Moon circles Earth each month, we see different amounts of the bright half. Those are the Moon's phases."
+  },
+  {
+   "id": "the-moon-s-hidden-side",
+   "topic": 4,
+   "type": "fact",
+   "title": "The Moon's Hidden Side",
+   "img": "4.15.jpg",
+   "w": 859,
+   "h": 900,
+   "imgTitle": "The Moon without and with Rotation",
+   "credit": "",
+   "fig": "4.15",
+   "sec": "4.6 Phases and Motions of the Moon",
+   "text": "The Moon spins exactly once each time it goes around Earth. Because of that, the same side always faces us. Nobody saw the far side until a spacecraft photographed it in 1959."
+  },
+  {
+   "id": "the-moon-moves-the-ocean",
+   "topic": 4,
+   "type": "fact",
+   "title": "The Moon Moves the Ocean",
+   "img": "4.18.jpg",
+   "w": 975,
+   "h": 344,
+   "imgTitle": "High and Low Tides",
+   "credit": "credit a, b: modification of work by Dylan Kereluk",
+   "fig": "4.18",
+   "sec": "4.7 Ocean Tides and the Moon",
+   "text": "The Moon's gravity pulls on Earth's oceans and makes two bulges of water. As Earth spins through them, the sea rises and falls. That is why most beaches get two high tides a day.",
+   "wow": "These two photos show the same spot in Canada's Bay of Fundy at high tide and at low tide."
+  },
+  {
+   "id": "when-day-turns-to-night",
+   "topic": 4,
+   "type": "fact",
+   "title": "When Day Turns to Night",
+   "img": "4.23.jpg",
+   "w": 975,
+   "h": 425,
+   "imgTitle": "The Sun’s Corona",
+   "credit": "credit: modification of work by Lutfar Rahman Nirjhar",
+   "fig": "4.23",
+   "sec": "4.8 Eclipses of the Sun and Moon",
+   "text": "In a total solar eclipse, the Moon slides exactly in front of the Sun. The sky goes dark and the Sun's ghostly outer atmosphere, the corona, appears.",
+   "wow": "The Sun is about 400 times wider than the Moon but also about 400 times farther away, so they look the same size!"
+  },
+  {
+   "id": "proof-that-earth-spins",
+   "topic": 4,
+   "type": "fact",
+   "title": "Proof That Earth Spins",
+   "img": "4.4.jpg",
+   "w": 731,
+   "h": 487,
+   "imgTitle": "Foucault’s Pendulum",
+   "credit": "credit: Manuel M. Vicente",
+   "fig": "4.4",
+   "sec": "4.2 Earth and Sky",
+   "text": "A Foucault pendulum is a heavy ball swinging on a long wire. All day long its swing seems to slowly turn. Really, the pendulum keeps its direction and Earth turns underneath it!"
+  },
+  {
+   "id": "a-stone-calendar",
+   "topic": 4,
+   "type": "fact",
+   "title": "A Stone Calendar",
+   "img": "4.12.jpg",
+   "w": 731,
+   "h": 389,
+   "imgTitle": "Stonehenge",
+   "credit": "credit: modification of work by Adriano Aurelio Araujo",
+   "fig": "4.12",
+   "sec": "4.5 The Calendar",
+   "text": "Stonehenge in England was built thousands of years ago. Its giant stones line up with the Sun and Moon at special times of the year. Ancient people used the sky as their calendar."
+  },
+  {
+   "id": "solar-eclipse-vs-lunar-eclipse",
+   "topic": 4,
+   "type": "vs",
+   "title": "Solar Eclipse vs. Lunar Eclipse",
+   "img": "4.24.jpg",
+   "w": 975,
+   "h": 435,
+   "imgTitle": "Geometry of a Lunar Eclipse",
+   "credit": "",
+   "fig": "4.24",
+   "sec": "4.8 Eclipses of the Sun and Moon",
+   "sides": [
+    {
+     "name": "☀️ Solar eclipse",
+     "text": "The Moon moves between the Sun and Earth and blocks the Sun. Only people standing in the Moon's shadow can see it."
+    },
+    {
+     "name": "🌕 Lunar eclipse",
+     "text": "Earth moves between the Sun and Moon, and Earth's shadow covers the Moon. Everyone on the night side of Earth can see it."
+    }
+   ],
+   "sum": "Solar: the Moon blocks the Sun. Lunar: Earth's shadow hides the Moon."
+  },
+  {
+   "id": "summer-in-december",
+   "topic": 4,
+   "type": "fact",
+   "title": "Summer in December",
+   "img": "4.1.jpg",
+   "w": 1000,
+   "h": 421,
+   "imgTitle": "Southern Summer",
+   "credit": "credit: modification of work by NASA",
+   "fig": "4.1",
+   "sec": "4.1 Thinking Ahead",
+   "text": "In this picture, taken from the Space Shuttle on December 9, 1993, Earth hangs above the Hubble Space Telescope. The reddish land is Australia. It is summer there on this December day, because the seasons in the southern half of Earth are the opposite of those in the northern half.",
+   "wow": "Australia's size and shape look odd because the photo was taken with a special fish-eye lens."
+  },
+  {
+   "id": "but-nevertheless-it-moves",
+   "topic": 4,
+   "type": "fact",
+   "title": "\"But Nevertheless It Moves\"",
+   "img": "2.19.jpg",
+   "w": 325,
+   "h": 413,
+   "imgTitle": "Galileo Galilei (1564–1642)",
+   "credit": "",
+   "fig": "2.19",
+   "sec": "2.5 The Birth of Modern Astronomy",
+   "text": "A story is told about Galileo. He had just taken back his teaching that Earth turns and goes around the Sun. As he left the hall, he is said to have whispered, \"But nevertheless it moves.\"",
+   "wow": "Historians are not sure whether the story is true. But Galileo certainly knew that Earth was in motion."
+  },
+  {
+   "id": "latitude-vs-longitude",
+   "topic": 4,
+   "type": "vs",
+   "title": "Latitude vs. Longitude",
+   "img": "4.2.jpg",
+   "w": 472,
+   "h": 379,
+   "imgTitle": "Latitude and Longitude of Washington, DC",
+   "credit": "",
+   "fig": "4.2",
+   "sec": "4.2 Earth and Sky",
+   "sides": [
+    {
+     "name": "↕️ Latitude",
+     "text": "Your north-south location. It is the number of degrees you are from the equator, from 0° to 90°. The North Pole is at 90° N."
+    },
+    {
+     "name": "↔️ Longitude",
+     "text": "Your east-west location. It is the number of degrees east or west of the line through Greenwich, England, from 0° to 180°."
+    }
+   ],
+   "sum": "With these two numbers you can find any place on a globe. Washington, DC, is at 38° N and 77° W."
+  },
+  {
+   "id": "where-longitude-begins",
+   "topic": 4,
+   "type": "fact",
+   "title": "Where Longitude Begins",
+   "img": "4.3.jpg",
+   "w": 975,
+   "h": 407,
+   "imgTitle": "Royal Observatory in Greenwich, England",
+   "credit": "credit left: modification of work by “pdbreen”/Flickr; credit right: modification of work by Ben Sutherland",
+   "fig": "4.3",
+   "sec": "4.2 Earth and Sky",
+   "text": "Longitude is counted from a line called the Prime Meridian. It passes through Greenwich, England. Every country wanted the line to pass through its own capital! It took many meetings for the world's countries to agree.",
+   "wow": "At the Royal Observatory in Greenwich, tourists can stand with one foot on each side of the exact line."
+  },
+  {
+   "id": "why-greenwich",
+   "topic": 4,
+   "type": "fact",
+   "title": "Why Greenwich?",
+   "img": "4.3.jpg",
+   "w": 975,
+   "h": 407,
+   "imgTitle": "Royal Observatory in Greenwich, England",
+   "credit": "credit left: modification of work by “pdbreen”/Flickr; credit right: modification of work by Ben Sutherland",
+   "fig": "4.3",
+   "sec": "4.2 Earth and Sky",
+   "text": "Greenwich was the site of the old Royal Observatory. It was picked for the zero line of longitude because it lay between continental Europe and the United States. It was also where much of the method for measuring longitude at sea was worked out."
+  },
+  {
+   "id": "the-place-with-no-east-or-west",
+   "topic": 4,
+   "type": "fact",
+   "title": "The Place with No East or West",
+   "img": "4.9.jpg",
+   "w": 549,
+   "h": 331,
+   "imgTitle": "Earth on December 21",
+   "credit": "",
+   "fig": "4.9",
+   "sec": "4.3 The Seasons",
+   "text": "At almost any point on Earth, north, south, east, and west are clear, even though our planet is round. East is the direction toward which Earth turns, and west is its opposite. The only exceptions are exactly at the North and South Poles. There, east and west are not clear, because points exactly at the poles do not turn."
+  },
+  {
+   "id": "a-map-for-the-sky",
+   "topic": 4,
+   "type": "fact",
+   "title": "A Map for the Sky",
+   "img": "2.3.jpg",
+   "w": 975,
+   "h": 719,
+   "imgTitle": "Circles on the Celestial Sphere",
+   "credit": "",
+   "fig": "2.3",
+   "sec": "2.2 The Sky Above",
+   "text": "Astronomers find things in the sky much as we find places on Earth. Instead of latitude and longitude, they use declination and right ascension. Declination is measured north or south of the celestial equator, just as latitude is measured north or south of Earth's equator.",
+   "wow": "Polaris, the star near the north celestial pole, has a declination of almost +90°."
+  },
+  {
+   "id": "sky-positions-measured-in-hours",
+   "topic": 4,
+   "type": "fact",
+   "title": "Sky Positions Measured in Hours",
+   "img": "2.4.jpg",
+   "w": 731,
+   "h": 490,
+   "imgTitle": "Circling the South Celestial Pole",
+   "credit": "",
+   "fig": "2.4",
+   "sec": "2.2 The Sky Above",
+   "text": "Right ascension is like longitude for the sky. It can be given in degrees or in units of time! The sky seems to turn around Earth once a day, so the 360° around the sky can be set equal to 24 hours.",
+   "wow": "Each 15° of sky is equal to 1 hour of time."
+  },
+  {
+   "id": "the-light-bulb-inside-earth",
+   "topic": 4,
+   "type": "fact",
+   "title": "The Light Bulb Inside Earth",
+   "img": "2.3.jpg",
+   "w": 975,
+   "h": 719,
+   "imgTitle": "Circles on the Celestial Sphere",
+   "credit": "",
+   "fig": "2.3",
+   "sec": "2.2 The Sky Above",
+   "text": "Here is a way to picture the lines astronomers draw on the sky. Imagine Earth as a see-through ball with its poles, equator, and other map lines painted on it in dark paint. Now imagine a bright light bulb at the center. The painted lines would cast dark shadows on the sky around us. Those shadows are the sky's map lines."
+  },
+  {
+   "id": "foucault-s-giant-pendulum",
+   "topic": 4,
+   "type": "fact",
+   "title": "Foucault's Giant Pendulum",
+   "img": "4.4.jpg",
+   "w": 731,
+   "h": 487,
+   "imgTitle": "Foucault’s Pendulum",
+   "credit": "credit: Manuel M. Vicente",
+   "fig": "4.4",
+   "sec": "4.2 Earth and Sky",
+   "text": "In 1851, the French physicist Jean Foucault hung a pendulum 60 meters long from the dome of the Pantheon in Paris. Its weight had a mass of about 25 kilograms. He started it swinging evenly. After a few minutes, he could see that the direction of its swing was turning.",
+   "wow": "It was not the pendulum that was shifting. Earth was turning beneath it."
+  },
+  {
+   "id": "sky-or-earth-which-one-turns",
+   "topic": 4,
+   "type": "fact",
+   "title": "Sky or Earth: Which One Turns?",
+   "img": "2.5.jpg",
+   "w": 975,
+   "h": 458,
+   "imgTitle": "Star Circles at Different Latitudes",
+   "credit": "",
+   "fig": "2.5",
+   "sec": "2.2 The Sky Above",
+   "text": "Stars rise and set each night. That could happen if the sky turned around a still Earth, or if Earth itself turned. Since the 1600s, it has been generally accepted that it is Earth that turns. But a clear demonstration did not come until the 1800s, with Foucault's pendulum.",
+   "wow": "Today you can find pendulums like it in many science centers and planetariums."
+  },
+  {
+   "id": "only-3-percent",
+   "topic": 4,
+   "type": "fact",
+   "title": "Only 3 Percent",
+   "img": "4.5.jpg",
+   "w": 975,
+   "h": 427,
+   "imgTitle": "Seasons",
+   "credit": "",
+   "fig": "4.5",
+   "sec": "4.3 The Seasons",
+   "text": "Many people have believed that summer comes when Earth is nearer the Sun. It sounds reasonable. But Earth's distance from the Sun changes by only about 3% during the year. That is not enough to make a real difference in the Sun's heating.",
+   "wow": "And if distance were the cause, why would the two halves of Earth have opposite seasons?"
+  },
+  {
+   "id": "always-pointing-the-same-way",
+   "topic": 4,
+   "type": "fact",
+   "title": "Always Pointing the Same Way",
+   "img": "4.5.jpg",
+   "w": 975,
+   "h": 427,
+   "imgTitle": "Seasons",
+   "credit": "",
+   "fig": "4.5",
+   "sec": "4.3 The Seasons",
+   "text": "Earth's axis is tilted by 23.5°, and it keeps pointing in the same direction in the sky all year. So in June the northern half of Earth leans toward the Sun. In December the southern half does. In September and March, Earth leans \"sideways\", and both halves get equal sunshine."
+  },
+  {
+   "id": "the-flashlight-trick",
+   "topic": 4,
+   "type": "fact",
+   "title": "The Flashlight Trick",
+   "img": "4.6.jpg",
+   "w": 731,
+   "h": 377,
+   "imgTitle": "The Sun’s Rays in Summer and Winter",
+   "credit": "",
+   "fig": "4.6",
+   "sec": "4.3 The Seasons",
+   "text": "Shine a flashlight straight at a wall and you get a strong, bright spot. Hold the flashlight at an angle and the spot spreads out. Sunlight works the same way. When your half of Earth leans toward the Sun, sunlight hits the ground at a more direct angle and heats it better.",
+   "wow": "In winter the Sun is low in the sky. Its rays spread over a much wider area, so they warm the ground less."
+  },
+  {
+   "id": "more-hours-to-warm-up",
+   "topic": 4,
+   "type": "fact",
+   "title": "More Hours to Warm Up",
+   "img": "4.7.jpg",
+   "w": 975,
+   "h": 430,
+   "imgTitle": "The Sun’s Path in the Sky for Different Seasons",
+   "credit": "",
+   "fig": "4.7",
+   "sec": "4.3 The Seasons",
+   "text": "In summer the Sun also spends more time above the horizon. In June it rises high in the sky and is up for as long as 15 hours in the United States. So the Sun heats us with more direct rays, and it has more time to do it each day.",
+   "wow": "In December, the United States and Southern Europe may get only 9 or 10 hours of sunshine a day."
+  },
+  {
+   "id": "june-21-vs-december-21",
+   "topic": 4,
+   "type": "vs",
+   "title": "June 21 vs. December 21",
+   "img": "4.8.jpg",
+   "w": 549,
+   "h": 331,
+   "imgTitle": "Earth on June 21",
+   "credit": "",
+   "fig": "4.8",
+   "sec": "4.3 The Seasons",
+   "sides": [
+    {
+     "name": "☀️ Around June 21",
+     "text": "The Sun shines most directly on the northern half of Earth. The North Pole has sunshine for 24 hours. Days are longest in the north."
+    },
+    {
+     "name": "❄️ Around December 21",
+     "text": "Now the southern half gets the most direct sunshine. The North Pole has 24 hours of night. Days are longer in the south and shorter in the north."
+    }
+   ],
+   "sum": "These two dates are called the solstices. The exact day can be a day or two earlier or later, depending on the year."
+  },
+  {
+   "id": "the-sun-straight-overhead",
+   "topic": 4,
+   "type": "fact",
+   "title": "The Sun Straight Overhead",
+   "img": "4.8.jpg",
+   "w": 549,
+   "h": 331,
+   "imgTitle": "Earth on June 21",
+   "credit": "",
+   "fig": "4.8",
+   "sec": "4.3 The Seasons",
+   "text": "On about June 21, the Sun passes straight overhead at noon for people at latitude 23° N, near Hawaii for example. This latitude is called the Tropic of Cancer.",
+   "wow": "About December 21, the same thing happens at latitude 23° S. That line is called the Tropic of Capricorn."
+  },
+  {
+   "id": "land-of-the-midnight-sun",
+   "topic": 4,
+   "type": "fact",
+   "title": "Land of the Midnight Sun",
+   "img": "4.8.jpg",
+   "w": 549,
+   "h": 331,
+   "imgTitle": "Earth on June 21",
+   "credit": "",
+   "fig": "4.8",
+   "sec": "4.3 The Seasons",
+   "text": "On about June 21, Earth's tilt lets the Sun shine all around the North Pole. Every place within 23° of the pole has sunshine for a full 24 hours. The edge of that region, at 67° N, is called the Arctic Circle.",
+   "wow": "On that same day, places inside the Antarctic Circle, around the South Pole, do not see the Sun at all."
+  },
+  {
+   "id": "six-months-of-daylight",
+   "topic": 4,
+   "type": "fact",
+   "title": "Six Months of Daylight",
+   "img": "4.8.jpg",
+   "w": 549,
+   "h": 331,
+   "imgTitle": "Earth on June 21",
+   "credit": "",
+   "fig": "4.8",
+   "sec": "4.3 The Seasons",
+   "text": "At the North Pole, the Sun rises around March 21 and does not set until around September 21. Each year there are 6 months of sunshine at each pole, followed by 6 months of darkness."
+  },
+  {
+   "id": "equal-day-and-night",
+   "topic": 4,
+   "type": "fact",
+   "title": "Equal Day and Night",
+   "img": "4.7.jpg",
+   "w": 975,
+   "h": 430,
+   "imgTitle": "The Sun’s Path in the Sky for Different Seasons",
+   "credit": "",
+   "fig": "4.7",
+   "sec": "4.3 The Seasons",
+   "text": "Halfway between the solstices, on about March 21 and September 21, the Sun favors neither half of Earth. Every place on Earth then gets roughly 12 hours of sunshine and 12 hours of night.",
+   "wow": "The points in the sky where the Sun is on those dates are called the spring and fall equinoxes."
+  },
+  {
+   "id": "seasons-made-of-rain",
+   "topic": 4,
+   "type": "fact",
+   "title": "Seasons Made of Rain",
+   "img": "8.2.jpg",
+   "w": 975,
+   "h": 417,
+   "imgTitle": "Blue Marble",
+   "credit": "credit: modification of work by NASA",
+   "fig": "8.2",
+   "sec": "8.2 The Global Perspective",
+   "text": "Near the equator, all seasons are much the same. Every day of the year, the Sun is up about half the time. People who live there define the seasons by the amount of rain, with a wet season and a dry season, not by the amount of sunlight.",
+   "wow": "As you travel north or south from the equator, the seasons become stronger."
+  },
+  {
+   "id": "parties-for-the-sun",
+   "topic": 4,
+   "type": "fact",
+   "title": "Parties for the Sun",
+   "img": "4.12.jpg",
+   "w": 731,
+   "h": 389,
+   "imgTitle": "Stonehenge",
+   "credit": "credit: modification of work by Adriano Aurelio Araujo",
+   "fig": "4.12",
+   "sec": "4.5 The Calendar",
+   "text": "Many early cultures held special events around the summer solstice to celebrate the longest days. To know the right day, people had to keep track of the lengths of the days and of how far north the Sun had moved.",
+   "wow": "You can do it too. Over several weeks, watch from the same spot where the Sun rises or sets compared with a landmark."
+  },
+  {
+   "id": "bring-back-the-light",
+   "topic": 4,
+   "type": "fact",
+   "title": "Bring Back the Light",
+   "img": "4.12.jpg",
+   "w": 731,
+   "h": 389,
+   "imgTitle": "Stonehenge",
+   "credit": "credit: modification of work by Adriano Aurelio Araujo",
+   "fig": "4.12",
+   "sec": "4.5 The Calendar",
+   "text": "Many cultures that grew up some distance north of the equator have a celebration around December 21, when days are shortest. Long ago, this was often a time for huddling with family and friends, sharing food, and asking the gods to return the light and the heat.",
+   "wow": "Stonehenge in England is probably one of the devices people built to know when the shortest day was coming."
+  },
+  {
+   "id": "what-if-earth-tilted-less",
+   "topic": 4,
+   "type": "fact",
+   "title": "What If Earth Tilted Less?",
+   "img": "4.5.jpg",
+   "w": 975,
+   "h": 427,
+   "imgTitle": "Seasons",
+   "credit": "",
+   "fig": "4.5",
+   "sec": "4.3 The Seasons",
+   "text": "If Earth were tilted less, the seasons would be less extreme. Over the year, the length of the day and the directness of the sunlight would change very little, and the Sun's daily path in the sky would not vary much."
+  },
+  {
+   "id": "seeing-over-the-horizon",
+   "topic": 4,
+   "type": "fact",
+   "title": "Seeing Over the Horizon",
+   "img": "5.13.jpg",
+   "w": 900,
+   "h": 254,
+   "imgTitle": "Rainbow Refraction",
+   "credit": "",
+   "fig": "5.13",
+   "sec": "5.4 Spectroscopy in Astronomy",
+   "text": "Earth's air bends light. This has a curious effect: it lets us see a little way \"over the horizon\". Because of this, and because the Sun is a disk and not a point, the Sun appears to rise earlier and set later than it would if Earth had no air.",
+   "wow": "At Earth's poles, the Sun can actually be seen more than a week before it reaches the celestial equator."
+  },
+  {
+   "id": "why-it-is-not-dark-right-after-sunset",
+   "topic": 4,
+   "type": "fact",
+   "title": "Why It Is Not Dark Right After Sunset",
+   "img": "2.2.jpg",
+   "w": 975,
+   "h": 488,
+   "imgTitle": "The Sky around Us",
+   "credit": "",
+   "fig": "2.2",
+   "sec": "2.2 The Sky Above",
+   "text": "The air scatters light. So we get some glow, called twilight, even when the Sun is below the horizon.",
+   "wow": "Astronomers say morning twilight begins when the Sun is 18° below the horizon."
+  },
+  {
+   "id": "why-june-is-not-the-hottest-month",
+   "topic": 4,
+   "type": "fact",
+   "title": "Why June Is Not the Hottest Month",
+   "img": "4.6.jpg",
+   "w": 731,
+   "h": 377,
+   "imgTitle": "The Sun’s Rays in Summer and Winter",
+   "credit": "",
+   "fig": "4.6",
+   "sec": "4.3 The Seasons",
+   "text": "June 21 is the longest day in the northern half of Earth, but not the warmest. The hottest months there are July and August. The air and water that cover Earth do not heat up instantly.",
+   "wow": "A pond is not warm the moment the Sun rises. It is warmest late in the afternoon, after it has had time to soak up the Sun's heat."
+  },
+  {
+   "id": "solar-day-vs-sidereal-day",
+   "topic": 4,
+   "type": "vs",
+   "title": "Solar Day vs. Sidereal Day",
+   "img": "4.10.jpg",
+   "w": 975,
+   "h": 248,
+   "imgTitle": "Difference Between a Sidereal Day and a Solar Day",
+   "credit": "",
+   "fig": "4.10",
+   "sec": "4.4 Keeping Time",
+   "sides": [
+    {
+     "name": "☀️ Solar day",
+     "text": "The time Earth takes to turn once compared with the Sun. Our clocks are set to it."
+    },
+    {
+     "name": "⭐ Sidereal day",
+     "text": "The time Earth takes to turn once compared with the stars. Astronomers use it to plan their observing."
+    }
+   ],
+   "sum": "The solar day is about 4 minutes longer. In a day, Earth also moves along its path around the Sun, so it must turn a little extra before the Sun is back in the same place."
+  },
+  {
+   "id": "stars-rise-4-minutes-earlier-each-day",
+   "topic": 4,
+   "type": "fact",
+   "title": "Stars Rise 4 Minutes Earlier Each Day",
+   "img": "2.8.jpg",
+   "w": 975,
+   "h": 373,
+   "imgTitle": "Orion",
+   "credit": "credit a: modification of work by Johannes Hevelius; b: modification of work by Matthew Spinelli",
+   "fig": "2.8",
+   "sec": "2.2 The Sky Above",
+   "text": "Because our clocks follow the Sun, each star rises 4 minutes earlier every day. That adds up to about 2 hours a month. So a constellation that rises at sunset in winter will rise at sunrise by summer, and it will not be easy to see in the night sky."
+  },
+  {
+   "id": "what-a-m-and-p-m-mean",
+   "topic": 4,
+   "type": "fact",
+   "title": "What a.m. and p.m. Mean",
+   "img": "4.7.jpg",
+   "w": 975,
+   "h": 430,
+   "imgTitle": "The Sun’s Path in the Sky for Different Seasons",
+   "credit": "",
+   "fig": "4.7",
+   "sec": "4.3 The Seasons",
+   "text": "The meridian is an imaginary line across the sky that passes straight overhead. In the first half of the day, the Sun has not reached it yet. Those hours are a.m., short for \"ante meridiem\", which means before midday. The hours after are p.m., \"post meridiem\"."
+  },
+  {
+   "id": "the-trouble-with-sundials",
+   "topic": 4,
+   "type": "fact",
+   "title": "The Trouble with Sundials",
+   "img": "4.10.jpg",
+   "w": 975,
+   "h": 248,
+   "imgTitle": "Difference Between a Sidereal Day and a Solar Day",
+   "credit": "",
+   "fig": "4.10",
+   "sec": "4.4 Keeping Time",
+   "text": "Time told by the real position of the Sun is the kind a sundial shows. It was probably the earliest way ancient people measured time. But it does not tick along evenly. The exact length of a day by the Sun changes slightly during the year.",
+   "wow": "One reason: Earth's speed changes slightly as it travels around its oval orbit."
+  },
+  {
+   "id": "every-town-had-its-own-time",
+   "topic": 4,
+   "type": "fact",
+   "title": "Every Town Had Its Own Time",
+   "img": "4.11.jpg",
+   "w": 731,
+   "h": 388,
+   "imgTitle": "Where the Date Changes",
+   "credit": "",
+   "fig": "4.11",
+   "sec": "4.4 Keeping Time",
+   "text": "Noon is when the Sun is highest in the sky. Because Earth is round, that moment comes at different times as you move east or west. Until near the end of the 1800s, every city and town in the United States kept its own local time.",
+   "wow": "By that kind of time, Oyster Bay on Long Island is about 1.6 minutes ahead of nearby Manhattan."
+  },
+  {
+   "id": "trains-changed-the-clocks",
+   "topic": 4,
+   "type": "fact",
+   "title": "Trains Changed the Clocks",
+   "img": "4.11.jpg",
+   "w": 731,
+   "h": 388,
+   "imgTitle": "Where the Date Changes",
+   "credit": "",
+   "fig": "4.11",
+   "sec": "4.4 Keeping Time",
+   "text": "With railroads and the telegraph, the need for some standard became clear. In 1883, the United States was divided into four standard time zones. Everyone inside a zone keeps the same time.",
+   "wow": "By 1900, most of the world was using the system of 24 time zones."
+  },
+  {
+   "id": "time-zone-oddities",
+   "topic": 4,
+   "type": "fact",
+   "title": "Time Zone Oddities",
+   "img": "4.11.jpg",
+   "w": 731,
+   "h": 388,
+   "imgTitle": "Where the Date Changes",
+   "credit": "",
+   "fig": "4.11",
+   "sec": "4.4 Keeping Time",
+   "text": "Almost all countries have adopted one or more standard time zones. India settled on a half-zone: its time is 5.5 hours from Greenwich time. China officially uses only one time zone, so all the clocks in that country keep the same time.",
+   "wow": "In Tibet, the Sun rises while the clocks, which keep Beijing time, say it is already midmorning."
+  },
+  {
+   "id": "does-daylight-saving-save-daylight",
+   "topic": 4,
+   "type": "fact",
+   "title": "Does Daylight Saving Save Daylight?",
+   "img": "4.7.jpg",
+   "w": 975,
+   "h": 430,
+   "imgTitle": "The Sun’s Path in the Sky for Different Seasons",
+   "credit": "",
+   "fig": "4.7",
+   "sec": "4.3 The Seasons",
+   "text": "Daylight saving time is simply the standard time of a place plus 1 hour. Many places use it in spring and summer to stretch the sunlight into the evening hours.",
+   "wow": "It does not \"save\" any daylight at all. The amount of sunlight does not depend on what we do with our clocks."
+  },
+  {
+   "id": "the-traveler-who-gained-a-day",
+   "topic": 4,
+   "type": "fact",
+   "title": "The Traveler Who Gained a Day",
+   "img": "4.11.jpg",
+   "w": 731,
+   "h": 388,
+   "imgTitle": "Where the Date Changes",
+   "credit": "",
+   "fig": "4.11",
+   "sec": "4.4 Keeping Time",
+   "text": "Suppose you travel east all the way around the world. In each new time zone you set your watch ahead an hour. By the time you get home, you have set it ahead a full 24 hours. You have gained a day over the people who stayed home!",
+   "wow": "The fix is the International Date Line. By agreement, the calendar date changes by one day there."
+  },
+  {
+   "id": "the-line-in-the-ocean",
+   "topic": 4,
+   "type": "fact",
+   "title": "The Line in the Ocean",
+   "img": "4.11.jpg",
+   "w": 731,
+   "h": 388,
+   "imgTitle": "Where the Date Changes",
+   "credit": "",
+   "fig": "4.11",
+   "sec": "4.4 Keeping Time",
+   "text": "The International Date Line runs down the middle of the Pacific Ocean, roughly along the 180° line of longitude. It is placed where Earth's surface is mostly water, so that neighbors do not have different days.",
+   "wow": "The line jogs a bit in a few places to avoid cutting through groups of islands and through Alaska."
+  },
+  {
+   "id": "three-rhythms-that-do-not-fit",
+   "topic": 4,
+   "type": "fact",
+   "title": "Three Rhythms That Do Not Fit",
+   "img": "9.16.jpg",
+   "w": 917,
+   "h": 420,
+   "imgTitle": "Appearance of the Moon at Different Phases",
+   "credit": "credit: modification of work by Luc Viatour",
+   "fig": "9.16",
+   "sec": "9.4 Impact Craters",
+   "text": "Our calendar is built from the day (one turn of Earth), the month (one cycle of the Moon's shapes), and the year (one trip of Earth around the Sun). The trouble is that none of them divides evenly into another. The month is 29.5306 days. The year is 365.2422 days.",
+   "wow": "This is the historic challenge of the calendar. Different cultures dealt with it in different ways."
+  },
+  {
+   "id": "a-calendar-for-counting-days",
+   "topic": 4,
+   "type": "fact",
+   "title": "A Calendar for Counting Days",
+   "img": "4.13.jpg",
+   "w": 487,
+   "h": 325,
+   "imgTitle": "El Caracol",
+   "credit": "credit: “wiredtourist.com”/Flickr",
+   "fig": "4.13",
+   "sec": "4.5 The Calendar",
+   "text": "The Maya of Central America thrived more than a thousand years ago. Their calendar was a system for keeping track of the passing days and for counting time far into the past or future. They did not try to match it exactly to the length of the year or of the Moon's month.",
+   "wow": "This Mayan observatory, called El Caracol, dates from around the year 1000."
+  },
+  {
+   "id": "jupiter-and-the-year-of-the-dragon",
+   "topic": 4,
+   "type": "fact",
+   "title": "Jupiter and the Year of the Dragon",
+   "img": "7.11.jpg",
+   "w": 975,
+   "h": 417,
+   "imgTitle": "Jupiter",
+   "credit": "credit: modification of work by NASA/JPL/University of Arizona",
+   "fig": "7.11",
+   "sec": "7.3 Compostion and Structure of Planets",
+   "text": "The ancient Chinese built an especially complex calendar. Besides the motions of Earth and the Moon, they fitted in the roughly 12-year cycle of the planet Jupiter.",
+   "wow": "Part of that system lives on in the cycle of 12 \"years\": the Year of the Dragon, the Year of the Pig, and so on."
+  },
+  {
+   "id": "caesar-s-leap-year",
+   "topic": 4,
+   "type": "fact",
+   "title": "Caesar's Leap Year",
+   "img": "2.15.jpg",
+   "w": 731,
+   "h": 553,
+   "imgTitle": "Zodiac Signs",
+   "credit": "",
+   "fig": "2.15",
+   "sec": "2.4 Astrology and Astronomy",
+   "text": "The Julian calendar was introduced by Julius Caesar. The Romans gave each year 365 days, except every fourth year. That one, the leap year, got one extra day. The average year was then 365.25 days long, fairly close to the true value of 365.2422."
+  },
+  {
+   "id": "calendars-that-follow-the-moon",
+   "topic": 4,
+   "type": "fact",
+   "title": "Calendars That Follow the Moon",
+   "img": "9.16.jpg",
+   "w": 917,
+   "h": 420,
+   "imgTitle": "Appearance of the Moon at Different Phases",
+   "credit": "credit: modification of work by Luc Viatour",
+   "fig": "9.16",
+   "sec": "9.4 Impact Craters",
+   "text": "The Romans gave up the almost impossible task of basing their calendar on the Moon as well as the Sun. But lunar calendars stayed in use in other cultures. Islamic calendars, for example, are still mainly lunar and not solar.",
+   "wow": "A trace of the older Moon calendars remains in ours: our months average about 30 days."
+  },
+  {
+   "id": "eleven-minutes-too-long",
+   "topic": 4,
+   "type": "fact",
+   "title": "Eleven Minutes Too Long",
+   "img": "4.5.jpg",
+   "w": 975,
+   "h": 427,
+   "imgTitle": "Seasons",
+   "credit": "",
+   "fig": "4.5",
+   "sec": "4.3 The Seasons",
+   "text": "The Julian calendar's average year differed from the true year by about 11 minutes. That is tiny, but over the centuries it added up. By 1582, the first day of spring was falling on March 11 and not on March 21."
+  },
+  {
+   "id": "the-ten-days-that-vanished",
+   "topic": 4,
+   "type": "fact",
+   "title": "The Ten Days That Vanished",
+   "img": "2.15.jpg",
+   "w": 731,
+   "h": 553,
+   "imgTitle": "Zodiac Signs",
+   "credit": "",
+   "fig": "2.15",
+   "sec": "2.4 Astrology and Astronomy",
+   "text": "To fix the calendar, Pope Gregory XIII dropped 10 days from it. By his order, the day after October 4, 1582, became October 15.",
+   "wow": "The corrected calendar is called the Gregorian calendar."
+  },
+  {
+   "id": "the-rule-of-400",
+   "topic": 4,
+   "type": "fact",
+   "title": "The Rule of 400",
+   "img": "4.5.jpg",
+   "w": 975,
+   "h": 427,
+   "imgTitle": "Seasons",
+   "credit": "",
+   "fig": "4.5",
+   "sec": "4.3 The Seasons",
+   "text": "Pope Gregory also changed the rule for leap years. Years that end a century are leap years only if they can be divided by 400. So 1700, 1800, and 1900 were not leap years, but 1600 and 2000 were.",
+   "wow": "With this rule, the calendar is correct to about 1 day in 3300 years."
+  },
+  {
+   "id": "give-us-back-our-days",
+   "topic": 4,
+   "type": "fact",
+   "title": "\"Give Us Back Our Days!\"",
+   "img": "2.15.jpg",
+   "w": 731,
+   "h": 553,
+   "imgTitle": "Zodiac Signs",
+   "credit": "",
+   "fig": "2.15",
+   "sec": "2.4 Astrology and Astronomy",
+   "text": "Catholic countries used the new Gregorian calendar right away. England and its American colonies did not change until 1752. That year, September 2 was followed by September 14. There were riots, and people demanded their 12 days back.",
+   "wow": "Russia waited until the time of the Bolshevik revolution. By then, it had to drop 13 days."
+  },
+  {
+   "id": "borrowed-light",
+   "topic": 4,
+   "type": "fact",
+   "title": "Borrowed Light",
+   "img": "9.17.jpg",
+   "w": 917,
+   "h": 415,
+   "imgTitle": "The Moon Crossing the Face of Earth",
+   "credit": "credit: modification of work by NASA, DSCOVR EPIC team",
+   "fig": "9.17",
+   "sec": "9.4 Impact Craters",
+   "text": "After the Sun, the Moon is the brightest and most obvious object in the sky. But the Moon does not shine with its own power. It only glows with reflected sunlight. Its dark, rocky surface gives off no light of its own."
+  },
+  {
+   "id": "not-earth-s-shadow",
+   "topic": 4,
+   "type": "fact",
+   "title": "Not Earth's Shadow",
+   "img": "4.14.jpg",
+   "w": 975,
+   "h": 482,
+   "imgTitle": "Phases of the Moon",
+   "credit": "credit: modification of work by NASA",
+   "fig": "4.14",
+   "sec": "4.6 Phases and Motions of the Moon",
+   "text": "Even today, many people think the Moon's changing shapes are somehow caused by Earth's shadow. They are not. In every position, the Moon is half lit and half dark, as a ball in sunlight should be. What changes is which part of the Moon faces Earth.",
+   "wow": "The times when Earth's shadow really does fall on the Moon are called lunar eclipses."
+  },
+  {
+   "id": "make-your-own-moon-phases",
+   "topic": 4,
+   "type": "fact",
+   "title": "Make Your Own Moon Phases",
+   "img": "4.14.jpg",
+   "w": 975,
+   "h": 482,
+   "imgTitle": "Phases of the Moon",
+   "credit": "credit: modification of work by NASA",
+   "fig": "4.14",
+   "sec": "4.6 Phases and Motions of the Moon",
+   "text": "Try this. In a completely dark room, stand about 6 feet in front of a bright lamp. Hold a small ball, like a tennis ball or an orange. Your head is Earth, the lamp is the Sun, and the ball is the Moon. Move the ball around your head and watch.",
+   "wow": "You will see phases on the ball just like those of the Moon."
+  },
+  {
+   "id": "the-moon-you-cannot-see",
+   "topic": 4,
+   "type": "fact",
+   "title": "The Moon You Cannot See",
+   "img": "4.14.jpg",
+   "w": 975,
+   "h": 482,
+   "imgTitle": "Phases of the Moon",
+   "credit": "credit: modification of work by NASA",
+   "fig": "4.14",
+   "sec": "4.6 Phases and Motions of the Moon",
+   "text": "The Moon is called \"new\" when it is in the same general direction in the sky as the Sun. Its bright side is turned away from us and its dark side is turned toward us. In this phase, the Moon is invisible to us.",
+   "wow": "The new moon rises at sunrise and sets at sunset."
+  },
+  {
+   "id": "first-quarter-vs-third-quarter",
+   "topic": 4,
+   "type": "vs",
+   "title": "First Quarter vs. Third Quarter",
+   "img": "4.14.jpg",
+   "w": 975,
+   "h": 482,
+   "imgTitle": "Phases of the Moon",
+   "credit": "credit: modification of work by NASA",
+   "fig": "4.14",
+   "sec": "4.6 Phases and Motions of the Moon",
+   "sides": [
+    {
+     "name": "🌓 First quarter",
+     "text": "About one week after new moon. The Moon is one-quarter of the way around its orbit. It rises around noon and sets around midnight."
+    },
+    {
+     "name": "🌗 Third quarter",
+     "text": "About a week after full moon. The Moon is three-quarters of the way around. It rises around midnight and sets around noon."
+    }
+   ],
+   "sum": "The names tell how far around its orbit the Moon is, not how much of it is lit. At both, we see half of the Moon's face lit."
+  },
+  {
+   "id": "up-all-night",
+   "topic": 4,
+   "type": "fact",
+   "title": "Up All Night",
+   "img": "9.16.jpg",
+   "w": 917,
+   "h": 420,
+   "imgTitle": "Appearance of the Moon at Different Phases",
+   "credit": "credit: modification of work by Luc Viatour",
+   "fig": "9.16",
+   "sec": "9.4 Impact Craters",
+   "text": "When the Moon is full, it is opposite the Sun in the sky. So it does the opposite of what the Sun does. It rises at sunset, stays in the sky all night long, and sets at sunrise. It is highest in the sky at midnight.",
+   "wow": "The vampire Dracula keeps the same hours: he rises at sunset and must be back in his coffin by sunrise."
+  },
+  {
+   "id": "the-hump-moon",
+   "topic": 4,
+   "type": "fact",
+   "title": "The Hump Moon",
+   "img": "4.14.jpg",
+   "w": 975,
+   "h": 482,
+   "imgTitle": "Phases of the Moon",
+   "credit": "credit: modification of work by NASA",
+   "fig": "4.14",
+   "sec": "4.6 Phases and Motions of the Moon",
+   "text": "During the week after first quarter, we see more and more of the Moon's sunlit half. This phase is called waxing gibbous. Waxing means growing. Gibbous comes from the Latin word \"gibbus\", which means hump."
+  },
+  {
+   "id": "full-moon-madness",
+   "topic": 4,
+   "type": "fact",
+   "title": "Full Moon Madness?",
+   "img": "7.15.jpg",
+   "w": 975,
+   "h": 404,
+   "imgTitle": "Our Cratered Moon",
+   "credit": "credit: modification of work by NASA/GSFC/Arizona State University",
+   "fig": "7.15",
+   "sec": "7.4 Dating Planetary Surfaces",
+   "text": "Folklore says people behave more crazily when the Moon is full. The word \"lunacy\" even comes from the Moon. But tests using thousands of records from hospital emergency rooms and police files show no link between how people behave and the phases of the Moon.",
+   "wow": "Most investigators think we are simply more likely to notice or remember odd behavior under a bright Moon that is up all night."
+  },
+  {
+   "id": "later-every-night",
+   "topic": 4,
+   "type": "fact",
+   "title": "Later Every Night",
+   "img": "9.17.jpg",
+   "w": 917,
+   "h": 415,
+   "imgTitle": "The Moon Crossing the Face of Earth",
+   "credit": "credit: modification of work by NASA, DSCOVR EPIC team",
+   "fig": "9.17",
+   "sec": "9.4 Impact Craters",
+   "text": "The Moon moves eastward around the sky on its monthly path. Because of this, it rises later and later each day. The delay from one day to the next averages about 50 minutes.",
+   "wow": "Even in a single evening, you can see the Moon creep eastward among the stars. It travels its own width in a little less than 1 hour."
+  },
+  {
+   "id": "two-kinds-of-month",
+   "topic": 4,
+   "type": "fact",
+   "title": "Two Kinds of Month",
+   "img": "9.2.jpg",
+   "w": 975,
+   "h": 459,
+   "imgTitle": "Two Sides of the Moon",
+   "credit": "credit: modification of work by NASA/GSFC/Arizona State University",
+   "fig": "9.2",
+   "sec": "9.2 General Properties of the Moon",
+   "text": "Measured against the stars, the Moon goes once around Earth in a little over 27 days. But its shapes repeat, from full moon to full moon, about every 29.5 days. The difference comes from Earth's own motion around the Sun. The Moon must make more than one complete turn around the moving Earth to get back to the same phase."
+  },
+  {
+   "id": "seven-wanderers-seven-days",
+   "topic": 4,
+   "type": "fact",
+   "title": "Seven Wanderers, Seven Days",
+   "img": "2.14.jpg",
+   "w": 477,
+   "h": 399,
+   "imgTitle": "Ptolemy’s Complicated Cosmological System",
+   "credit": "",
+   "fig": "2.14",
+   "sec": "2.3 Ancient Astronomy",
+   "text": "In Western culture, the seven days of the week are named after the seven \"wanderers\" the ancients saw in the sky: the Sun, the Moon, and the five planets you can see without a telescope. In English, Sunday, Monday (Moon-day), and Saturday (Saturn-day) are easy to spot.",
+   "wow": "The other English days are named after the Norse versions of the Roman gods that gave the planets their names."
+  },
+  {
+   "id": "tuesday-belongs-to-mars",
+   "topic": 4,
+   "type": "fact",
+   "title": "Tuesday Belongs to Mars",
+   "img": "10.13.jpg",
+   "w": 975,
+   "h": 487,
+   "imgTitle": "Mars Photographed by the Hubble Space Telescope",
+   "credit": "credit: modification of work by NASA and the Hubble Heritage Team (STScI/AURA)",
+   "fig": "10.13",
+   "sec": "10.5 The Geology of Mars",
+   "text": "In languages closer to Latin, the planets are easier to hear in the names of the days. In Spanish, Tuesday is martes, for Mars, and Wednesday is miércoles, for Mercury. In Italian, Thursday is giovedi, for Jupiter (or Jove). In French, Friday is vendredi, for Venus."
+  },
+  {
+   "id": "why-seven-days",
+   "topic": 4,
+   "type": "fact",
+   "title": "Why Seven Days?",
+   "img": "11.2.jpg",
+   "w": 975,
+   "h": 460,
+   "imgTitle": "Jupiter",
+   "credit": "credit: modification of work by NASA/JPL",
+   "fig": "11.2",
+   "sec": "11.2 Exploring the Outer Planets",
+   "text": "The week does not seem to depend on the motions of the sky. Its length may have been based on the time between the quarter phases of the Moon. There is no reason a week has to have seven days and not five or eight.",
+   "wow": "If we lived in a planetary system where more planets could be seen without a telescope, we might well have had eight days a week."
+  },
+  {
+   "id": "try-it-orbit-a-friend",
+   "topic": 4,
+   "type": "fact",
+   "title": "Try It: Orbit a Friend",
+   "img": "4.15.jpg",
+   "w": 859,
+   "h": 900,
+   "imgTitle": "The Moon without and with Rotation",
+   "credit": "",
+   "fig": "4.15",
+   "sec": "4.6 Phases and Motions of the Moon",
+   "text": "Face a friend. Now walk in a circle around your friend, and make one full spin with your shoulders in exactly the time it takes to go around once. You will be facing your friend the whole way. That is how the Moon moves around Earth.",
+   "wow": "Scientists call this synchronous rotation. Our Moon is not the only world that does it."
+  },
+  {
+   "id": "there-is-no-dark-side-of-the-moon",
+   "topic": 4,
+   "type": "fact",
+   "title": "There Is No \"Dark Side\" of the Moon",
+   "img": "9.2.jpg",
+   "w": 975,
+   "h": 459,
+   "imgTitle": "Two Sides of the Moon",
+   "credit": "credit: modification of work by NASA/GSFC/Arizona State University",
+   "fig": "9.2",
+   "sec": "9.2 General Properties of the Moon",
+   "text": "People sometimes call the back side of the Moon the \"dark side\". That is a misunderstanding. The Moon rotates, so the Sun rises and sets on all sides of it. The back side is dark no more often than the front side."
+  },
+  {
+   "id": "a-clue-from-moonrise",
+   "topic": 4,
+   "type": "fact",
+   "title": "A Clue from Moonrise",
+   "img": "4.17.jpg",
+   "w": 480,
+   "h": 263,
+   "imgTitle": "Tidal Bulges in an “Ideal” Ocean",
+   "credit": "",
+   "fig": "4.17",
+   "sec": "4.7 Ocean Tides and the Moon",
+   "text": "Anyone who lives near the sea knows the tides rise and fall twice a day. Early in history, it was clear that tides must be connected to the Moon. Each day, high tide comes later by the same amount that moonrise does.",
+   "wow": "A good explanation had to wait for the theory of gravity, supplied by Newton."
+  },
+  {
+   "id": "earth-gets-stretched",
+   "topic": 4,
+   "type": "fact",
+   "title": "Earth Gets Stretched",
+   "img": "4.16.jpg",
+   "w": 975,
+   "h": 321,
+   "imgTitle": "Pull of the Moon",
+   "credit": "",
+   "fig": "4.16",
+   "sec": "4.7 Ocean Tides and the Moon",
+   "text": "Earth is big, so its parts are not all the same distance from the Moon. The side nearest the Moon is pulled more strongly than Earth's center, and the center is pulled more strongly than the far side. These differences tend to stretch Earth slightly, with its long side pointed toward the Moon.",
+   "wow": "Even the solid Earth changes shape, but only by about 20 centimeters at most."
+  },
+  {
+   "id": "the-water-flows-it-is-not-lifted",
+   "topic": 4,
+   "type": "fact",
+   "title": "The Water Flows, It Is Not Lifted",
+   "img": "4.17.jpg",
+   "w": 480,
+   "h": 263,
+   "imgTitle": "Tidal Bulges in an “Ideal” Ocean",
+   "credit": "",
+   "fig": "4.17",
+   "sec": "4.7 Ocean Tides and the Moon",
+   "text": "The Moon does not lift the ocean \"away from Earth\", and it does not squeeze or stretch the water. The tides come from water actually flowing over Earth's surface. It flows toward two regions, one below the Moon and one on the opposite side of Earth, and piles up deeper there."
+  },
+  {
+   "id": "spring-tides-vs-neap-tides",
+   "topic": 4,
+   "type": "vs",
+   "title": "Spring Tides vs. Neap Tides",
+   "img": "4.19.jpg",
+   "w": 731,
+   "h": 377,
+   "imgTitle": "Tides Caused by Different Alignments of the Sun and Moon",
+   "credit": "",
+   "fig": "4.19",
+   "sec": "4.7 Ocean Tides and the Moon",
+   "sides": [
+    {
+     "name": "🌊 Spring tides",
+     "text": "At new moon and full moon, the Sun and Moon are lined up. Their tides add together and are greater than normal."
+    },
+    {
+     "name": "〰️ Neap tides",
+     "text": "At first quarter and last quarter, the Moon is at right angles to the Sun. The Sun's tides partly cancel the Moon's, so tides are lower than usual."
+    }
+   ],
+   "sum": "The Sun raises tides too, but it is less than half as effective as the Moon. \"Spring\" here is not the season. It comes from the idea that higher tides \"spring up\"."
+  },
+  {
+   "id": "why-tides-differ-from-place-to-place",
+   "topic": 4,
+   "type": "fact",
+   "title": "Why Tides Differ from Place to Place",
+   "img": "4.18.jpg",
+   "w": 975,
+   "h": 344,
+   "imgTitle": "High and Low Tides",
+   "credit": "credit a, b: modification of work by Dylan Kereluk",
+   "fig": "4.18",
+   "sec": "4.7 Ocean Tides and the Moon",
+   "text": "Real tides are complicated. Land gets in the way of the flowing water. The oceans rub on their floors. The depth of the sea varies, and the wind blows. So some places have very small tides, while in other places huge tides become tourist attractions.",
+   "wow": "Tide tables have to be worked out for each location. One set of predictions does not work for the whole planet."
+  },
+  {
+   "id": "the-day-is-getting-longer",
+   "topic": 4,
+   "type": "fact",
+   "title": "The Day Is Getting Longer",
+   "img": "8.4.jpg",
+   "w": 975,
+   "h": 488,
+   "imgTitle": "Earth’s Crust",
+   "credit": "credit: modification of work by C. Amante, B. W. Eakins, National Geophysical Data Center, NOAA",
+   "fig": "8.4",
+   "sec": "8.2 The Global Perspective",
+   "text": "Tide water rubbing over the face of Earth uses an enormous amount of energy. Over long periods of time, this rubbing is slowing down Earth's spin. Our day gets longer by about 0.002 second each century.",
+   "wow": "That seems very small, but such tiny changes add up over millions and billions of years."
+  },
+  {
+   "id": "george-darwin",
+   "topic": 4,
+   "type": "fact",
+   "title": "George Darwin",
+   "img": "4.20.jpg",
+   "w": 325,
+   "h": 402,
+   "imgTitle": "George Darwin (1845–1912)",
+   "credit": "",
+   "fig": "4.20",
+   "sec": "4.7 Ocean Tides and the Moon",
+   "text": "George Darwin was the son of the naturalist Charles Darwin. He studied law for six years but never worked as a lawyer. He returned to science and became a professor at Cambridge University. Over a century ago, he calculated what the tides do to the Earth-Moon system: the Moon will slowly spiral outward, away from Earth."
+  },
+  {
+   "id": "the-moon-is-drifting-away",
+   "topic": 4,
+   "type": "fact",
+   "title": "The Moon Is Drifting Away",
+   "img": "9.1.jpg",
+   "w": 1000,
+   "h": 421,
+   "imgTitle": "Apollo 11 Astronaut Edwin “Buzz” Aldrin on the Surface of the Moon",
+   "credit": "credit: modification of work by NASA/ Neil A. Armstrong",
+   "fig": "9.1",
+   "sec": "9.1 Thinking Ahead",
+   "text": "Apollo 11 astronauts placed mirrors on the Moon. Measurements using them show that the Moon is moving away from Earth by 3.8 centimeters per year. This confirmed George Darwin's calculations.",
+   "wow": "As the Moon moves farther away, it will orbit less quickly, so the month will get longer."
+  },
+  {
+   "id": "a-month-as-long-as-a-day",
+   "topic": 4,
+   "type": "fact",
+   "title": "A Month as Long as a Day",
+   "img": "12.24.jpg",
+   "w": 975,
+   "h": 409,
+   "imgTitle": "Pluto’s Large Moon Charon",
+   "credit": "credit a, b: modification of work by NASA/JHUAPL/SwRI",
+   "fig": "12.24",
+   "sec": "12.5 Pluto and Charon",
+   "text": "Billions of years in the future, Earth's day and the month will be the same length: about 47 of our present days. Then the Moon will stay in the sky over the same spot on Earth. Some parts of Earth will see the Moon and other parts never will.",
+   "wow": "This is already true for Pluto and its moon Charon."
+  },
+  {
+   "id": "a-lucky-time-to-be-alive",
+   "topic": 4,
+   "type": "fact",
+   "title": "A Lucky Time to Be Alive",
+   "img": "4.23.jpg",
+   "w": 975,
+   "h": 425,
+   "imgTitle": "The Sun’s Corona",
+   "credit": "credit: modification of work by Lutfar Rahman Nirjhar",
+   "fig": "4.23",
+   "sec": "4.8 Eclipses of the Sun and Moon",
+   "text": "We live at a time when the Moon looks nearly the same size as the Sun in our sky. It is a coincidence, and it will not last. As the Moon moves farther from Earth, the day will come when total eclipses of the Sun can no longer be seen from Earth."
+  },
+  {
+   "id": "umbra-vs-penumbra",
+   "topic": 4,
+   "type": "vs",
+   "title": "Umbra vs. Penumbra",
+   "img": "4.21.jpg",
+   "w": 975,
+   "h": 779,
+   "imgTitle": "Solar Eclipse",
+   "credit": "",
+   "fig": "4.21",
+   "sec": "4.8 Eclipses of the Sun and Moon",
+   "sides": [
+    {
+     "name": "⚫ Umbra",
+     "text": "The cone-shaped part of a shadow where it is darkest."
+    },
+    {
+     "name": "🌫️ Penumbra",
+     "text": "The lighter, fuzzier region of darkness around the umbra."
+    }
+   ],
+   "sum": "The shadows of both Earth and the Moon have these two parts. The most spectacular eclipses happen when something enters the umbra."
+  },
+  {
+   "id": "why-no-eclipse-every-month",
+   "topic": 4,
+   "type": "fact",
+   "title": "Why No Eclipse Every Month?",
+   "img": "4.24.jpg",
+   "w": 975,
+   "h": 435,
+   "imgTitle": "Geometry of a Lunar Eclipse",
+   "credit": "",
+   "fig": "4.24",
+   "sec": "4.8 Eclipses of the Sun and Moon",
+   "text": "The Moon's orbit is tilted by about 5° compared with Earth's orbit around the Sun. Picture two hula hoops with the same center, one tilted a bit. In most months, the Moon passes above or below the line-up and there is no eclipse.",
+   "wow": "The two paths cross twice a year. Then it is \"eclipse season\", and eclipses are possible."
+  },
+  {
+   "id": "the-ring-eclipse",
+   "topic": 4,
+   "type": "fact",
+   "title": "The Ring Eclipse",
+   "img": "4.21.jpg",
+   "w": 975,
+   "h": 779,
+   "imgTitle": "Solar Eclipse",
+   "credit": "",
+   "fig": "4.21",
+   "sec": "4.8 Eclipses of the Sun and Moon",
+   "text": "The sizes of the Sun and Moon in our sky change slightly as their distances from Earth change. Much of the time, the Moon looks slightly smaller than the Sun and cannot cover it completely, even when the two line up perfectly. Then a ring of light shows around the dark Moon.",
+   "wow": "This is called an annular eclipse."
+  },
+  {
+   "id": "total-vs-partial-solar-eclipse",
+   "topic": 4,
+   "type": "vs",
+   "title": "Total vs. Partial Solar Eclipse",
+   "img": "4.22.jpg",
+   "w": 975,
+   "h": 435,
+   "imgTitle": "Geometry of a Total Solar Eclipse",
+   "credit": "",
+   "fig": "4.22",
+   "sec": "4.8 Eclipses of the Sun and Moon",
+   "sides": [
+    {
+     "name": "🌑 Total",
+     "text": "You stand in the small area covered by the tip of the Moon's darkest shadow. For a few minutes, you cannot see the Sun at all."
+    },
+    {
+     "name": "🌘 Partial",
+     "text": "You stand in the larger area covered by the lighter shadow. You see only part of the Sun covered by the Moon."
+    }
+   ],
+   "sum": "The same eclipse can be total for some people and partial for others. It depends on where you stand."
+  },
+  {
+   "id": "a-shadow-racing-across-earth",
+   "topic": 4,
+   "type": "fact",
+   "title": "A Shadow Racing Across Earth",
+   "img": "4.22.jpg",
+   "w": 975,
+   "h": 435,
+   "imgTitle": "Geometry of a Total Solar Eclipse",
+   "credit": "",
+   "fig": "4.22",
+   "sec": "4.8 Eclipses of the Sun and Moon",
+   "text": "During a total solar eclipse, the tip of the Moon's shadow sweeps eastward across Earth at about 1500 kilometers per hour. It follows a thin band called the eclipse path. The shadow does not take long to pass any one place.",
+   "wow": "The time when the Sun is totally hidden may be only a brief instant. It can never be longer than about 7 minutes."
+  },
+  {
+   "id": "when-chickens-go-to-bed-in-the-daytime",
+   "topic": 4,
+   "type": "fact",
+   "title": "When Chickens Go to Bed in the Daytime",
+   "img": "4.25.jpg",
+   "w": 900,
+   "h": 308,
+   "imgTitle": "",
+   "credit": "credit a: modification of work by Rick Fienberg, American Astronomical Socity/TravelQuest International; credit b: modification of work by Brian Day.",
+   "fig": "4.25",
+   "sec": "4.8 Eclipses of the Sun and Moon",
+   "text": "In the few minutes just before the Sun is totally covered, the sky darkens noticeably. Some flowers close up, and chickens may go to roost. Animals and people may get confused by the eerie twilight.",
+   "wow": "During the total eclipse, the sky is dark enough for planets to show, and usually the brighter stars too."
+  },
+  {
+   "id": "the-sun-s-hidden-corona",
+   "topic": 4,
+   "type": "fact",
+   "title": "The Sun's Hidden Corona",
+   "img": "4.23.jpg",
+   "w": 975,
+   "h": 425,
+   "imgTitle": "The Sun’s Corona",
+   "credit": "credit: modification of work by Lutfar Rahman Nirjhar",
+   "fig": "4.23",
+   "sec": "4.8 Eclipses of the Sun and Moon",
+   "text": "The corona is the Sun's outer atmosphere. It is made of thin gases that reach out for millions of miles in all directions. Usually we cannot see it, because its light is feeble compared with the light from the layers of the Sun beneath it. It shows only when the Moon blots out the Sun's bright disk in a total eclipse."
+  },
+  {
+   "id": "protect-your-eyes",
+   "topic": 4,
+   "type": "fact",
+   "title": "Protect Your Eyes!",
+   "img": "15.2.jpg",
+   "w": 487,
+   "h": 544,
+   "imgTitle": "Earth and the Sun",
+   "credit": "credit: modification of work by SOHO/EIT/ESA",
+   "fig": "15.2",
+   "sec": "15.2 The Structure and Composition of the Sun",
+   "text": "It is extremely dangerous to look straight at the Sun. Even a brief look can damage your eyes. When the Moon covers part of the Sun, the uncovered part is just as dangerous as ever. Use specially made eclipse glasses.",
+   "wow": "Sunglasses, smoked glass, and many other homemade filters are NOT safe."
+  },
+  {
+   "id": "a-safe-way-to-watch",
+   "topic": 4,
+   "type": "fact",
+   "title": "A Safe Way to Watch",
+   "img": "4.21.jpg",
+   "w": 975,
+   "h": 779,
+   "imgTitle": "Solar Eclipse",
+   "credit": "",
+   "fig": "4.21",
+   "sec": "4.8 Eclipses of the Sun and Moon",
+   "text": "Punch a small hole, about 1 millimeter wide, in a piece of cardboard. Hold the cardboard several feet above a light surface, like a white sheet of paper, with the hole \"aimed\" at the Sun. The hole makes a fuzzy but good enough image of the eclipsed Sun on the paper.",
+   "wow": "A kitchen colander also makes an excellent pinhole projector."
+  },
+  {
+   "id": "hundreds-of-tiny-suns",
+   "topic": 4,
+   "type": "fact",
+   "title": "Hundreds of Tiny Suns",
+   "img": "4.21.jpg",
+   "w": 975,
+   "h": 779,
+   "imgTitle": "Solar Eclipse",
+   "credit": "",
+   "fig": "4.21",
+   "sec": "4.8 Eclipses of the Sun and Moon",
+   "text": "During a partial eclipse, at the right time of year, the tiny spaces between a tree's leaves can act like pinholes. Each one makes a little image of the Sun on a wall or sidewalk.",
+   "wow": "Watching hundreds of little crescent Suns dancing in the breeze can be captivating."
+  },
+  {
+   "id": "the-eclipse-chasers",
+   "topic": 4,
+   "type": "fact",
+   "title": "The Eclipse Chasers",
+   "img": "4.23.jpg",
+   "w": 975,
+   "h": 425,
+   "imgTitle": "The Sun’s Corona",
+   "credit": "credit: modification of work by Lutfar Rahman Nirjhar",
+   "fig": "4.23",
+   "sec": "4.8 Eclipses of the Sun and Moon",
+   "text": "A total eclipse of the Sun is so spectacular that some people make a hobby of \"eclipse chasing\". They brag about how many they have seen in their lifetimes. Much of Earth's surface is water, so chasing eclipses can mean long boat trips and air travel."
+  },
+  {
+   "id": "hiding-from-the-eclipse",
+   "topic": 4,
+   "type": "fact",
+   "title": "Hiding from the Eclipse",
+   "img": "4.23.jpg",
+   "w": 975,
+   "h": 425,
+   "imgTitle": "The Sun’s Corona",
+   "credit": "credit: modification of work by Lutfar Rahman Nirjhar",
+   "fig": "4.23",
+   "sec": "4.8 Eclipses of the Sun and Moon",
+   "text": "Old folklore says eclipses are dangerous times to be outdoors. That is not true. As long as you do not look straight at the Sun, the partial part of an eclipse is no more dangerous than being out in sunlight. During two total eclipses in Australia in the 1900s, schoolchildren hid indoors with their heads under their desks.",
+   "wow": "What a pity. They missed what would have been one of the most memorable experiences of their lives."
+  },
+  {
+   "id": "the-great-eclipse-of-2017",
+   "topic": 4,
+   "type": "fact",
+   "title": "The Great Eclipse of 2017",
+   "img": "4.25.jpg",
+   "w": 900,
+   "h": 308,
+   "imgTitle": "",
+   "credit": "credit a: modification of work by Rick Fienberg, American Astronomical Socity/TravelQuest International; credit b: modification of work by Brian Day.",
+   "fig": "4.25",
+   "sec": "4.8 Eclipses of the Sun and Moon",
+   "text": "On August 21, 2017, a total eclipse of the Sun could be seen across a large stretch of the United States. Millions of people from around the country and the world saw it.",
+   "wow": "The left picture combines short, medium, and long exposures. No single exposure can capture the huge range of brightness the Sun shows."
+  },
+  {
+   "id": "the-copper-red-moon",
+   "topic": 4,
+   "type": "fact",
+   "title": "The Copper-Red Moon",
+   "img": "4.25.jpg",
+   "w": 900,
+   "h": 308,
+   "imgTitle": "",
+   "credit": "credit a: modification of work by Rick Fienberg, American Astronomical Socity/TravelQuest International; credit b: modification of work by Brian Day.",
+   "fig": "4.25",
+   "sec": "4.8 Eclipses of the Sun and Moon",
+   "text": "Even when the Moon is totally inside Earth's shadow, it is still faintly visible. It usually looks a dull coppery red. The light on it is sunlight that was bent into Earth's shadow as it passed through Earth's air.",
+   "wow": "The right-hand pictures show a total eclipse of the Moon seen over California on January 31, 2018."
+  },
+  {
+   "id": "the-eclipse-for-everyone",
+   "topic": 4,
+   "type": "fact",
+   "title": "The Eclipse for Everyone",
+   "img": "4.24.jpg",
+   "w": 975,
+   "h": 435,
+   "imgTitle": "Geometry of a Lunar Eclipse",
+   "credit": "",
+   "fig": "4.24",
+   "sec": "4.8 Eclipses of the Sun and Moon",
+   "text": "An eclipse of the Sun can be seen only from certain areas of Earth. An eclipse of the Moon can be seen by everyone on the night side of Earth who can see the Moon. That is why, from any one place, eclipses of the Moon are seen far more often than eclipses of the Sun.",
+   "wow": "And since a full moon is not dangerous to look at, everyone can watch the whole thing without worry."
+  },
+  {
+   "id": "a-slow-show",
+   "topic": 4,
+   "type": "fact",
+   "title": "A Slow Show",
+   "img": "4.24.jpg",
+   "w": 975,
+   "h": 435,
+   "imgTitle": "Geometry of a Lunar Eclipse",
+   "credit": "",
+   "fig": "4.24",
+   "sec": "4.8 Eclipses of the Sun and Moon",
+   "text": "Eclipses of the Moon last longer than eclipses of the Sun. If the Moon goes through the center of Earth's shadow, it can stay totally eclipsed for as long as 1 hour and 40 minutes.",
+   "wow": "Total eclipses of the Moon happen, on average, about once every two or three years."
+  },
+  {
+   "id": "earth-s-long-shadow",
+   "topic": 4,
+   "type": "fact",
+   "title": "Earth's Long Shadow",
+   "img": "4.24.jpg",
+   "w": 975,
+   "h": 435,
+   "imgTitle": "Geometry of a Lunar Eclipse",
+   "credit": "",
+   "fig": "4.24",
+   "sec": "4.8 Eclipses of the Sun and Moon",
+   "text": "Earth's dark shadow is about 1.4 million kilometers long. The Moon is, on average, 384,000 kilometers away. At that distance, the shadow is wide enough to cover about four full moons.",
+   "wow": "As the Moon begins to dip into the shadow, you can soon see the curved shape of Earth's shadow on it."
+  },
+  {
+   "id": "eclipses-on-schedule",
+   "topic": 4,
+   "type": "fact",
+   "title": "Eclipses on Schedule",
+   "img": "3.6.jpg",
+   "w": 325,
+   "h": 446,
+   "imgTitle": "Isaac Newton (1643–1727), 1689 Portrait by Sir Godfrey Kneller",
+   "credit": "",
+   "fig": "3.6",
+   "sec": "3.3 Newton’s Great Synthesis",
+   "text": "Long ago, people stood frightened when the Sun or Moon went dark, fearing that the gods were displeased. Today, thanks to our understanding of gravity and motion, eclipses can be predicted centuries ahead of time."
+  },
+  {
+   "id": "light-is-a-wave",
+   "topic": 5,
    "type": "fact",
    "title": "Light Is a Wave",
    "img": "5.3.jpg",
@@ -3154,7 +4536,7 @@
   },
   {
    "id": "white-light-hides-a-rainbow",
-   "topic": 4,
+   "topic": 5,
    "type": "fact",
    "title": "White Light Hides a Rainbow",
    "img": "5.9.jpg",
@@ -3168,7 +4550,7 @@
   },
   {
    "id": "how-rainbows-happen",
-   "topic": 4,
+   "topic": 5,
    "type": "fact",
    "title": "How Rainbows Happen",
    "img": "5.13.jpg",
@@ -3182,7 +4564,7 @@
   },
   {
    "id": "light-we-cannot-see",
-   "topic": 4,
+   "topic": 5,
    "type": "fact",
    "title": "Light We Cannot See",
    "img": "5.6.jpg",
@@ -3196,7 +4578,7 @@
   },
   {
    "id": "star-barcodes",
-   "topic": 4,
+   "topic": 5,
    "type": "fact",
    "title": "Star Barcodes",
    "img": "5.12.jpg",
@@ -3210,7 +4592,7 @@
   },
   {
    "id": "color-tells-temperature",
-   "topic": 4,
+   "topic": 5,
    "type": "fact",
    "title": "Color Tells Temperature",
    "img": "5.8.jpg",
@@ -3224,7 +4606,7 @@
   },
   {
    "id": "the-doppler-effect",
-   "topic": 4,
+   "topic": 5,
    "type": "fact",
    "title": "The Doppler Effect",
    "img": "5.22.jpg",
@@ -3238,7 +4620,7 @@
   },
   {
    "id": "atoms-are-mostly-empty",
-   "topic": 4,
+   "topic": 5,
    "type": "fact",
    "title": "Atoms Are Mostly Empty",
    "img": "5.14.jpg",
@@ -3252,7 +4634,7 @@
   },
   {
    "id": "the-sun-in-secret-colors",
-   "topic": 4,
+   "topic": 5,
    "type": "fact",
    "title": "The Sun in Secret Colors",
    "img": "5.1.jpg",
@@ -3266,7 +4648,7 @@
   },
   {
    "id": "one-sky-many-views",
-   "topic": 4,
+   "topic": 5,
    "type": "fact",
    "title": "One Sky, Many Views",
    "img": "6.2.jpg",
@@ -3280,7 +4662,7 @@
   },
   {
    "id": "bigger-mirror-fainter-stars",
-   "topic": 4,
+   "topic": 5,
    "type": "fact",
    "title": "Bigger Mirror, Fainter Stars",
    "img": "6.9.jpg",
@@ -3294,7 +4676,7 @@
   },
   {
    "id": "why-telescopes-live-on-mountains",
-   "topic": 4,
+   "topic": 5,
    "type": "fact",
    "title": "Why Telescopes Live on Mountains",
    "img": "6.12.jpg",
@@ -3308,7 +4690,7 @@
   },
   {
    "id": "taking-the-twinkle-out",
-   "topic": 4,
+   "topic": 5,
    "type": "fact",
    "title": "Taking the Twinkle Out",
    "img": "6.13.jpg",
@@ -3322,7 +4704,7 @@
   },
   {
    "id": "infrared-eyes",
-   "topic": 4,
+   "topic": 5,
    "type": "fact",
    "title": "Infrared Eyes",
    "img": "6.15.jpg",
@@ -3336,7 +4718,7 @@
   },
   {
    "id": "dishes-that-work-as-a-team",
-   "topic": 4,
+   "topic": 5,
    "type": "fact",
    "title": "Dishes That Work as a Team",
    "img": "6.20.jpg",
@@ -3350,7 +4732,7 @@
   },
   {
    "id": "hubble-a-telescope-in-space",
-   "topic": 4,
+   "topic": 5,
    "type": "fact",
    "title": "Hubble: A Telescope in Space",
    "img": "6.1.jpg",
@@ -3364,7 +4746,7 @@
   },
   {
    "id": "10-000-galaxies-in-a-speck-of-sky",
-   "topic": 4,
+   "topic": 5,
    "type": "fact",
    "title": "10,000 Galaxies in a Speck of Sky",
    "img": "6.25.jpg",
@@ -3379,7 +4761,7 @@
   },
   {
    "id": "the-golden-mirror",
-   "topic": 4,
+   "topic": 5,
    "type": "fact",
    "title": "The Golden Mirror",
    "img": "6.27.jpg",
@@ -3393,7 +4775,7 @@
   },
   {
    "id": "refractor-vs-reflector",
-   "topic": 4,
+   "topic": 5,
    "type": "vs",
    "title": "Refractor vs. Reflector",
    "img": "6.5.jpg",
@@ -3417,7 +4799,7 @@
   },
   {
    "id": "a-flat-family",
-   "topic": 5,
+   "topic": 6,
    "type": "fact",
    "title": "A Flat Family",
    "img": "7.3.jpg",
@@ -3431,7 +4813,7 @@
   },
   {
    "id": "how-the-solar-system-was-born",
-   "topic": 5,
+   "topic": 6,
    "type": "fact",
    "title": "How the Solar System Was Born",
    "img": "7.17.jpg",
@@ -3445,7 +4827,7 @@
   },
   {
    "id": "counting-craters",
-   "topic": 5,
+   "topic": 6,
    "type": "fact",
    "title": "Counting Craters",
    "img": "7.15.jpg",
@@ -3459,7 +4841,7 @@
   },
   {
    "id": "rock-clocks",
-   "topic": 5,
+   "topic": 6,
    "type": "fact",
    "title": "Rock Clocks",
    "img": "7.16.jpg",
@@ -3473,7 +4855,7 @@
   },
   {
    "id": "footsteps-on-another-world",
-   "topic": 5,
+   "topic": 6,
    "type": "fact",
    "title": "Footsteps on Another World",
    "img": "7.2.jpg",
@@ -3487,7 +4869,7 @@
   },
   {
    "id": "a-selfie-from-mars",
-   "topic": 5,
+   "topic": 6,
    "type": "fact",
    "title": "A Selfie from Mars",
    "img": "7.1.jpg",
@@ -3501,7 +4883,7 @@
   },
   {
    "id": "a-comet-crashes-into-jupiter",
-   "topic": 5,
+   "topic": 6,
    "type": "fact",
    "title": "A Comet Crashes into Jupiter",
    "img": "7.14.jpg",
@@ -3515,7 +4897,7 @@
   },
   {
    "id": "what-is-a-dwarf-planet",
-   "topic": 5,
+   "topic": 6,
    "type": "fact",
    "title": "What Is a Dwarf Planet?",
    "img": "7.6.jpg",
@@ -3529,7 +4911,7 @@
   },
   {
    "id": "rocky-planets-vs-giant-planets",
-   "topic": 5,
+   "topic": 6,
    "type": "vs",
    "title": "Rocky Planets vs. Giant Planets",
    "img": "7.5.jpg",
@@ -3553,7 +4935,7 @@
   },
   {
    "id": "the-blue-marble",
-   "topic": 6,
+   "topic": 7,
    "type": "fact",
    "title": "The Blue Marble",
    "img": "8.2.jpg",
@@ -3567,7 +4949,7 @@
   },
   {
    "id": "inside-earth",
-   "topic": 6,
+   "topic": 7,
    "type": "fact",
    "title": "Inside Earth",
    "img": "8.3.jpg",
@@ -3581,7 +4963,7 @@
   },
   {
    "id": "earth-s-invisible-shield",
-   "topic": 6,
+   "topic": 7,
    "type": "fact",
    "title": "Earth's Invisible Shield",
    "img": "8.5.jpg",
@@ -3595,7 +4977,7 @@
   },
   {
    "id": "the-ground-is-moving",
-   "topic": 6,
+   "topic": 7,
    "type": "fact",
    "title": "The Ground Is Moving",
    "img": "8.7.jpg",
@@ -3609,7 +4991,7 @@
   },
   {
    "id": "an-ocean-of-air",
-   "topic": 6,
+   "topic": 7,
    "type": "fact",
    "title": "An Ocean of Air",
    "img": "8.12.jpg",
@@ -3623,7 +5005,7 @@
   },
   {
    "id": "earth-s-blanket",
-   "topic": 6,
+   "topic": 7,
    "type": "fact",
    "title": "Earth's Blanket",
    "img": "8.17.jpg",
@@ -3637,7 +5019,7 @@
   },
   {
    "id": "meteor-crater",
-   "topic": 6,
+   "topic": 7,
    "type": "fact",
    "title": "Meteor Crater",
    "img": "8.21.jpg",
@@ -3651,7 +5033,7 @@
   },
   {
    "id": "the-day-the-dinosaurs-died",
-   "topic": 6,
+   "topic": 7,
    "type": "fact",
    "title": "The Day the Dinosaurs Died",
    "img": "8.22.jpg",
@@ -3665,7 +5047,7 @@
   },
   {
    "id": "the-tunguska-blast",
-   "topic": 6,
+   "topic": 7,
    "type": "fact",
    "title": "The Tunguska Blast",
    "img": "8.20.jpg",
@@ -3679,7 +5061,7 @@
   },
   {
    "id": "footprints-that-last",
-   "topic": 6,
+   "topic": 7,
    "type": "fact",
    "title": "Footprints That Last",
    "img": "9.1.jpg",
@@ -3693,7 +5075,7 @@
   },
   {
    "id": "the-two-faces-of-the-moon",
-   "topic": 6,
+   "topic": 7,
    "type": "fact",
    "title": "The Two Faces of the Moon",
    "img": "9.2.jpg",
@@ -3707,7 +5089,7 @@
   },
   {
    "id": "how-to-make-a-crater",
-   "topic": 6,
+   "topic": 7,
    "type": "fact",
    "title": "How to Make a Crater",
    "img": "9.14.jpg",
@@ -3722,7 +5104,7 @@
   },
   {
    "id": "where-did-the-moon-come-from",
-   "topic": 6,
+   "topic": 7,
    "type": "fact",
    "title": "Where Did the Moon Come From?",
    "img": "7.15.jpg",
@@ -3736,7 +5118,7 @@
   },
   {
    "id": "the-moon-is-darker-than-you-think",
-   "topic": 6,
+   "topic": 7,
    "type": "fact",
    "title": "The Moon Is Darker Than You Think",
    "img": "9.17.jpg",
@@ -3750,7 +5132,7 @@
   },
   {
    "id": "speedy-mercury",
-   "topic": 6,
+   "topic": 7,
    "type": "fact",
    "title": "Speedy Mercury",
    "img": "9.22.jpg",
@@ -3765,7 +5147,7 @@
   },
   {
    "id": "mercury-s-giant-metal-heart",
-   "topic": 6,
+   "topic": 7,
    "type": "fact",
    "title": "Mercury's Giant Metal Heart",
    "img": "9.20.jpg",
@@ -3779,7 +5161,7 @@
   },
   {
    "id": "venus-the-cloud-wrapped-planet",
-   "topic": 7,
+   "topic": 8,
    "type": "fact",
    "title": "Venus: The Cloud-Wrapped Planet",
    "img": "10.2.jpg",
@@ -3793,7 +5175,7 @@
   },
   {
    "id": "hotter-than-an-oven",
-   "topic": 7,
+   "topic": 8,
    "type": "fact",
    "title": "Hotter Than an Oven",
    "img": "10.11.jpg",
@@ -3807,7 +5189,7 @@
   },
   {
    "id": "seeing-through-the-clouds",
-   "topic": 7,
+   "topic": 8,
    "type": "fact",
    "title": "Seeing Through the Clouds",
    "img": "10.6.jpg",
@@ -3821,7 +5203,7 @@
   },
   {
    "id": "a-backward-planet",
-   "topic": 7,
+   "topic": 8,
    "type": "fact",
    "title": "A Backward Planet",
    "img": "10.6.jpg",
@@ -3836,7 +5218,7 @@
   },
   {
    "id": "why-is-mars-red",
-   "topic": 7,
+   "topic": 8,
    "type": "fact",
    "title": "Why Is Mars Red?",
    "img": "10.13.jpg",
@@ -3850,7 +5232,7 @@
   },
   {
    "id": "the-biggest-volcano",
-   "topic": 7,
+   "topic": 8,
    "type": "fact",
    "title": "The Biggest Volcano",
    "img": "10.18.jpg",
@@ -3864,7 +5246,7 @@
   },
   {
    "id": "a-canyon-as-wide-as-a-continent",
-   "topic": 7,
+   "topic": 8,
    "type": "fact",
    "title": "A Canyon as Wide as a Continent",
    "img": "10.19.jpg",
@@ -3878,7 +5260,7 @@
   },
   {
    "id": "rivers-that-dried-up",
-   "topic": 7,
+   "topic": 8,
    "type": "fact",
    "title": "Rivers That Dried Up",
    "img": "10.27.jpg",
@@ -3892,7 +5274,7 @@
   },
   {
    "id": "ice-caps-on-mars",
-   "topic": 7,
+   "topic": 8,
    "type": "fact",
    "title": "Ice Caps on Mars",
    "img": "10.25.jpg",
@@ -3906,7 +5288,7 @@
   },
   {
    "id": "dust-devils",
-   "topic": 7,
+   "topic": 8,
    "type": "fact",
    "title": "Dust Devils",
    "img": "10.23.jpg",
@@ -3920,7 +5302,7 @@
   },
   {
    "id": "the-face-on-mars",
-   "topic": 7,
+   "topic": 8,
    "type": "fact",
    "title": "The \"Face\" on Mars",
    "img": "10.31.jpg",
@@ -3934,7 +5316,7 @@
   },
   {
    "id": "canals-that-never-were",
-   "topic": 7,
+   "topic": 8,
    "type": "fact",
    "title": "Canals That Never Were",
    "img": "10.4.jpg",
@@ -3948,7 +5330,7 @@
   },
   {
    "id": "flying-on-another-world",
-   "topic": 7,
+   "topic": 8,
    "type": "fact",
    "title": "Flying on Another World",
    "img": "10.32.jpg",
@@ -3962,7 +5344,7 @@
   },
   {
    "id": "free-samples-from-mars",
-   "topic": 7,
+   "topic": 8,
    "type": "fact",
    "title": "Free Samples from Mars",
    "img": "10.16.jpg",
@@ -3976,7 +5358,7 @@
   },
   {
    "id": "jupiter-king-of-the-planets",
-   "topic": 8,
+   "topic": 9,
    "type": "fact",
    "title": "Jupiter, King of the Planets",
    "img": "11.2.jpg",
@@ -3990,7 +5372,7 @@
   },
   {
    "id": "a-storm-bigger-than-earth",
-   "topic": 8,
+   "topic": 9,
    "type": "fact",
    "title": "A Storm Bigger Than Earth",
    "img": "11.19.jpg",
@@ -4004,7 +5386,7 @@
   },
   {
    "id": "no-ground-to-stand-on",
-   "topic": 8,
+   "topic": 9,
    "type": "fact",
    "title": "No Ground to Stand On",
    "img": "11.7.jpg",
@@ -4018,7 +5400,7 @@
   },
   {
    "id": "diving-into-jupiter",
-   "topic": 8,
+   "topic": 9,
    "type": "fact",
    "title": "Diving into Jupiter",
    "img": "11.3.jpg",
@@ -4032,7 +5414,7 @@
   },
   {
    "id": "saturn-could-float",
-   "topic": 8,
+   "topic": 9,
    "type": "fact",
    "title": "Saturn Could Float",
    "img": "11.11.jpg",
@@ -4046,7 +5428,7 @@
   },
   {
    "id": "saturn-s-six-sided-storm",
-   "topic": 8,
+   "topic": 9,
    "type": "fact",
    "title": "Saturn's Six-Sided Storm",
    "img": "11.14.jpg",
@@ -4060,7 +5442,7 @@
   },
   {
    "id": "earth-from-saturn",
-   "topic": 8,
+   "topic": 9,
    "type": "fact",
    "title": "Earth from Saturn",
    "img": "11.4.jpg",
@@ -4074,7 +5456,7 @@
   },
   {
    "id": "the-sideways-planet",
-   "topic": 8,
+   "topic": 9,
    "type": "fact",
    "title": "The Sideways Planet",
    "img": "11.6.jpg",
@@ -4088,7 +5470,7 @@
   },
   {
    "id": "windy-neptune",
-   "topic": 8,
+   "topic": 9,
    "type": "fact",
    "title": "Windy Neptune",
    "img": "11.15.jpg",
@@ -4102,7 +5484,7 @@
   },
   {
    "id": "jupiter-s-stripes",
-   "topic": 8,
+   "topic": 9,
    "type": "fact",
    "title": "Jupiter's Stripes",
    "img": "11.10.jpg",
@@ -4116,7 +5498,7 @@
   },
   {
    "id": "gas-giants-vs-ice-giants",
-   "topic": 8,
+   "topic": 9,
    "type": "vs",
    "title": "Gas Giants vs. Ice Giants",
    "img": "11.1.jpg",
@@ -4140,7 +5522,7 @@
   },
   {
    "id": "so-many-moons",
-   "topic": 9,
+   "topic": 10,
    "type": "fact",
    "title": "So Many Moons",
    "img": "12.2.jpg",
@@ -4154,7 +5536,7 @@
   },
   {
    "id": "io-the-volcano-moon",
-   "topic": 9,
+   "topic": 10,
    "type": "fact",
    "title": "Io: The Volcano Moon",
    "img": "12.8.jpg",
@@ -4168,7 +5550,7 @@
   },
   {
    "id": "europa-s-hidden-ocean",
-   "topic": 9,
+   "topic": 10,
    "type": "fact",
    "title": "Europa's Hidden Ocean",
    "img": "12.5.jpg",
@@ -4183,7 +5565,7 @@
   },
   {
    "id": "the-biggest-moon",
-   "topic": 9,
+   "topic": 10,
    "type": "fact",
    "title": "The Biggest Moon",
    "img": "12.4.jpg",
@@ -4197,7 +5579,7 @@
   },
   {
    "id": "titan-s-lakes",
-   "topic": 9,
+   "topic": 10,
    "type": "fact",
    "title": "Titan's Lakes",
    "img": "12.14.jpg",
@@ -4212,7 +5594,7 @@
   },
   {
    "id": "the-fountains-of-enceladus",
-   "topic": 9,
+   "topic": 10,
    "type": "fact",
    "title": "The Fountains of Enceladus",
    "img": "12.29.jpg",
@@ -4226,7 +5608,7 @@
   },
   {
    "id": "triton-the-backward-moon",
-   "topic": 9,
+   "topic": 10,
    "type": "fact",
    "title": "Triton, the Backward Moon",
    "img": "12.16.jpg",
@@ -4240,7 +5622,7 @@
   },
   {
    "id": "what-are-saturn-s-rings",
-   "topic": 9,
+   "topic": 10,
    "type": "fact",
    "title": "What Are Saturn's Rings?",
    "img": "12.26.jpg",
@@ -4255,7 +5637,7 @@
   },
   {
    "id": "rings-everywhere",
-   "topic": 9,
+   "topic": 10,
    "type": "fact",
    "title": "Rings Everywhere",
    "img": "12.25.jpg",
@@ -4269,7 +5651,7 @@
   },
   {
    "id": "shepherd-moons",
-   "topic": 9,
+   "topic": 10,
    "type": "fact",
    "title": "Shepherd Moons",
    "img": "12.32.jpg",
@@ -4283,7 +5665,7 @@
   },
   {
    "id": "pluto-up-close",
-   "topic": 9,
+   "topic": 10,
    "type": "fact",
    "title": "Pluto Up Close",
    "img": "12.21.jpg",
@@ -4297,7 +5679,7 @@
   },
   {
    "id": "finding-pluto",
-   "topic": 9,
+   "topic": 10,
    "type": "fact",
    "title": "Finding Pluto",
    "img": "12.19.jpg",
@@ -4312,7 +5694,7 @@
   },
   {
    "id": "pluto-s-partner",
-   "topic": 9,
+   "topic": 10,
    "type": "fact",
    "title": "Pluto's Partner",
    "img": "12.24.jpg",
@@ -4326,7 +5708,7 @@
   },
   {
    "id": "the-asteroid-belt",
-   "topic": 10,
+   "topic": 11,
    "type": "fact",
    "title": "The Asteroid Belt",
    "img": "13.2.jpg",
@@ -4341,7 +5723,7 @@
   },
   {
    "id": "ceres-and-vesta",
-   "topic": 10,
+   "topic": 11,
    "type": "fact",
    "title": "Ceres and Vesta",
    "img": "13.11.jpg",
@@ -4355,7 +5737,7 @@
   },
   {
    "id": "an-asteroid-with-a-moon",
-   "topic": 10,
+   "topic": 11,
    "type": "fact",
    "title": "An Asteroid with a Moon",
    "img": "13.6.jpg",
@@ -4369,7 +5751,7 @@
   },
   {
    "id": "a-flying-pile-of-rubble",
-   "topic": 10,
+   "topic": 11,
    "type": "fact",
    "title": "A Flying Pile of Rubble",
    "img": "13.9.jpg",
@@ -4383,7 +5765,7 @@
   },
   {
    "id": "anatomy-of-a-comet",
-   "topic": 10,
+   "topic": 11,
    "type": "fact",
    "title": "Anatomy of a Comet",
    "img": "13.18.jpg",
@@ -4398,7 +5780,7 @@
   },
   {
    "id": "which-way-does-the-tail-point",
-   "topic": 10,
+   "topic": 11,
    "type": "fact",
    "title": "Which Way Does the Tail Point?",
    "img": "13.22.jpg",
@@ -4412,7 +5794,7 @@
   },
   {
    "id": "halley-s-comet",
-   "topic": 10,
+   "topic": 11,
    "type": "fact",
    "title": "Halley's Comet",
    "img": "13.16.jpg",
@@ -4427,7 +5809,7 @@
   },
   {
    "id": "landing-on-a-comet",
-   "topic": 10,
+   "topic": 11,
    "type": "fact",
    "title": "Landing on a Comet",
    "img": "13.24.jpg",
@@ -4441,7 +5823,7 @@
   },
   {
    "id": "where-comets-come-from",
-   "topic": 10,
+   "topic": 11,
    "type": "fact",
    "title": "Where Comets Come From",
    "img": "13.27.jpg",
@@ -4455,7 +5837,7 @@
   },
   {
    "id": "could-one-hit-us",
-   "topic": 10,
+   "topic": 11,
    "type": "fact",
    "title": "Could One Hit Us?",
    "img": "13.13.jpg",
@@ -4469,7 +5851,7 @@
   },
   {
    "id": "shooting-stars-are-not-stars",
-   "topic": 10,
+   "topic": 11,
    "type": "fact",
    "title": "Shooting Stars Are Not Stars",
    "img": "14.5.jpg",
@@ -4484,7 +5866,7 @@
   },
   {
    "id": "rocks-from-space",
-   "topic": 10,
+   "topic": 11,
    "type": "fact",
    "title": "Rocks from Space",
    "img": "14.9.jpg",
@@ -4498,7 +5880,7 @@
   },
   {
    "id": "hunting-meteorites-on-ice",
-   "topic": 10,
+   "topic": 11,
    "type": "fact",
    "title": "Hunting Meteorites on Ice",
    "img": "14.7.jpg",
@@ -4512,7 +5894,7 @@
   },
   {
    "id": "a-meteorite-full-of-surprises",
-   "topic": 10,
+   "topic": 11,
    "type": "fact",
    "title": "A Meteorite Full of Surprises",
    "img": "14.10.jpg",
@@ -4526,7 +5908,7 @@
   },
   {
    "id": "a-baby-solar-system",
-   "topic": 10,
+   "topic": 11,
    "type": "fact",
    "title": "A Baby Solar System",
    "img": "14.15.jpg",
@@ -4540,7 +5922,7 @@
   },
   {
    "id": "asteroid-vs-comet",
-   "topic": 10,
+   "topic": 11,
    "type": "vs",
    "title": "Asteroid vs. Comet",
    "img": "13.5.jpg",
@@ -4564,7 +5946,7 @@
   },
   {
    "id": "meteor-vs-meteorite",
-   "topic": 10,
+   "topic": 11,
    "type": "vs",
    "title": "Meteor vs. Meteorite",
    "img": "14.2.jpg",
@@ -4588,7 +5970,7 @@
   },
   {
    "id": "how-big-is-the-sun",
-   "topic": 11,
+   "topic": 12,
    "type": "fact",
    "title": "How Big Is the Sun?",
    "img": "15.2.jpg",
@@ -4603,7 +5985,7 @@
   },
   {
    "id": "layers-of-the-sun",
-   "topic": 11,
+   "topic": 12,
    "type": "fact",
    "title": "Layers of the Sun",
    "img": "15.4.jpg",
@@ -4617,7 +5999,7 @@
   },
   {
    "id": "the-bubbling-surface",
-   "topic": 11,
+   "topic": 12,
    "type": "fact",
    "title": "The Bubbling Surface",
    "img": "15.6.jpg",
@@ -4631,7 +6013,7 @@
   },
   {
    "id": "sunspots",
-   "topic": 11,
+   "topic": 12,
    "type": "fact",
    "title": "Sunspots",
    "img": "15.13.jpg",
@@ -4645,7 +6027,7 @@
   },
   {
    "id": "the-sun-s-11-year-beat",
-   "topic": 11,
+   "topic": 12,
    "type": "fact",
    "title": "The Sun's 11-Year Beat",
    "img": "15.22.jpg",
@@ -4659,7 +6041,7 @@
   },
   {
    "id": "loops-of-fire",
-   "topic": 11,
+   "topic": 12,
    "type": "fact",
    "title": "Loops of Fire",
    "img": "15.19.jpg",
@@ -4673,7 +6055,7 @@
   },
   {
    "id": "storms-from-the-sun",
-   "topic": 11,
+   "topic": 12,
    "type": "fact",
    "title": "Storms from the Sun",
    "img": "15.21.jpg",
@@ -4687,7 +6069,7 @@
   },
   {
    "id": "northern-and-southern-lights",
-   "topic": 11,
+   "topic": 12,
    "type": "fact",
    "title": "Northern and Southern Lights",
    "img": "15.12.jpg",
@@ -4701,7 +6083,7 @@
   },
   {
    "id": "the-corona-mystery",
-   "topic": 11,
+   "topic": 12,
    "type": "fact",
    "title": "The Corona Mystery",
    "img": "15.7.jpg",
@@ -4715,7 +6097,7 @@
   },
   {
    "id": "she-found-what-stars-are-made-of",
-   "topic": 11,
+   "topic": 12,
    "type": "fact",
    "title": "She Found What Stars Are Made Of",
    "img": "15.3.jpg",
@@ -4729,7 +6111,7 @@
   },
   {
    "id": "how-the-sun-shines",
-   "topic": 11,
+   "topic": 12,
    "type": "fact",
    "title": "How the Sun Shines",
    "img": "16.5.jpg",
@@ -4744,7 +6126,7 @@
   },
   {
    "id": "light-s-long-trip-out",
-   "topic": 11,
+   "topic": 12,
    "type": "fact",
    "title": "Light's Long Trip Out",
    "img": "16.13.jpg",
@@ -4758,7 +6140,7 @@
   },
   {
    "id": "a-giant-balancing-act",
-   "topic": 11,
+   "topic": 12,
    "type": "fact",
    "title": "A Giant Balancing Act",
    "img": "16.11.jpg",
@@ -4772,7 +6154,7 @@
   },
   {
    "id": "ghost-particles",
-   "topic": 11,
+   "topic": 12,
    "type": "fact",
    "title": "Ghost Particles",
    "img": "16.14.jpg",
@@ -4787,7 +6169,7 @@
   },
   {
    "id": "the-sun-rings-like-a-bell",
-   "topic": 11,
+   "topic": 12,
    "type": "fact",
    "title": "The Sun Rings Like a Bell",
    "img": "16.17.jpg",
@@ -4801,7 +6183,7 @@
   },
   {
    "id": "how-long-will-the-sun-last",
-   "topic": 11,
+   "topic": 12,
    "type": "fact",
    "title": "How Long Will the Sun Last?",
    "img": "16.1.jpg",
@@ -4815,7 +6197,7 @@
   },
   {
    "id": "stars-come-in-colors",
-   "topic": 12,
+   "topic": 13,
    "type": "fact",
    "title": "Stars Come in Colors",
    "img": "17.1.jpg",
@@ -4829,7 +6211,7 @@
   },
   {
    "id": "the-star-alphabet",
-   "topic": 12,
+   "topic": 13,
    "type": "fact",
    "title": "The Star Alphabet",
    "img": "17.6.jpg",
@@ -4844,7 +6226,7 @@
   },
   {
    "id": "the-woman-who-sorted-the-stars",
-   "topic": 12,
+   "topic": 13,
    "type": "fact",
    "title": "The Woman Who Sorted the Stars",
    "img": "17.7.jpg",
@@ -4858,7 +6240,7 @@
   },
   {
    "id": "the-big-dipper-is-changing",
-   "topic": 12,
+   "topic": 13,
    "type": "fact",
    "title": "The Big Dipper Is Changing",
    "img": "17.12.jpg",
@@ -4872,7 +6254,7 @@
   },
   {
    "id": "our-nearest-star-neighbors",
-   "topic": 12,
+   "topic": 13,
    "type": "fact",
    "title": "Our Nearest Star Neighbors",
    "img": "18.3.jpg",
@@ -4886,7 +6268,7 @@
   },
   {
    "id": "stars-with-partners",
-   "topic": 12,
+   "topic": 13,
    "type": "fact",
    "title": "Stars with Partners",
    "img": "18.5.jpg",
@@ -4900,7 +6282,7 @@
   },
   {
    "id": "the-family-portrait-of-stars",
-   "topic": 12,
+   "topic": 13,
    "type": "fact",
    "title": "The Family Portrait of Stars",
    "img": "18.14.jpg",
@@ -4914,7 +6296,7 @@
   },
   {
    "id": "giants-and-dwarfs",
-   "topic": 12,
+   "topic": 13,
    "type": "fact",
    "title": "Giants and Dwarfs",
    "img": "18.16.jpg",
@@ -4928,7 +6310,7 @@
   },
   {
    "id": "the-thumb-trick",
-   "topic": 12,
+   "topic": 13,
    "type": "fact",
    "title": "The Thumb Trick",
    "img": "19.6.jpg",
@@ -4942,7 +6324,7 @@
   },
   {
    "id": "the-star-ruler",
-   "topic": 12,
+   "topic": 13,
    "type": "fact",
    "title": "The Star Ruler",
    "img": "19.10.jpg",
@@ -4956,7 +6338,7 @@
   },
   {
    "id": "a-ball-of-stars",
-   "topic": 12,
+   "topic": 13,
    "type": "fact",
    "title": "A Ball of Stars",
    "img": "19.1.jpg",
@@ -4970,7 +6352,7 @@
   },
   {
    "id": "space-is-not-empty",
-   "topic": 12,
+   "topic": 13,
    "type": "fact",
    "title": "Space Is Not Empty",
    "img": "20.2.jpg",
@@ -4984,7 +6366,7 @@
   },
   {
    "id": "a-hole-in-the-sky",
-   "topic": 12,
+   "topic": 13,
    "type": "fact",
    "title": "A Hole in the Sky?",
    "img": "20.9.jpg",
@@ -4998,7 +6380,7 @@
   },
   {
    "id": "the-horsehead-nebula",
-   "topic": 12,
+   "topic": 13,
    "type": "fact",
    "title": "The Horsehead Nebula",
    "img": "20.11.jpg",
@@ -5012,7 +6394,7 @@
   },
   {
    "id": "why-this-nebula-is-blue",
-   "topic": 12,
+   "topic": 13,
    "type": "fact",
    "title": "Why This Nebula Is Blue",
    "img": "20.13.jpg",
@@ -5026,7 +6408,7 @@
   },
   {
    "id": "the-great-space-recycling",
-   "topic": 12,
+   "topic": 13,
    "type": "fact",
    "title": "The Great Space Recycling",
    "img": "20.7.jpg",
@@ -5040,7 +6422,7 @@
   },
   {
    "id": "how-bright-it-looks-vs-how-bright-it-is",
-   "topic": 12,
+   "topic": 13,
    "type": "vs",
    "title": "How Bright It Looks vs. How Bright It Is",
    "img": "17.2.jpg",
@@ -5064,7 +6446,7 @@
   },
   {
    "id": "star-vs-brown-dwarf-vs-planet",
-   "topic": 12,
+   "topic": 13,
    "type": "vs",
    "title": "Star vs. Brown Dwarf vs. Planet",
    "img": "17.8.jpg",
@@ -5088,7 +6470,7 @@
   },
   {
    "id": "open-cluster-vs-globular-cluster",
-   "topic": 12,
+   "topic": 13,
    "type": "vs",
    "title": "Open Cluster vs. Globular Cluster",
    "img": "22.7.jpg",
@@ -5112,7 +6494,7 @@
   },
   {
    "id": "pillars-of-gas-and-dust",
-   "topic": 13,
+   "topic": 14,
    "type": "fact",
    "title": "Pillars of Gas and Dust",
    "img": "21.2.jpg",
@@ -5126,7 +6508,7 @@
   },
   {
    "id": "how-a-star-is-born",
-   "topic": 13,
+   "topic": 14,
    "type": "fact",
    "title": "How a Star Is Born",
    "img": "21.8.jpg",
@@ -5140,7 +6522,7 @@
   },
   {
    "id": "baby-stars-blow-jets",
-   "topic": 13,
+   "topic": 14,
    "type": "fact",
    "title": "Baby Stars Blow Jets",
    "img": "21.9.jpg",
@@ -5154,7 +6536,7 @@
   },
   {
    "id": "the-orion-nursery",
-   "topic": 13,
+   "topic": 14,
    "type": "fact",
    "title": "The Orion Nursery",
    "img": "21.4.jpg",
@@ -5168,7 +6550,7 @@
   },
   {
    "id": "disks-that-build-planets",
-   "topic": 13,
+   "topic": 14,
    "type": "fact",
    "title": "Disks That Build Planets",
    "img": "21.13.jpg",
@@ -5182,7 +6564,7 @@
   },
   {
    "id": "finding-planets-by-their-tug",
-   "topic": 13,
+   "topic": 14,
    "type": "fact",
    "title": "Finding Planets by Their Tug",
    "img": "21.16.jpg",
@@ -5196,7 +6578,7 @@
   },
   {
    "id": "finding-planets-by-their-shadow",
-   "topic": 13,
+   "topic": 14,
    "type": "fact",
    "title": "Finding Planets by Their Shadow",
    "img": "21.19.jpg",
@@ -5210,7 +6592,7 @@
   },
   {
    "id": "hot-jupiters",
-   "topic": 13,
+   "topic": 14,
    "type": "fact",
    "title": "Hot Jupiters",
    "img": "21.18.jpg",
@@ -5224,7 +6606,7 @@
   },
   {
    "id": "a-photo-of-other-worlds",
-   "topic": 13,
+   "topic": 14,
    "type": "fact",
    "title": "A Photo of Other Worlds",
    "img": "21.21.jpg",
@@ -5238,7 +6620,7 @@
   },
   {
    "id": "planets-everywhere",
-   "topic": 13,
+   "topic": 14,
    "type": "fact",
    "title": "Planets Everywhere",
    "img": "21.27.jpg",
@@ -5252,7 +6634,7 @@
   },
   {
    "id": "when-a-star-runs-low-on-fuel",
-   "topic": 13,
+   "topic": 14,
    "type": "fact",
    "title": "When a Star Runs Low on Fuel",
    "img": "22.2.jpg",
@@ -5267,7 +6649,7 @@
   },
   {
    "id": "betelgeuse-the-red-supergiant",
-   "topic": 13,
+   "topic": 14,
    "type": "fact",
    "title": "Betelgeuse, the Red Supergiant",
    "img": "22.4.jpg",
@@ -5281,7 +6663,7 @@
   },
   {
    "id": "live-fast-die-young",
-   "topic": 13,
+   "topic": 14,
    "type": "fact",
    "title": "Live Fast, Die Young",
    "img": "22.3.jpg",
@@ -5295,7 +6677,7 @@
   },
   {
    "id": "planetary-nebulae",
-   "topic": 13,
+   "topic": 14,
    "type": "fact",
    "title": "Planetary Nebulae",
    "img": "22.18.jpg",
@@ -5310,7 +6692,7 @@
   },
   {
    "id": "a-monster-star",
-   "topic": 13,
+   "topic": 14,
    "type": "fact",
    "title": "A Monster Star",
    "img": "22.20.jpg",
@@ -5324,7 +6706,7 @@
   },
   {
    "id": "the-life-cycle-of-stars",
-   "topic": 13,
+   "topic": 14,
    "type": "fact",
    "title": "The Life Cycle of Stars",
    "img": "23.1.jpg",
@@ -5338,7 +6720,7 @@
   },
   {
    "id": "white-dwarfs",
-   "topic": 14,
+   "topic": 15,
    "type": "fact",
    "title": "White Dwarfs",
    "img": "23.5.jpg",
@@ -5353,7 +6735,7 @@
   },
   {
    "id": "an-onion-made-of-fire",
-   "topic": 14,
+   "topic": 15,
    "type": "fact",
    "title": "An Onion Made of Fire",
    "img": "23.6.jpg",
@@ -5367,7 +6749,7 @@
   },
   {
    "id": "supernova",
-   "topic": 14,
+   "topic": 15,
    "type": "fact",
    "title": "Supernova!",
    "img": "23.7.jpg",
@@ -5381,7 +6763,7 @@
   },
   {
    "id": "the-supernova-of-1987",
-   "topic": 14,
+   "topic": 15,
    "type": "fact",
    "title": "The Supernova of 1987",
    "img": "23.11.jpg",
@@ -5395,7 +6777,7 @@
   },
   {
    "id": "the-crab-nebula",
-   "topic": 14,
+   "topic": 15,
    "type": "fact",
    "title": "The Crab Nebula",
    "img": "23.14.jpg",
@@ -5409,7 +6791,7 @@
   },
   {
    "id": "neutron-stars",
-   "topic": 14,
+   "topic": 15,
    "type": "fact",
    "title": "Neutron Stars",
    "img": "23.16.jpg",
@@ -5424,7 +6806,7 @@
   },
   {
    "id": "pulsars-space-lighthouses",
-   "topic": 14,
+   "topic": 15,
    "type": "fact",
    "title": "Pulsars: Space Lighthouses",
    "img": "23.15.jpg",
@@ -5439,7 +6821,7 @@
   },
   {
    "id": "gamma-ray-bursts",
-   "topic": 14,
+   "topic": 15,
    "type": "fact",
    "title": "Gamma-Ray Bursts",
    "img": "23.20.jpg",
@@ -5453,7 +6835,7 @@
   },
   {
    "id": "you-are-made-of-star-stuff",
-   "topic": 14,
+   "topic": 15,
    "type": "fact",
    "title": "You Are Made of Star Stuff",
    "img": "23.8.jpg",
@@ -5467,7 +6849,7 @@
   },
   {
    "id": "nova-vs-supernova",
-   "topic": 14,
+   "topic": 15,
    "type": "vs",
    "title": "Nova vs. Supernova",
    "img": "23.10.jpg",
@@ -5491,7 +6873,7 @@
   },
   {
    "id": "two-kinds-of-supernova",
-   "topic": 14,
+   "topic": 15,
    "type": "vs",
    "title": "Two Kinds of Supernova",
    "img": "23.9.jpg",
@@ -5515,7 +6897,7 @@
   },
   {
    "id": "white-dwarf-vs-neutron-star-vs-black-hole",
-   "topic": 14,
+   "topic": 15,
    "type": "vs",
    "title": "White Dwarf vs. Neutron Star vs. Black Hole",
    "img": "23.1.jpg",
@@ -5539,7 +6921,7 @@
   },
   {
    "id": "supernova-remnant-vs-fermi-bubbles",
-   "topic": 14,
+   "topic": 15,
    "type": "vs",
    "title": "Supernova Remnant vs. Fermi Bubbles",
    "img": "27.11.jpg",
@@ -5563,7 +6945,7 @@
   },
   {
    "id": "what-is-a-black-hole",
-   "topic": 15,
+   "topic": 16,
    "type": "fact",
    "title": "What Is a Black Hole?",
    "img": "24.1.jpg",
@@ -5577,7 +6959,7 @@
   },
   {
    "id": "the-point-of-no-return",
-   "topic": 15,
+   "topic": 16,
    "type": "fact",
    "title": "The Point of No Return",
    "img": "24.12.jpg",
@@ -5592,7 +6974,7 @@
   },
   {
    "id": "black-holes-are-not-vacuum-cleaners",
-   "topic": 15,
+   "topic": 16,
    "type": "fact",
    "title": "Black Holes Are Not Vacuum Cleaners",
    "img": "24.16.jpg",
@@ -5606,7 +6988,7 @@
   },
   {
    "id": "spaghettification",
-   "topic": 15,
+   "topic": 16,
    "type": "fact",
    "title": "Spaghettification",
    "img": "24.1.jpg",
@@ -5620,7 +7002,7 @@
   },
   {
    "id": "gravity-bends-space",
-   "topic": 15,
+   "topic": 16,
    "type": "fact",
    "title": "Gravity Bends Space",
    "img": "24.8.jpg",
@@ -5634,7 +7016,7 @@
   },
   {
    "id": "starlight-takes-a-curve",
-   "topic": 15,
+   "topic": 16,
    "type": "fact",
    "title": "Starlight Takes a Curve",
    "img": "24.10.jpg",
@@ -5648,7 +7030,7 @@
   },
   {
    "id": "time-runs-slower-in-strong-gravity",
-   "topic": 15,
+   "topic": 16,
    "type": "fact",
    "title": "Time Runs Slower in Strong Gravity",
    "img": "24.11.jpg",
@@ -5662,7 +7044,7 @@
   },
   {
    "id": "einstein-s-happiest-thought",
-   "topic": 15,
+   "topic": 16,
    "type": "fact",
    "title": "Einstein's Happiest Thought",
    "img": "24.4.jpg",
@@ -5676,7 +7058,7 @@
   },
   {
    "id": "catching-ripples-in-space",
-   "topic": 15,
+   "topic": 16,
    "type": "fact",
    "title": "Catching Ripples in Space",
    "img": "24.17.jpg",
@@ -5691,7 +7073,7 @@
   },
   {
    "id": "how-do-we-find-black-holes",
-   "topic": 15,
+   "topic": 16,
    "type": "fact",
    "title": "How Do We Find Black Holes?",
    "img": "24.19.jpg",
@@ -5705,7 +7087,7 @@
   },
   {
    "id": "star-size-vs-supermassive-black-holes",
-   "topic": 15,
+   "topic": 16,
    "type": "vs",
    "title": "Star-Size vs. Supermassive Black Holes",
    "img": "27.8.jpg",
@@ -5729,7 +7111,7 @@
   },
   {
    "id": "map-of-the-milky-way",
-   "topic": 16,
+   "topic": 17,
    "type": "fact",
    "title": "Map of the Milky Way",
    "img": "25.8.jpg",
@@ -5743,7 +7125,7 @@
   },
   {
    "id": "our-galaxy-has-arms",
-   "topic": 16,
+   "topic": 17,
    "type": "fact",
    "title": "Our Galaxy Has Arms",
    "img": "25.10.jpg",
@@ -5757,7 +7139,7 @@
   },
   {
    "id": "the-galactic-year",
-   "topic": 16,
+   "topic": 17,
    "type": "fact",
    "title": "The Galactic Year",
    "img": "25.19.jpg",
@@ -5772,7 +7154,7 @@
   },
   {
    "id": "the-monster-in-the-middle",
-   "topic": 16,
+   "topic": 17,
    "type": "fact",
    "title": "The Monster in the Middle",
    "img": "25.17.jpg",
@@ -5786,7 +7168,7 @@
   },
   {
    "id": "the-fermi-bubbles",
-   "topic": 16,
+   "topic": 17,
    "type": "fact",
    "title": "The Fermi Bubbles",
    "img": "27.11.jpg",
@@ -5801,7 +7183,7 @@
   },
   {
    "id": "our-galaxy-eats-its-neighbors",
-   "topic": 16,
+   "topic": 17,
    "type": "fact",
    "title": "Our Galaxy Eats Its Neighbors",
    "img": "25.22.jpg",
@@ -5815,7 +7197,7 @@
   },
   {
    "id": "a-crash-in-the-far-future",
-   "topic": 16,
+   "topic": 17,
    "type": "fact",
    "title": "A Crash in the Far Future",
    "img": "25.25.jpg",
@@ -5829,7 +7211,7 @@
   },
   {
    "id": "the-day-the-universe-got-bigger",
-   "topic": 16,
+   "topic": 17,
    "type": "fact",
    "title": "The Day the Universe Got Bigger",
    "img": "26.2.jpg",
@@ -5843,7 +7225,7 @@
   },
   {
    "id": "how-many-galaxies-are-there",
-   "topic": 16,
+   "topic": 17,
    "type": "fact",
    "title": "How Many Galaxies Are There?",
    "img": "26.10.jpg",
@@ -5857,7 +7239,7 @@
   },
   {
    "id": "the-raisin-bread-universe",
-   "topic": 16,
+   "topic": 17,
    "type": "fact",
    "title": "The Raisin Bread Universe",
    "img": "26.17.jpg",
@@ -5871,7 +7253,7 @@
   },
   {
    "id": "farther-means-faster",
-   "topic": 16,
+   "topic": 17,
    "type": "fact",
    "title": "Farther Means Faster",
    "img": "26.15.jpg",
@@ -5885,7 +7267,7 @@
   },
   {
    "id": "quasars",
-   "topic": 16,
+   "topic": 17,
    "type": "fact",
    "title": "Quasars",
    "img": "27.2.jpg",
@@ -5899,7 +7281,7 @@
   },
   {
    "id": "a-jet-thousands-of-light-years-long",
-   "topic": 16,
+   "topic": 17,
    "type": "fact",
    "title": "A Jet Thousands of Light-Years Long",
    "img": "27.7.jpg",
@@ -5914,7 +7296,7 @@
   },
   {
    "id": "a-black-hole-snacks-on-a-star",
-   "topic": 16,
+   "topic": 17,
    "type": "fact",
    "title": "A Black Hole Snacks on a Star",
    "img": "27.17.jpg",
@@ -5928,7 +7310,7 @@
   },
   {
    "id": "when-galaxies-collide",
-   "topic": 16,
+   "topic": 17,
    "type": "fact",
    "title": "When Galaxies Collide",
    "img": "28.7.jpg",
@@ -5942,7 +7324,7 @@
   },
   {
    "id": "our-galactic-neighborhood",
-   "topic": 16,
+   "topic": 17,
    "type": "fact",
    "title": "Our Galactic Neighborhood",
    "img": "28.14.jpg",
@@ -5956,7 +7338,7 @@
   },
   {
    "id": "nature-s-magnifying-glass",
-   "topic": 16,
+   "topic": 17,
    "type": "fact",
    "title": "Nature's Magnifying Glass",
    "img": "28.24.jpg",
@@ -5970,7 +7352,7 @@
   },
   {
    "id": "the-cosmic-web",
-   "topic": 16,
+   "topic": 17,
    "type": "fact",
    "title": "The Cosmic Web",
    "img": "28.21.jpg",
@@ -5984,7 +7366,7 @@
   },
   {
    "id": "the-mystery-of-dark-matter",
-   "topic": 16,
+   "topic": 17,
    "type": "fact",
    "title": "The Mystery of Dark Matter",
    "img": "28.23.jpg",
@@ -5998,7 +7380,7 @@
   },
   {
    "id": "baby-galaxies",
-   "topic": 16,
+   "topic": 17,
    "type": "fact",
    "title": "Baby Galaxies",
    "img": "28.6.jpg",
@@ -6012,7 +7394,7 @@
   },
   {
    "id": "spiral-vs-elliptical-galaxies",
-   "topic": 16,
+   "topic": 17,
    "type": "vs",
    "title": "Spiral vs. Elliptical Galaxies",
    "img": "26.6.jpg",
@@ -6036,7 +7418,7 @@
   },
   {
    "id": "quasar-vs-pulsar",
-   "topic": 16,
+   "topic": 17,
    "type": "vs",
    "title": "Quasar vs. Pulsar",
    "img": "27.2.jpg",
@@ -6060,7 +7442,7 @@
   },
   {
    "id": "dark-matter-vs-dark-energy",
-   "topic": 16,
+   "topic": 17,
    "type": "vs",
    "title": "Dark Matter vs. Dark Energy",
    "img": "29.23.jpg",
@@ -6084,7 +7466,7 @@
   },
   {
    "id": "the-story-of-the-universe",
-   "topic": 17,
+   "topic": 18,
    "type": "fact",
    "title": "The Story of the Universe",
    "img": "29.24.jpg",
@@ -6098,7 +7480,7 @@
   },
   {
    "id": "not-an-explosion-in-space",
-   "topic": 17,
+   "topic": 18,
    "type": "fact",
    "title": "Not an Explosion in Space",
    "img": "29.7.jpg",
@@ -6112,7 +7494,7 @@
   },
   {
    "id": "the-first-three-minutes",
-   "topic": 17,
+   "topic": 18,
    "type": "fact",
    "title": "The First Three Minutes",
    "img": "29.13.jpg",
@@ -6126,7 +7508,7 @@
   },
   {
    "id": "the-hiss-that-won-a-nobel-prize",
-   "topic": 17,
+   "topic": 18,
    "type": "fact",
    "title": "The Hiss That Won a Nobel Prize",
    "img": "29.16.jpg",
@@ -6140,7 +7522,7 @@
   },
   {
    "id": "the-universe-s-baby-picture",
-   "topic": 17,
+   "topic": 18,
    "type": "fact",
    "title": "The Universe's Baby Picture",
    "img": "29.18.jpg",
@@ -6154,7 +7536,7 @@
   },
   {
    "id": "what-is-the-universe-made-of",
-   "topic": 17,
+   "topic": 18,
    "type": "fact",
    "title": "What Is the Universe Made Of?",
    "img": "29.21.jpg",
@@ -6169,7 +7551,7 @@
   },
   {
    "id": "speeding-up",
-   "topic": 17,
+   "topic": 18,
    "type": "fact",
    "title": "Speeding Up",
    "img": "29.4.jpg",
@@ -6183,7 +7565,7 @@
   },
   {
    "id": "a-super-fast-growth-spurt",
-   "topic": 17,
+   "topic": 18,
    "type": "fact",
    "title": "A Super-Fast Growth Spurt",
    "img": "29.26.jpg",
@@ -6197,7 +7579,7 @@
   },
   {
    "id": "the-priest-who-imagined-the-beginning",
-   "topic": 17,
+   "topic": 18,
    "type": "fact",
    "title": "The Priest Who Imagined the Beginning",
    "img": "29.11.jpg",
@@ -6211,7 +7593,7 @@
   },
   {
    "id": "the-oldest-stars",
-   "topic": 17,
+   "topic": 18,
    "type": "fact",
    "title": "The Oldest Stars",
    "img": "29.5.jpg",
@@ -6225,7 +7607,7 @@
   },
   {
    "id": "ingredients-for-life",
-   "topic": 18,
+   "topic": 19,
    "type": "fact",
    "title": "Ingredients for Life",
    "img": "30.4.jpg",
@@ -6239,7 +7621,7 @@
   },
   {
    "id": "earth-s-oldest-fossils",
-   "topic": 18,
+   "topic": 19,
    "type": "fact",
    "title": "Earth's Oldest Fossils",
    "img": "30.5.jpg",
@@ -6253,7 +7635,7 @@
   },
   {
    "id": "life-in-extreme-places",
-   "topic": 18,
+   "topic": 19,
    "type": "fact",
    "title": "Life in Extreme Places",
    "img": "30.7.jpg",
@@ -6267,7 +7649,7 @@
   },
   {
    "id": "an-ancient-lake-on-mars",
-   "topic": 18,
+   "topic": 19,
    "type": "fact",
    "title": "An Ancient Lake on Mars",
    "img": "30.11.jpg",
@@ -6281,7 +7663,7 @@
   },
   {
    "id": "ocean-worlds",
-   "topic": 18,
+   "topic": 19,
    "type": "fact",
    "title": "Ocean Worlds",
    "img": "30.13.jpg",
@@ -6295,7 +7677,7 @@
   },
   {
    "id": "the-goldilocks-zone",
-   "topic": 18,
+   "topic": 19,
    "type": "fact",
    "title": "The Goldilocks Zone",
    "img": "21.26.jpg",
@@ -6309,7 +7691,7 @@
   },
   {
    "id": "the-pale-blue-dot",
-   "topic": 18,
+   "topic": 19,
    "type": "fact",
    "title": "The Pale Blue Dot",
    "img": "30.16.jpg",
@@ -6323,7 +7705,7 @@
   },
   {
    "id": "messages-in-a-bottle",
-   "topic": 18,
+   "topic": 19,
    "type": "fact",
    "title": "Messages in a Bottle",
    "img": "30.18.jpg",
@@ -6337,7 +7719,7 @@
   },
   {
    "id": "listening-for-aliens",
-   "topic": 18,
+   "topic": 19,
    "type": "fact",
    "title": "Listening for Aliens",
    "img": "30.19.jpg",
@@ -6351,7 +7733,7 @@
   },
   {
    "id": "how-many-civilizations",
-   "topic": 18,
+   "topic": 19,
    "type": "fact",
    "title": "How Many Civilizations?",
    "img": "30.21.jpg",
@@ -6365,7 +7747,7 @@
   },
   {
    "id": "sniffing-alien-air",
-   "topic": 18,
+   "topic": 19,
    "type": "fact",
    "title": "Sniffing Alien Air",
    "img": "30.17.jpg",
@@ -6379,7 +7761,7 @@
   },
   {
    "id": "what-is-dark-matter",
-   "topic": 19,
+   "topic": 20,
    "type": "fact",
    "title": "What Is Dark Matter?",
    "img": "28.23.jpg",
@@ -6394,7 +7776,7 @@
   },
   {
    "id": "what-is-dark-energy",
-   "topic": 19,
+   "topic": 20,
    "type": "fact",
    "title": "What Is Dark Energy?",
    "img": "29.21.jpg",
@@ -6409,7 +7791,7 @@
   },
   {
    "id": "four-ideas-about-the-moon",
-   "topic": 19,
+   "topic": 20,
    "type": "fact",
    "title": "Four Ideas About the Moon",
    "img": "9.2.jpg",
@@ -6424,7 +7806,7 @@
   },
   {
    "id": "why-does-venus-spin-backward",
-   "topic": 19,
+   "topic": 20,
    "type": "fact",
    "title": "Why Does Venus Spin Backward?",
    "img": "10.2.jpg",
@@ -6439,7 +7821,7 @@
   },
   {
    "id": "where-is-everybody",
-   "topic": 19,
+   "topic": 20,
    "type": "fact",
    "title": "Where Is Everybody?",
    "img": "30.1.jpg",
@@ -6454,7 +7836,7 @@
   },
   {
    "id": "where-did-earth-s-water-come-from",
-   "topic": 19,
+   "topic": 20,
    "type": "fact",
    "title": "Where Did Earth's Water Come From?",
    "img": "8.2.jpg",
@@ -6469,7 +7851,7 @@
   },
   {
    "id": "how-did-giant-black-holes-grow",
-   "topic": 19,
+   "topic": 20,
    "type": "fact",
    "title": "How Did Giant Black Holes Grow?",
    "img": "27.4.jpg",
@@ -6484,7 +7866,7 @@
   },
   {
    "id": "solved-the-missing-neutrinos",
-   "topic": 19,
+   "topic": 20,
    "type": "fact",
    "title": "Solved: The Missing Neutrinos",
    "img": "16.19.jpg",
@@ -6499,7 +7881,7 @@
   },
   {
    "id": "the-mystery-flashes",
-   "topic": 19,
+   "topic": 20,
    "type": "fact",
    "title": "The Mystery Flashes",
    "img": "23.22.jpg",
@@ -6514,7 +7896,7 @@
   },
   {
    "id": "are-there-other-universes",
-   "topic": 19,
+   "topic": 20,
    "type": "fact",
    "title": "Are There Other Universes?",
    "img": "29.26.jpg",
@@ -6529,7 +7911,7 @@
   },
   {
    "id": "a-lucky-leftover",
-   "topic": 19,
+   "topic": 20,
    "type": "fact",
    "title": "A Lucky Leftover",
    "img": "29.14.jpg",

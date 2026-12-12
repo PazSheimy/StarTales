@@ -220,35 +220,6 @@ In 1610 Galileo pointed a telescope at the sky. He saw mountains on the Moon, fo
 @ 2.18 | Venus Has Phases Too
 Through a telescope, Venus changes shape like the Moon: full, half, and crescent. Galileo saw this, and it only makes sense if Venus goes around the Sun, not around Earth.
 
-@ 4.5 | Why We Have Seasons
-Seasons do not happen because Earth gets closer to the Sun. They happen because Earth is tilted by 23.5 degrees. When your half of Earth leans toward the Sun, you get summer.
-! Earth is actually closest to the Sun in January!
-
-@ 4.14 | Why the Moon Changes Shape
-The Sun always lights up half of the Moon. As the Moon circles Earth each month, we see different amounts of the bright half. Those are the Moon's phases.
-
-@ 4.15 | The Moon's Hidden Side
-The Moon spins exactly once each time it goes around Earth. Because of that, the same side always faces us. Nobody saw the far side until a spacecraft photographed it in 1959.
-
-@ 4.18 | The Moon Moves the Ocean
-The Moon's gravity pulls on Earth's oceans and makes two bulges of water. As Earth spins through them, the sea rises and falls. That is why most beaches get two high tides a day.
-! These two photos show the same spot in Canada's Bay of Fundy at high tide and at low tide.
-
-@ 4.23 | When Day Turns to Night
-In a total solar eclipse, the Moon slides exactly in front of the Sun. The sky goes dark and the Sun's ghostly outer atmosphere, the corona, appears.
-! The Sun is about 400 times wider than the Moon but also about 400 times farther away, so they look the same size!
-
-@ 4.4 | Proof That Earth Spins
-A Foucault pendulum is a heavy ball swinging on a long wire. All day long its swing seems to slowly turn. Really, the pendulum keeps its direction and Earth turns underneath it!
-
-@ 4.12 | A Stone Calendar
-Stonehenge in England was built thousands of years ago. Its giant stones line up with the Sun and Moon at special times of the year. Ancient people used the sky as their calendar.
-
-@vs 4.24 | Solar Eclipse vs. Lunar Eclipse
-A | ☀️ Solar eclipse | The Moon moves between the Sun and Earth and blocks the Sun. Only people standing in the Moon's shadow can see it.
-B | 🌕 Lunar eclipse | Earth moves between the Sun and Moon, and Earth's shadow covers the Moon. Everyone on the night side of Earth can see it.
-= Solar: the Moon blocks the Sun. Lunar: Earth's shadow hides the Moon.
-
 @vs 2.15 | Astronomy vs. Astrology
 A | 🔭 Astronomy | A science. Astronomers measure and test ideas about stars, planets, and galaxies.
 B | ♌ Astrology | An ancient belief that the planets decide your future. Careful tests show it does not work.
@@ -718,6 +689,379 @@ The discovery of Neptune was a major triumph for the theory of gravity. It drama
 @ 3.6 | Poets Meet Newton
 The new science changed much more than science. Poets debated whether the new picture of the world was appealing or frightening. When Newton died, the poet Alexander Pope wrote a famous couplet.
 ! "Nature, and nature's laws lay hid in night. God said, Let Newton be! And all was light."
+
+## Seasons & Eclipses | 🌗
+
+@ 4.5 | Why We Have Seasons
+Seasons do not happen because Earth gets closer to the Sun. They happen because Earth is tilted by 23.5 degrees. When your half of Earth leans toward the Sun, you get summer.
+! Earth is actually closest to the Sun in January!
+
+@ 4.14 | Why the Moon Changes Shape
+The Sun always lights up half of the Moon. As the Moon circles Earth each month, we see different amounts of the bright half. Those are the Moon's phases.
+
+@ 4.15 | The Moon's Hidden Side
+The Moon spins exactly once each time it goes around Earth. Because of that, the same side always faces us. Nobody saw the far side until a spacecraft photographed it in 1959.
+
+@ 4.18 | The Moon Moves the Ocean
+The Moon's gravity pulls on Earth's oceans and makes two bulges of water. As Earth spins through them, the sea rises and falls. That is why most beaches get two high tides a day.
+! These two photos show the same spot in Canada's Bay of Fundy at high tide and at low tide.
+
+@ 4.23 | When Day Turns to Night
+In a total solar eclipse, the Moon slides exactly in front of the Sun. The sky goes dark and the Sun's ghostly outer atmosphere, the corona, appears.
+! The Sun is about 400 times wider than the Moon but also about 400 times farther away, so they look the same size!
+
+@ 4.4 | Proof That Earth Spins
+A Foucault pendulum is a heavy ball swinging on a long wire. All day long its swing seems to slowly turn. Really, the pendulum keeps its direction and Earth turns underneath it!
+
+@ 4.12 | A Stone Calendar
+Stonehenge in England was built thousands of years ago. Its giant stones line up with the Sun and Moon at special times of the year. Ancient people used the sky as their calendar.
+
+@vs 4.24 | Solar Eclipse vs. Lunar Eclipse
+A | ☀️ Solar eclipse | The Moon moves between the Sun and Earth and blocks the Sun. Only people standing in the Moon's shadow can see it.
+B | 🌕 Lunar eclipse | Earth moves between the Sun and Moon, and Earth's shadow covers the Moon. Everyone on the night side of Earth can see it.
+= Solar: the Moon blocks the Sun. Lunar: Earth's shadow hides the Moon.
+
+@ 4.1 | Summer in December
+In this picture, taken from the Space Shuttle on December 9, 1993, Earth hangs above the Hubble Space Telescope. The reddish land is Australia. It is summer there on this December day, because the seasons in the southern half of Earth are the opposite of those in the northern half.
+! Australia's size and shape look odd because the photo was taken with a special fish-eye lens.
+
+@ 2.19 | "But Nevertheless It Moves"
+A story is told about Galileo. He had just taken back his teaching that Earth turns and goes around the Sun. As he left the hall, he is said to have whispered, "But nevertheless it moves."
+! Historians are not sure whether the story is true. But Galileo certainly knew that Earth was in motion.
+
+@vs 4.2 | Latitude vs. Longitude
+A | ↕️ Latitude | Your north-south location. It is the number of degrees you are from the equator, from 0° to 90°. The North Pole is at 90° N.
+B | ↔️ Longitude | Your east-west location. It is the number of degrees east or west of the line through Greenwich, England, from 0° to 180°.
+= With these two numbers you can find any place on a globe. Washington, DC, is at 38° N and 77° W.
+
+@ 4.3 | Where Longitude Begins
+Longitude is counted from a line called the Prime Meridian. It passes through Greenwich, England. Every country wanted the line to pass through its own capital! It took many meetings for the world's countries to agree.
+! At the Royal Observatory in Greenwich, tourists can stand with one foot on each side of the exact line.
+
+@ 4.3 | Why Greenwich?
+Greenwich was the site of the old Royal Observatory. It was picked for the zero line of longitude because it lay between continental Europe and the United States. It was also where much of the method for measuring longitude at sea was worked out.
+
+@ 4.9 | The Place with No East or West
+At almost any point on Earth, north, south, east, and west are clear, even though our planet is round. East is the direction toward which Earth turns, and west is its opposite. The only exceptions are exactly at the North and South Poles. There, east and west are not clear, because points exactly at the poles do not turn.
+
+@ 2.3 | A Map for the Sky
+Astronomers find things in the sky much as we find places on Earth. Instead of latitude and longitude, they use declination and right ascension. Declination is measured north or south of the celestial equator, just as latitude is measured north or south of Earth's equator.
+! Polaris, the star near the north celestial pole, has a declination of almost +90°.
+
+@ 2.4 | Sky Positions Measured in Hours
+Right ascension is like longitude for the sky. It can be given in degrees or in units of time! The sky seems to turn around Earth once a day, so the 360° around the sky can be set equal to 24 hours.
+! Each 15° of sky is equal to 1 hour of time.
+
+@ 2.3 | The Light Bulb Inside Earth
+Here is a way to picture the lines astronomers draw on the sky. Imagine Earth as a see-through ball with its poles, equator, and other map lines painted on it in dark paint. Now imagine a bright light bulb at the center. The painted lines would cast dark shadows on the sky around us. Those shadows are the sky's map lines.
+
+@ 4.4 | Foucault's Giant Pendulum
+In 1851, the French physicist Jean Foucault hung a pendulum 60 meters long from the dome of the Pantheon in Paris. Its weight had a mass of about 25 kilograms. He started it swinging evenly. After a few minutes, he could see that the direction of its swing was turning.
+! It was not the pendulum that was shifting. Earth was turning beneath it.
+
+@ 2.5 | Sky or Earth: Which One Turns?
+Stars rise and set each night. That could happen if the sky turned around a still Earth, or if Earth itself turned. Since the 1600s, it has been generally accepted that it is Earth that turns. But a clear demonstration did not come until the 1800s, with Foucault's pendulum.
+! Today you can find pendulums like it in many science centers and planetariums.
+
+@ 4.5 | Only 3 Percent
+Many people have believed that summer comes when Earth is nearer the Sun. It sounds reasonable. But Earth's distance from the Sun changes by only about 3% during the year. That is not enough to make a real difference in the Sun's heating.
+! And if distance were the cause, why would the two halves of Earth have opposite seasons?
+
+@ 4.5 | Always Pointing the Same Way
+Earth's axis is tilted by 23.5°, and it keeps pointing in the same direction in the sky all year. So in June the northern half of Earth leans toward the Sun. In December the southern half does. In September and March, Earth leans "sideways", and both halves get equal sunshine.
+
+@ 4.6 | The Flashlight Trick
+Shine a flashlight straight at a wall and you get a strong, bright spot. Hold the flashlight at an angle and the spot spreads out. Sunlight works the same way. When your half of Earth leans toward the Sun, sunlight hits the ground at a more direct angle and heats it better.
+! In winter the Sun is low in the sky. Its rays spread over a much wider area, so they warm the ground less.
+
+@ 4.7 | More Hours to Warm Up
+In summer the Sun also spends more time above the horizon. In June it rises high in the sky and is up for as long as 15 hours in the United States. So the Sun heats us with more direct rays, and it has more time to do it each day.
+! In December, the United States and Southern Europe may get only 9 or 10 hours of sunshine a day.
+
+@vs 4.8 | June 21 vs. December 21
+A | ☀️ Around June 21 | The Sun shines most directly on the northern half of Earth. The North Pole has sunshine for 24 hours. Days are longest in the north.
+B | ❄️ Around December 21 | Now the southern half gets the most direct sunshine. The North Pole has 24 hours of night. Days are longer in the south and shorter in the north.
+= These two dates are called the solstices. The exact day can be a day or two earlier or later, depending on the year.
+
+@ 4.8 | The Sun Straight Overhead
+On about June 21, the Sun passes straight overhead at noon for people at latitude 23° N, near Hawaii for example. This latitude is called the Tropic of Cancer.
+! About December 21, the same thing happens at latitude 23° S. That line is called the Tropic of Capricorn.
+
+@ 4.8 | Land of the Midnight Sun
+On about June 21, Earth's tilt lets the Sun shine all around the North Pole. Every place within 23° of the pole has sunshine for a full 24 hours. The edge of that region, at 67° N, is called the Arctic Circle.
+! On that same day, places inside the Antarctic Circle, around the South Pole, do not see the Sun at all.
+
+@ 4.8 | Six Months of Daylight
+At the North Pole, the Sun rises around March 21 and does not set until around September 21. Each year there are 6 months of sunshine at each pole, followed by 6 months of darkness.
+
+@ 4.7 | Equal Day and Night
+Halfway between the solstices, on about March 21 and September 21, the Sun favors neither half of Earth. Every place on Earth then gets roughly 12 hours of sunshine and 12 hours of night.
+! The points in the sky where the Sun is on those dates are called the spring and fall equinoxes.
+
+@ 8.2 | Seasons Made of Rain
+Near the equator, all seasons are much the same. Every day of the year, the Sun is up about half the time. People who live there define the seasons by the amount of rain, with a wet season and a dry season, not by the amount of sunlight.
+! As you travel north or south from the equator, the seasons become stronger.
+
+@ 4.12 | Parties for the Sun
+Many early cultures held special events around the summer solstice to celebrate the longest days. To know the right day, people had to keep track of the lengths of the days and of how far north the Sun had moved.
+! You can do it too. Over several weeks, watch from the same spot where the Sun rises or sets compared with a landmark.
+
+@ 4.12 | Bring Back the Light
+Many cultures that grew up some distance north of the equator have a celebration around December 21, when days are shortest. Long ago, this was often a time for huddling with family and friends, sharing food, and asking the gods to return the light and the heat.
+! Stonehenge in England is probably one of the devices people built to know when the shortest day was coming.
+
+@ 4.5 | What If Earth Tilted Less?
+If Earth were tilted less, the seasons would be less extreme. Over the year, the length of the day and the directness of the sunlight would change very little, and the Sun's daily path in the sky would not vary much.
+
+@ 5.13 | Seeing Over the Horizon
+Earth's air bends light. This has a curious effect: it lets us see a little way "over the horizon". Because of this, and because the Sun is a disk and not a point, the Sun appears to rise earlier and set later than it would if Earth had no air.
+! At Earth's poles, the Sun can actually be seen more than a week before it reaches the celestial equator.
+
+@ 2.2 | Why It Is Not Dark Right After Sunset
+The air scatters light. So we get some glow, called twilight, even when the Sun is below the horizon.
+! Astronomers say morning twilight begins when the Sun is 18° below the horizon.
+
+@ 4.6 | Why June Is Not the Hottest Month
+June 21 is the longest day in the northern half of Earth, but not the warmest. The hottest months there are July and August. The air and water that cover Earth do not heat up instantly.
+! A pond is not warm the moment the Sun rises. It is warmest late in the afternoon, after it has had time to soak up the Sun's heat.
+
+@vs 4.10 | Solar Day vs. Sidereal Day
+A | ☀️ Solar day | The time Earth takes to turn once compared with the Sun. Our clocks are set to it.
+B | ⭐ Sidereal day | The time Earth takes to turn once compared with the stars. Astronomers use it to plan their observing.
+= The solar day is about 4 minutes longer. In a day, Earth also moves along its path around the Sun, so it must turn a little extra before the Sun is back in the same place.
+
+@ 2.8 | Stars Rise 4 Minutes Earlier Each Day
+Because our clocks follow the Sun, each star rises 4 minutes earlier every day. That adds up to about 2 hours a month. So a constellation that rises at sunset in winter will rise at sunrise by summer, and it will not be easy to see in the night sky.
+
+@ 4.7 | What a.m. and p.m. Mean
+The meridian is an imaginary line across the sky that passes straight overhead. In the first half of the day, the Sun has not reached it yet. Those hours are a.m., short for "ante meridiem", which means before midday. The hours after are p.m., "post meridiem".
+
+@ 4.10 | The Trouble with Sundials
+Time told by the real position of the Sun is the kind a sundial shows. It was probably the earliest way ancient people measured time. But it does not tick along evenly. The exact length of a day by the Sun changes slightly during the year.
+! One reason: Earth's speed changes slightly as it travels around its oval orbit.
+
+@ 4.11 | Every Town Had Its Own Time
+Noon is when the Sun is highest in the sky. Because Earth is round, that moment comes at different times as you move east or west. Until near the end of the 1800s, every city and town in the United States kept its own local time.
+! By that kind of time, Oyster Bay on Long Island is about 1.6 minutes ahead of nearby Manhattan.
+
+@ 4.11 | Trains Changed the Clocks
+With railroads and the telegraph, the need for some standard became clear. In 1883, the United States was divided into four standard time zones. Everyone inside a zone keeps the same time.
+! By 1900, most of the world was using the system of 24 time zones.
+
+@ 4.11 | Time Zone Oddities
+Almost all countries have adopted one or more standard time zones. India settled on a half-zone: its time is 5.5 hours from Greenwich time. China officially uses only one time zone, so all the clocks in that country keep the same time.
+! In Tibet, the Sun rises while the clocks, which keep Beijing time, say it is already midmorning.
+
+@ 4.7 | Does Daylight Saving Save Daylight?
+Daylight saving time is simply the standard time of a place plus 1 hour. Many places use it in spring and summer to stretch the sunlight into the evening hours.
+! It does not "save" any daylight at all. The amount of sunlight does not depend on what we do with our clocks.
+
+@ 4.11 | The Traveler Who Gained a Day
+Suppose you travel east all the way around the world. In each new time zone you set your watch ahead an hour. By the time you get home, you have set it ahead a full 24 hours. You have gained a day over the people who stayed home!
+! The fix is the International Date Line. By agreement, the calendar date changes by one day there.
+
+@ 4.11 | The Line in the Ocean
+The International Date Line runs down the middle of the Pacific Ocean, roughly along the 180° line of longitude. It is placed where Earth's surface is mostly water, so that neighbors do not have different days.
+! The line jogs a bit in a few places to avoid cutting through groups of islands and through Alaska.
+
+@ 9.16 | Three Rhythms That Do Not Fit
+Our calendar is built from the day (one turn of Earth), the month (one cycle of the Moon's shapes), and the year (one trip of Earth around the Sun). The trouble is that none of them divides evenly into another. The month is 29.5306 days. The year is 365.2422 days.
+! This is the historic challenge of the calendar. Different cultures dealt with it in different ways.
+
+@ 4.13 | A Calendar for Counting Days
+The Maya of Central America thrived more than a thousand years ago. Their calendar was a system for keeping track of the passing days and for counting time far into the past or future. They did not try to match it exactly to the length of the year or of the Moon's month.
+! This Mayan observatory, called El Caracol, dates from around the year 1000.
+
+@ 7.11 | Jupiter and the Year of the Dragon
+The ancient Chinese built an especially complex calendar. Besides the motions of Earth and the Moon, they fitted in the roughly 12-year cycle of the planet Jupiter.
+! Part of that system lives on in the cycle of 12 "years": the Year of the Dragon, the Year of the Pig, and so on.
+
+@ 2.15 | Caesar's Leap Year
+The Julian calendar was introduced by Julius Caesar. The Romans gave each year 365 days, except every fourth year. That one, the leap year, got one extra day. The average year was then 365.25 days long, fairly close to the true value of 365.2422.
+
+@ 9.16 | Calendars That Follow the Moon
+The Romans gave up the almost impossible task of basing their calendar on the Moon as well as the Sun. But lunar calendars stayed in use in other cultures. Islamic calendars, for example, are still mainly lunar and not solar.
+! A trace of the older Moon calendars remains in ours: our months average about 30 days.
+
+@ 4.5 | Eleven Minutes Too Long
+The Julian calendar's average year differed from the true year by about 11 minutes. That is tiny, but over the centuries it added up. By 1582, the first day of spring was falling on March 11 and not on March 21.
+
+@ 2.15 | The Ten Days That Vanished
+To fix the calendar, Pope Gregory XIII dropped 10 days from it. By his order, the day after October 4, 1582, became October 15.
+! The corrected calendar is called the Gregorian calendar.
+
+@ 4.5 | The Rule of 400
+Pope Gregory also changed the rule for leap years. Years that end a century are leap years only if they can be divided by 400. So 1700, 1800, and 1900 were not leap years, but 1600 and 2000 were.
+! With this rule, the calendar is correct to about 1 day in 3300 years.
+
+@ 2.15 | "Give Us Back Our Days!"
+Catholic countries used the new Gregorian calendar right away. England and its American colonies did not change until 1752. That year, September 2 was followed by September 14. There were riots, and people demanded their 12 days back.
+! Russia waited until the time of the Bolshevik revolution. By then, it had to drop 13 days.
+
+@ 9.17 | Borrowed Light
+After the Sun, the Moon is the brightest and most obvious object in the sky. But the Moon does not shine with its own power. It only glows with reflected sunlight. Its dark, rocky surface gives off no light of its own.
+
+@ 4.14 | Not Earth's Shadow
+Even today, many people think the Moon's changing shapes are somehow caused by Earth's shadow. They are not. In every position, the Moon is half lit and half dark, as a ball in sunlight should be. What changes is which part of the Moon faces Earth.
+! The times when Earth's shadow really does fall on the Moon are called lunar eclipses.
+
+@ 4.14 | Make Your Own Moon Phases
+Try this. In a completely dark room, stand about 6 feet in front of a bright lamp. Hold a small ball, like a tennis ball or an orange. Your head is Earth, the lamp is the Sun, and the ball is the Moon. Move the ball around your head and watch.
+! You will see phases on the ball just like those of the Moon.
+
+@ 4.14 | The Moon You Cannot See
+The Moon is called "new" when it is in the same general direction in the sky as the Sun. Its bright side is turned away from us and its dark side is turned toward us. In this phase, the Moon is invisible to us.
+! The new moon rises at sunrise and sets at sunset.
+
+@vs 4.14 | First Quarter vs. Third Quarter
+A | 🌓 First quarter | About one week after new moon. The Moon is one-quarter of the way around its orbit. It rises around noon and sets around midnight.
+B | 🌗 Third quarter | About a week after full moon. The Moon is three-quarters of the way around. It rises around midnight and sets around noon.
+= The names tell how far around its orbit the Moon is, not how much of it is lit. At both, we see half of the Moon's face lit.
+
+@ 9.16 | Up All Night
+When the Moon is full, it is opposite the Sun in the sky. So it does the opposite of what the Sun does. It rises at sunset, stays in the sky all night long, and sets at sunrise. It is highest in the sky at midnight.
+! The vampire Dracula keeps the same hours: he rises at sunset and must be back in his coffin by sunrise.
+
+@ 4.14 | The Hump Moon
+During the week after first quarter, we see more and more of the Moon's sunlit half. This phase is called waxing gibbous. Waxing means growing. Gibbous comes from the Latin word "gibbus", which means hump.
+
+@ 7.15 | Full Moon Madness?
+Folklore says people behave more crazily when the Moon is full. The word "lunacy" even comes from the Moon. But tests using thousands of records from hospital emergency rooms and police files show no link between how people behave and the phases of the Moon.
+! Most investigators think we are simply more likely to notice or remember odd behavior under a bright Moon that is up all night.
+
+@ 9.17 | Later Every Night
+The Moon moves eastward around the sky on its monthly path. Because of this, it rises later and later each day. The delay from one day to the next averages about 50 minutes.
+! Even in a single evening, you can see the Moon creep eastward among the stars. It travels its own width in a little less than 1 hour.
+
+@ 9.2 | Two Kinds of Month
+Measured against the stars, the Moon goes once around Earth in a little over 27 days. But its shapes repeat, from full moon to full moon, about every 29.5 days. The difference comes from Earth's own motion around the Sun. The Moon must make more than one complete turn around the moving Earth to get back to the same phase.
+
+@ 2.14 | Seven Wanderers, Seven Days
+In Western culture, the seven days of the week are named after the seven "wanderers" the ancients saw in the sky: the Sun, the Moon, and the five planets you can see without a telescope. In English, Sunday, Monday (Moon-day), and Saturday (Saturn-day) are easy to spot.
+! The other English days are named after the Norse versions of the Roman gods that gave the planets their names.
+
+@ 10.13 | Tuesday Belongs to Mars
+In languages closer to Latin, the planets are easier to hear in the names of the days. In Spanish, Tuesday is martes, for Mars, and Wednesday is miércoles, for Mercury. In Italian, Thursday is giovedi, for Jupiter (or Jove). In French, Friday is vendredi, for Venus.
+
+@ 11.2 | Why Seven Days?
+The week does not seem to depend on the motions of the sky. Its length may have been based on the time between the quarter phases of the Moon. There is no reason a week has to have seven days and not five or eight.
+! If we lived in a planetary system where more planets could be seen without a telescope, we might well have had eight days a week.
+
+@ 4.15 | Try It: Orbit a Friend
+Face a friend. Now walk in a circle around your friend, and make one full spin with your shoulders in exactly the time it takes to go around once. You will be facing your friend the whole way. That is how the Moon moves around Earth.
+! Scientists call this synchronous rotation. Our Moon is not the only world that does it.
+
+@ 9.2 | There Is No "Dark Side" of the Moon
+People sometimes call the back side of the Moon the "dark side". That is a misunderstanding. The Moon rotates, so the Sun rises and sets on all sides of it. The back side is dark no more often than the front side.
+
+@ 4.17 | A Clue from Moonrise
+Anyone who lives near the sea knows the tides rise and fall twice a day. Early in history, it was clear that tides must be connected to the Moon. Each day, high tide comes later by the same amount that moonrise does.
+! A good explanation had to wait for the theory of gravity, supplied by Newton.
+
+@ 4.16 | Earth Gets Stretched
+Earth is big, so its parts are not all the same distance from the Moon. The side nearest the Moon is pulled more strongly than Earth's center, and the center is pulled more strongly than the far side. These differences tend to stretch Earth slightly, with its long side pointed toward the Moon.
+! Even the solid Earth changes shape, but only by about 20 centimeters at most.
+
+@ 4.17 | The Water Flows, It Is Not Lifted
+The Moon does not lift the ocean "away from Earth", and it does not squeeze or stretch the water. The tides come from water actually flowing over Earth's surface. It flows toward two regions, one below the Moon and one on the opposite side of Earth, and piles up deeper there.
+
+@vs 4.19 | Spring Tides vs. Neap Tides
+A | 🌊 Spring tides | At new moon and full moon, the Sun and Moon are lined up. Their tides add together and are greater than normal.
+B | 〰️ Neap tides | At first quarter and last quarter, the Moon is at right angles to the Sun. The Sun's tides partly cancel the Moon's, so tides are lower than usual.
+= The Sun raises tides too, but it is less than half as effective as the Moon. "Spring" here is not the season. It comes from the idea that higher tides "spring up".
+
+@ 4.18 | Why Tides Differ from Place to Place
+Real tides are complicated. Land gets in the way of the flowing water. The oceans rub on their floors. The depth of the sea varies, and the wind blows. So some places have very small tides, while in other places huge tides become tourist attractions.
+! Tide tables have to be worked out for each location. One set of predictions does not work for the whole planet.
+
+@ 8.4 | The Day Is Getting Longer
+Tide water rubbing over the face of Earth uses an enormous amount of energy. Over long periods of time, this rubbing is slowing down Earth's spin. Our day gets longer by about 0.002 second each century.
+! That seems very small, but such tiny changes add up over millions and billions of years.
+
+@ 4.20 | George Darwin
+George Darwin was the son of the naturalist Charles Darwin. He studied law for six years but never worked as a lawyer. He returned to science and became a professor at Cambridge University. Over a century ago, he calculated what the tides do to the Earth-Moon system: the Moon will slowly spiral outward, away from Earth.
+
+@ 9.1 | The Moon Is Drifting Away
+Apollo 11 astronauts placed mirrors on the Moon. Measurements using them show that the Moon is moving away from Earth by 3.8 centimeters per year. This confirmed George Darwin's calculations.
+! As the Moon moves farther away, it will orbit less quickly, so the month will get longer.
+
+@ 12.24 | A Month as Long as a Day
+Billions of years in the future, Earth's day and the month will be the same length: about 47 of our present days. Then the Moon will stay in the sky over the same spot on Earth. Some parts of Earth will see the Moon and other parts never will.
+! This is already true for Pluto and its moon Charon.
+
+@ 4.23 | A Lucky Time to Be Alive
+We live at a time when the Moon looks nearly the same size as the Sun in our sky. It is a coincidence, and it will not last. As the Moon moves farther from Earth, the day will come when total eclipses of the Sun can no longer be seen from Earth.
+
+@vs 4.21 | Umbra vs. Penumbra
+A | ⚫ Umbra | The cone-shaped part of a shadow where it is darkest.
+B | 🌫️ Penumbra | The lighter, fuzzier region of darkness around the umbra.
+= The shadows of both Earth and the Moon have these two parts. The most spectacular eclipses happen when something enters the umbra.
+
+@ 4.24 | Why No Eclipse Every Month?
+The Moon's orbit is tilted by about 5° compared with Earth's orbit around the Sun. Picture two hula hoops with the same center, one tilted a bit. In most months, the Moon passes above or below the line-up and there is no eclipse.
+! The two paths cross twice a year. Then it is "eclipse season", and eclipses are possible.
+
+@ 4.21 | The Ring Eclipse
+The sizes of the Sun and Moon in our sky change slightly as their distances from Earth change. Much of the time, the Moon looks slightly smaller than the Sun and cannot cover it completely, even when the two line up perfectly. Then a ring of light shows around the dark Moon.
+! This is called an annular eclipse.
+
+@vs 4.22 | Total vs. Partial Solar Eclipse
+A | 🌑 Total | You stand in the small area covered by the tip of the Moon's darkest shadow. For a few minutes, you cannot see the Sun at all.
+B | 🌘 Partial | You stand in the larger area covered by the lighter shadow. You see only part of the Sun covered by the Moon.
+= The same eclipse can be total for some people and partial for others. It depends on where you stand.
+
+@ 4.22 | A Shadow Racing Across Earth
+During a total solar eclipse, the tip of the Moon's shadow sweeps eastward across Earth at about 1500 kilometers per hour. It follows a thin band called the eclipse path. The shadow does not take long to pass any one place.
+! The time when the Sun is totally hidden may be only a brief instant. It can never be longer than about 7 minutes.
+
+@ 4.25 | When Chickens Go to Bed in the Daytime
+In the few minutes just before the Sun is totally covered, the sky darkens noticeably. Some flowers close up, and chickens may go to roost. Animals and people may get confused by the eerie twilight.
+! During the total eclipse, the sky is dark enough for planets to show, and usually the brighter stars too.
+
+@ 4.23 | The Sun's Hidden Corona
+The corona is the Sun's outer atmosphere. It is made of thin gases that reach out for millions of miles in all directions. Usually we cannot see it, because its light is feeble compared with the light from the layers of the Sun beneath it. It shows only when the Moon blots out the Sun's bright disk in a total eclipse.
+
+@ 15.2 | Protect Your Eyes!
+It is extremely dangerous to look straight at the Sun. Even a brief look can damage your eyes. When the Moon covers part of the Sun, the uncovered part is just as dangerous as ever. Use specially made eclipse glasses.
+! Sunglasses, smoked glass, and many other homemade filters are NOT safe.
+
+@ 4.21 | A Safe Way to Watch
+Punch a small hole, about 1 millimeter wide, in a piece of cardboard. Hold the cardboard several feet above a light surface, like a white sheet of paper, with the hole "aimed" at the Sun. The hole makes a fuzzy but good enough image of the eclipsed Sun on the paper.
+! A kitchen colander also makes an excellent pinhole projector.
+
+@ 4.21 | Hundreds of Tiny Suns
+During a partial eclipse, at the right time of year, the tiny spaces between a tree's leaves can act like pinholes. Each one makes a little image of the Sun on a wall or sidewalk.
+! Watching hundreds of little crescent Suns dancing in the breeze can be captivating.
+
+@ 4.23 | The Eclipse Chasers
+A total eclipse of the Sun is so spectacular that some people make a hobby of "eclipse chasing". They brag about how many they have seen in their lifetimes. Much of Earth's surface is water, so chasing eclipses can mean long boat trips and air travel.
+
+@ 4.23 | Hiding from the Eclipse
+Old folklore says eclipses are dangerous times to be outdoors. That is not true. As long as you do not look straight at the Sun, the partial part of an eclipse is no more dangerous than being out in sunlight. During two total eclipses in Australia in the 1900s, schoolchildren hid indoors with their heads under their desks.
+! What a pity. They missed what would have been one of the most memorable experiences of their lives.
+
+@ 4.25 | The Great Eclipse of 2017
+On August 21, 2017, a total eclipse of the Sun could be seen across a large stretch of the United States. Millions of people from around the country and the world saw it.
+! The left picture combines short, medium, and long exposures. No single exposure can capture the huge range of brightness the Sun shows.
+
+@ 4.25 | The Copper-Red Moon
+Even when the Moon is totally inside Earth's shadow, it is still faintly visible. It usually looks a dull coppery red. The light on it is sunlight that was bent into Earth's shadow as it passed through Earth's air.
+! The right-hand pictures show a total eclipse of the Moon seen over California on January 31, 2018.
+
+@ 4.24 | The Eclipse for Everyone
+An eclipse of the Sun can be seen only from certain areas of Earth. An eclipse of the Moon can be seen by everyone on the night side of Earth who can see the Moon. That is why, from any one place, eclipses of the Moon are seen far more often than eclipses of the Sun.
+! And since a full moon is not dangerous to look at, everyone can watch the whole thing without worry.
+
+@ 4.24 | A Slow Show
+Eclipses of the Moon last longer than eclipses of the Sun. If the Moon goes through the center of Earth's shadow, it can stay totally eclipsed for as long as 1 hour and 40 minutes.
+! Total eclipses of the Moon happen, on average, about once every two or three years.
+
+@ 4.24 | Earth's Long Shadow
+Earth's dark shadow is about 1.4 million kilometers long. The Moon is, on average, 384,000 kilometers away. At that distance, the shadow is wide enough to cover about four full moons.
+! As the Moon begins to dip into the shadow, you can soon see the curved shape of Earth's shadow on it.
+
+@ 3.6 | Eclipses on Schedule
+Long ago, people stood frightened when the Sun or Moon went dark, fearing that the gods were displeased. Today, thanks to our understanding of gravity and motion, eclipses can be predicted centuries ahead of time.
 
 ## Light & Telescopes | 🌈
 
