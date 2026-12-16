@@ -141,5 +141,55 @@
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:Solar_eclipse_of_2017_at_Enargy_Lake,_Kentucky_-_shadows_-_2.jpg",
   "pictureOnly": true
+ },
+ "hertz": {
+  "img": "hertz.jpg",
+  "w": 960,
+  "h": 1255,
+  "title": "Heinrich Hertz",
+  "credit": "Robert Krewaldt (public domain)",
+  "source": "Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:HEINRICH_HERTZ.JPG",
+  "pictureOnly": true
+ },
+ "jj-thomson": {
+  "img": "jj-thomson.jpg",
+  "w": 960,
+  "h": 1321,
+  "title": "J. J. Thomson",
+  "credit": "Bain News Service, Library of Congress (public domain)",
+  "source": "Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:J.J._Thomson_LCCN2014715407.jpg",
+  "pictureOnly": true
+ },
+ "magnet": {
+  "img": "magnet.jpg",
+  "w": 471,
+  "h": 767,
+  "title": "Iron filings around a horseshoe magnet",
+  "credit": "Frank Eugene Austin (public domain)",
+  "source": "Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Magnetic_field_of_horseshoe_magnet.png",
+  "pictureOnly": true
+ },
+ "radio-tower": {
+  "img": "radio-tower.jpg",
+  "w": 960,
+  "h": 1280,
+  "title": "AM radio tower",
+  "credit": "Robert Ashworth (CC BY 2.0)",
+  "source": "Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:AM_radio_tower_in_downtown_Spokane_on_The_Delaney.jpg",
+  "pictureOnly": true
+ },
+ "microwave-oven": {
+  "img": "microwave-oven.jpg",
+  "w": 817,
+  "h": 452,
+  "title": "Microwave oven",
+  "credit": "Wrightmt (public domain)",
+  "source": "Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Microwave_oven_flashon.jpg",
+  "pictureOnly": true
  }
 }

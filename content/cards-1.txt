@@ -1110,7 +1110,7 @@ James Clerk Maxwell was a physicist born and educated in Scotland. He developed 
 @ 5.15 | Opposites Attract
 Many of the particles in an atom have a property called electric charge. Protons, in the center of the atom, have a positive charge. Electrons, outside the center, have a negative charge. Opposite charges attract each other. Like charges push each other away.
 
-@ 5.2 | What Makes a Magnet?
+@ magnet | What Makes a Magnet?
 People knew about magnetism for much of recorded history, but its cause was not understood until the 1800s. Experiments showed that magnetism comes from moving electric charges.
 ! In the kind of magnet you buy in a hardware store, many of the electrons inside the atoms are spinning in roughly the same direction.
 
@@ -1125,7 +1125,7 @@ Maxwell asked what would happen if electric charges kept moving back and forth. 
 Maxwell calculated how fast his electric and magnetic waves move through space. The answer was equal to the speed of light, which had already been measured in experiments! From that, he proposed that light is one form of a whole family of these waves, called electromagnetic radiation.
 ! Laboratory experiments later confirmed his conclusion.
 
-@ 6.17 | How Your Radio Works
+@ radio-tower | How Your Radio Works
 At a radio station, moving electrons in a transmitting antenna make electromagnetic waves. A little later, those waves disturb a group of electrons in the antenna of a car radio. That is how the news and weather reach you.
 
 @ 2.1 | Light Needs Nothing to Travel Through
@@ -1148,14 +1148,14 @@ A | 📏 Wavelength | The length of one full cycle of a wave. For ocean waves, i
 B | ⏱️ Frequency | The number of wave cycles that pass by each second. If 10 wave tops pass each second, the frequency is 10 cycles per second.
 = All electromagnetic waves travel at the same speed. So waves with longer wavelengths have lower frequencies.
 
-@ 6.22 | What Is a Hertz?
+@ hertz | What Is a Hertz?
 One wave cycle per second is called a hertz. It is named in honor of Heinrich Hertz, the physicist who discovered radio waves. Each radio station is known by its frequency, usually given in kilohertz (thousands of hertz) or megahertz (millions of hertz).
 
 @ 5.4 | Ponies and Elephants
 Imagine a parade where everyone must march at exactly the same speed. Rows of tiny ponies go by first. They are small and close together, so many of them pass you each minute. Then come rows of elephants. They are big and spaced far apart, so far fewer pass you each minute.
 ! The ponies are like short waves with a high frequency. The elephants are like long waves with a low frequency.
 
-@ 6.19 | Waves Across a Room
+@ hertz | Waves Across a Room
 In 1887, Heinrich Hertz made invisible electromagnetic waves on one side of a room and detected them on the other side. Today we call them radio waves.
 ! His experiment led in the end to television, cell phones, and today's wireless networks around the globe.
 
@@ -1211,7 +1211,7 @@ In 1800, the astronomer William Herschel spread sunlight into its colors and tri
 Infrared waves lie between visible light and radio waves. A heat lamp gives off mostly infrared, and the nerve endings in our skin can feel it. In Earth's air, infrared is absorbed by water and carbon dioxide, which are thicker low down.
 ! So infrared astronomy is best done from high mountaintops, high-flying airplanes, and spacecraft.
 
-@ 29.15 | Microwaves and Your Tea
+@ microwave-oven | Microwaves and Your Tea
 Microwaves are absorbed by water, which makes them good at heating food. Tea is full of water, so it heats up quickly in a microwave oven. A ceramic cup, which had its water baked out when it was made, stays cool in comparison.
 ! "Micro" means small: microwaves are small compared with radio waves, the next band of the spectrum.
 
@@ -1251,6 +1251,14 @@ The average temperature at the surface of the Sun is 5800 K. The K stands for ke
 @ 5.8 | Twice as Hot, 16 Times as Bright
 Raising a star's temperature has a tremendous effect on the power it gives off. If the Sun were twice as hot, it would give off 16 times more power than it does now.
 ! Tripling the temperature would raise the power 81 times.
+
+@ 5.8 | A Recipe for a Star's Temperature
+Every star shines brightest at one wavelength, and that wavelength tells its temperature. The rule is called Wien's law: divide 3 million by the wavelength, measured in nanometers, and you get the temperature in kelvin. A nanometer is one billionth of a meter. The Sun shines brightest at about 520 nanometers.
+! A red dwarf star that shines brightest at 1200 nanometers has a temperature of 2500 K.
+
+@ 5.6 | A Light for Every Temperature
+The kind of light an object gives off depends on how hot it is. Objects colder than 10 K give off microwaves and radio waves. From 10 K to 1000 K, infrared. From 1000 K to 10,000 K, visible light. From 10,000 K to 1 million K, ultraviolet. From 1 million K to 100 million K, X-rays.
+! Gamma rays come from objects hotter than 100 million K.
 
 @ 6.7 | Bounce and Bend
 Light can be reflected: it bounces off a surface such as a mirror. Light can also be refracted: it bends when it passes from one clear material into another, for example from air into a glass lens. These two behaviors make every optical instrument possible, from eyeglasses to giant telescopes.
@@ -1294,7 +1302,7 @@ Reading spectra is the key to modern astronomy. Only in this way can we "sample"
 Sunlight is bent as it enters a raindrop, and blue and violet light are bent more than red. Some of the light bounces off the back of the drop and comes out the front, spread into colors. From the drops high in the sky, the red light reaches your eye. From the drops lower down, the violet light does.
 ! So a single rainbow always has red on the outside and violet on the inside.
 
-@ 5.15 | The First Piece of the Atom
+@ jj-thomson | The First Piece of the Atom
 The idea that matter is made of tiny particles called atoms is at least 25 centuries old. People thought atoms were hard and could not be divided. Then, in 1897, the British physicist J. J. Thomson discovered a smaller particle inside the atom: the electron.
 ! A flow of electrons makes electric current, whether in a lightning bolt or in the wire leading to your lamp.
 
@@ -1314,7 +1322,7 @@ Atoms of the same element do not all have the same number of neutrons. Most hydr
 ! You can think of isotopes as siblings in the same element "family": closely related, but each a little different.
 
 @ 5.18 | Bohr's Daring Idea
-An electron circling a nucleus should lose energy and spiral into it. So why do atoms not collapse? The Danish physicist Niels Bohr suggested that only orbits of certain sizes are possible for the electron. As long as it stays in one of these allowed orbits, it gives off no energy.
+An electron circling a nucleus should lose energy and spiral into it, in about 10⁻¹⁶ seconds. Written out, that is a decimal point, 15 zeros, and then a 1. So why do atoms not collapse? The Danish physicist Niels Bohr suggested that only orbits of certain sizes are possible for the electron. As long as it stays in one of these allowed orbits, it gives off no energy.
 ! A historian of science called this one of the most audacious ideas ever introduced in physics.
 
 @ 5.19 | Only Certain Speeds Allowed
@@ -1329,7 +1337,7 @@ When an electron jumps to a higher level, it absorbs a photon with just the righ
 ! That is why atoms absorb and give off light at only certain exact colors.
 
 @ 5.18 | Max Planck
-The energy of a photon depends on the frequency of its wave. The number that links the two is called Planck's constant. It is named for Max Planck, the German physicist who was one of the founders of quantum theory.
+The energy of a photon depends on the frequency of its wave. The number that links the two is called Planck's constant. It is named for Max Planck, the German physicist who was one of the founders of quantum theory. In metric units, its value is 6.626 × 10⁻³⁴ joule-seconds. Written out, that is a decimal point, then 33 zeros, then 6626.
 ! Photons with more energy match waves with a higher frequency and a shorter wavelength.
 
 @ 5.20 | Each Atom Has Its Own Ladder

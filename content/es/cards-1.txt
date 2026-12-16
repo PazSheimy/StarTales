@@ -1104,14 +1104,14 @@ En el habla de todos los días, "radiación" suele significar las partículas co
 ! La luz visible es solo el miembro más conocido de una familia de radiación mucho más grande.
 
 @ 5.2 | El Newton de la electricidad y el magnetismo
-James Clerk Maxwell fue un físico que nació y estudió en Escocia. Creó una teoría que describe tanto la electricidad como el magnetismo con solo unas pocas ecuaciones elegantes. Esa teoría nos ayuda a entender qué es la luz y cómo se comporta.
+James Clerk Maxwell fue un físico que nació y estudió en Escocia. Creó una teoría que describe tanto la electricidad como el magnetismo con solo unas pocas ecuaciones elegantes. Esa teoría nos ayuda mucho a entender qué es la luz y cómo se comporta.
 ! Su papel en el estudio de la electricidad y el magnetismo se compara con el papel de Newton en el estudio de la gravedad.
 
 @ 5.15 | Los opuestos se atraen
 Muchas de las partículas de un átomo tienen una propiedad llamada carga eléctrica. Los protones, en el centro del átomo, tienen carga positiva. Los electrones, fuera del centro, tienen carga negativa. Las cargas opuestas se atraen. Las cargas iguales se empujan y se alejan.
 
-@ 5.2 | ¿Qué hace que algo sea un imán?
-La gente conocía el magnetismo desde hace gran parte de la historia escrita, pero su causa no se entendió hasta el siglo XIX. Los experimentos mostraron que el magnetismo viene de cargas eléctricas en movimiento.
+@ magnet | ¿Qué hace que algo sea un imán?
+La gente conoció el magnetismo durante gran parte de la historia escrita, pero su causa no se entendió hasta el siglo XIX. Los experimentos mostraron que el magnetismo viene de cargas eléctricas en movimiento.
 ! En el tipo de imán que compras en una ferretería, muchos de los electrones dentro de los átomos giran más o menos en la misma dirección.
 
 @ 8.5 | Campos invisibles
@@ -1125,7 +1125,7 @@ Maxwell se preguntó qué pasaría si las cargas eléctricas se movieran sin par
 Maxwell calculó a qué velocidad se mueven sus ondas eléctricas y magnéticas por el espacio. ¡El resultado era igual a la velocidad de la luz, que ya se había medido en experimentos! A partir de eso, propuso que la luz es una forma de toda una familia de estas ondas, llamada radiación electromagnética.
 ! Más tarde, los experimentos de laboratorio confirmaron su conclusión.
 
-@ 6.17 | Cómo funciona tu radio
+@ radio-tower | Cómo funciona tu radio
 En una estación de radio, los electrones que se mueven en una antena transmisora crean ondas electromagnéticas. Un poco después, esas ondas mueven a un grupo de electrones en la antena de la radio de un auto. Así es como te llegan las noticias y el pronóstico del tiempo.
 
 @ 2.1 | La luz no necesita nada por donde viajar
@@ -1133,29 +1133,29 @@ Las olas necesitan agua. Las ondas de sonido necesitan aire. Pero las ondas elec
 ! Toda la luz de las estrellas que ves en una noche despejada cruzó el espacio vacío para llegar hasta ti.
 
 @ 5.3 | La sustancia que nunca existió
-La idea de que la luz pudiera cruzar el espacio vacío molestaba a los científicos del siglo XIX. Así que inventaron una sustancia que llenaba todo el espacio, solo para que las ondas de luz tuvieran algo por donde viajar. La llamaron el éter. No había ni una sola prueba de que existiera.
+La idea de que la luz pudiera cruzar el espacio vacío inquietaba a los científicos del siglo XIX. Así que inventaron una sustancia que llenaba todo el espacio, solo para que las ondas de luz tuvieran algo por donde viajar. La llamaron el éter. No había ni una sola prueba de que existiera.
 ! Hoy sabemos que el éter no existe.
 
 @ 5.4 | El límite de velocidad del universo
-En el espacio vacío, todas las ondas electromagnéticas se mueven a la misma velocidad: la velocidad de la luz, unos 300,000 kilómetros por segundo. Resulta que es la velocidad más rápida posible en el universo.
+En el espacio vacío, todas las ondas electromagnéticas se mueven a la misma velocidad: la velocidad de la luz, unos 300,000 kilómetros por segundo. Resulta que es la velocidad más alta posible en el universo.
 ! No importa de dónde vengan las ondas ni de qué tipo sean: en el espacio vacío viajan a esta única velocidad.
 
 @ 5.10 | ROY G BIV
-Nuestros ojos ven las distintas longitudes de onda de la luz como colores distintos. El rojo es la longitud de onda más larga que podemos ver y el violeta es la más corta. Para recordar los colores principales en orden, piensa en el nombre ROY G BIV, que viene de los nombres de los colores en inglés: rojo, naranja, amarillo, verde, azul, añil, violeta.
+Nuestros ojos ven las distintas longitudes de onda de la luz como colores distintos. El rojo es la longitud de onda más larga que podemos ver y el violeta es la más corta. Para recordar los colores principales en orden, piensa en el nombre ROY G BIV, que viene de las iniciales de los colores en inglés: Red (rojo), Orange (naranja), Yellow (amarillo), Green (verde), Blue (azul), Indigo (añil), Violet (violeta).
 
 @vs 5.4 | Longitud de onda vs. frecuencia
-A | 📏 Longitud de onda | El largo de un ciclo completo de una onda. En las olas del mar, es la distancia desde la cima de una ola hasta la siguiente.
-B | ⏱️ Frecuencia | El número de ciclos de onda que pasan cada segundo. Si pasan 10 cimas de ola cada segundo, la frecuencia es de 10 ciclos por segundo.
+A | 📏 Longitud de onda | El largo de un ciclo completo de una onda. En las olas del mar, es la distancia desde la cresta de una ola hasta la siguiente.
+B | ⏱️ Frecuencia | El número de ciclos de onda que pasan cada segundo. Si pasan 10 crestas de ola cada segundo, la frecuencia es de 10 ciclos por segundo.
 = Todas las ondas electromagnéticas viajan a la misma velocidad. Por eso, las ondas con longitudes de onda más largas tienen frecuencias más bajas.
 
-@ 6.22 | ¿Qué es un hercio?
+@ hertz | ¿Qué es un hercio?
 Un ciclo de onda por segundo se llama hercio (hertz). Se llama así en honor a Heinrich Hertz, el físico que descubrió las ondas de radio. Cada estación de radio se conoce por su frecuencia, que normalmente se da en kilohercios (miles de hercios) o megahercios (millones de hercios).
 
 @ 5.4 | Ponis y elefantes
 Imagina un desfile en el que todos deben marchar exactamente a la misma velocidad. Primero pasan filas de ponis diminutos. Son pequeños y van muy juntos, así que muchos pasan frente a ti cada minuto. Después vienen filas de elefantes. Son grandes y van muy separados, así que pasan muchos menos frente a ti cada minuto.
 ! Los ponis son como ondas cortas con una frecuencia alta. Los elefantes son como ondas largas con una frecuencia baja.
 
-@ 6.19 | Ondas de un lado a otro de una habitación
+@ hertz | Ondas de un lado a otro de una habitación
 En 1887, Heinrich Hertz creó ondas electromagnéticas invisibles en un lado de una habitación y las detectó en el otro lado. Hoy las llamamos ondas de radio.
 ! Con el tiempo, su experimento llevó a la televisión, los teléfonos celulares y las redes inalámbricas que hoy hay por todo el mundo.
 
@@ -1165,7 +1165,7 @@ B | ⚪ Partícula | Algo que solo puede estar en un lugar en cada momento.
 = Aunque suene extraño, muchísimos experimentos confirman que la luz a veces se comporta como una onda y otras veces como una partícula.
 
 @ 5.18 | Paquetes de luz
-A comienzos del siglo XX, los experimentos mostraron que la luz se comporta de ciertas maneras que la idea de las ondas no puede explicar. Los físicos tuvieron que aceptar que la luz a veces actúa como un paquete de energía completo en sí mismo. A ese paquete lo llamamos fotón.
+A comienzos del siglo XX, los experimentos mostraron que la luz se comporta de ciertas maneras que la idea de las ondas no puede explicar. Los físicos tuvieron que aceptar que la luz a veces actúa como un paquete de energía independiente. A ese paquete lo llamamos fotón.
 ! El misterio de las ondas y las partículas se resolvió por fin con una teoría más complicada llamada mecánica cuántica.
 
 @ 5.6 | ¿Qué luz tiene más fuerza?
@@ -1194,7 +1194,7 @@ Los rayos X tienen más energía que la luz visible. Pueden atravesar las partes
 ! Los rayos X del espacio son detenidos por la enorme cantidad de átomos que hay en el aire de la Tierra. La astronomía de rayos X tuvo que esperar hasta que pudimos enviar instrumentos por encima del aire.
 
 @ 5.7 | El cielo en rayos X
-Este es un mapa del cielo hecho con ciertos tipos de rayos X, visto desde encima del aire de la Tierra por un satélite europeo llamado ROSAT. Los colores no son reales. Cada color muestra rayos X de una energía distinta.
+Este es un mapa del cielo hecho con ciertos tipos de rayos X, captado desde arriba del aire de la Tierra por un satélite europeo llamado ROSAT. Los colores no son reales. Cada color muestra rayos X de una energía distinta.
 ! El rojo muestra el brillo de una burbuja caliente de gas que nos rodea, inflada por una o más estrellas que explotaron en nuestra zona del espacio.
 
 @ 5.1 | Ultravioleta: la luz que quema la piel
@@ -1211,7 +1211,7 @@ En 1800, el astrónomo William Herschel separó la luz del Sol en sus colores e 
 Las ondas infrarrojas están entre la luz visible y las ondas de radio. Una lámpara de calor emite sobre todo infrarrojo, y las terminaciones nerviosas de nuestra piel pueden sentirlo. En el aire de la Tierra, el infrarrojo es absorbido por el agua y el dióxido de carbono, que son más abundantes en las partes bajas.
 ! Por eso la astronomía infrarroja se hace mejor desde las cimas de montañas altas, desde aviones que vuelan muy alto y desde naves espaciales.
 
-@ 29.15 | Las microondas y tu té
+@ microwave-oven | Las microondas y tu té
 El agua absorbe las microondas, y por eso son buenas para calentar la comida. El té está lleno de agua, así que se calienta rápido en un horno de microondas. Una taza de cerámica, que perdió su agua en el horno cuando la fabricaron, se queda fría en comparación.
 ! "Micro" significa pequeño: las microondas son pequeñas comparadas con las ondas de radio, la siguiente banda del espectro.
 
@@ -1224,11 +1224,11 @@ No todas las ondas de radio se comportan igual en el aire de la Tierra. Las onda
 ! La ionosfera es una capa de partículas con carga eléctrica.
 
 @ 6.2 | Juzgar a la gente por sus zapatos
-La luz que nuestros ojos pueden ver es solo una parte diminuta de las ondas que se producen en el universo. Estudiar algo del espacio usando solo la luz visible es como esconderte debajo de la mesa en una gran cena con invitados y juzgar a todos los invitados solo por sus zapatos.
+La luz que nuestros ojos pueden ver es solo una parte diminuta de las ondas que se producen en el universo. Estudiar algo del espacio usando solo la luz visible es como esconderte debajo de la mesa en una gran cena y juzgar a todos los invitados solo por sus zapatos.
 ! En cada persona hay mucho más de lo que puedes ver desde debajo de la mesa.
 
 @ 30.7 | Todo vibra
-En el nivel más diminuto, todo en la naturaleza está en movimiento. En un sólido, los átomos y las moléculas vibran en su lugar. En un gas, vuelan libremente a gran velocidad y chocan unos con otros. Cuanto más caliente está algo, más rápido se mueven sus átomos y moléculas.
+En el nivel más pequeño, todo en la naturaleza está en movimiento. En un sólido, los átomos y las moléculas vibran en su lugar. En un gas, vuelan libremente a gran velocidad y chocan unos con otros. Cuanto más caliente está algo, más rápido se mueven sus átomos y moléculas.
 ! La temperatura es una medida de la energía de movimiento promedio de las partículas que forman algo.
 
 @ 5.8 | Más caliente significa más luz
@@ -1251,6 +1251,14 @@ La temperatura promedio en la superficie del Sol es de 5800 K. La K significa ke
 @ 5.8 | El doble de caliente, 16 veces más brillante
 Subir la temperatura de una estrella tiene un efecto enorme en la potencia que emite. Si el Sol fuera el doble de caliente, emitiría 16 veces más potencia que ahora.
 ! Triplicar la temperatura aumentaría la potencia 81 veces.
+
+@ 5.8 | Una receta para la temperatura de una estrella
+Cada estrella brilla más en una longitud de onda, y esa longitud de onda nos dice su temperatura. La regla se llama ley de Wien: divide 3 millones entre la longitud de onda, medida en nanómetros, y obtienes la temperatura en kelvin. Un nanómetro es una milmillonésima de metro. El Sol brilla más en unos 520 nanómetros.
+! Una estrella enana roja que brilla más en 1200 nanómetros tiene una temperatura de 2500 K.
+
+@ 5.6 | Una luz para cada temperatura
+El tipo de luz que emite un objeto depende de qué tan caliente está. Los objetos más fríos que 10 K emiten microondas y ondas de radio. De 10 K a 1000 K, infrarrojo. De 1000 K a 10,000 K, luz visible. De 10,000 K a 1 millón de K, ultravioleta. De 1 millón de K a 100 millones de K, rayos X.
+! Los rayos gamma vienen de objetos a más de 100 millones de K.
 
 @ 6.7 | Rebotar y desviarse
 La luz puede reflejarse: rebota en una superficie, como un espejo. La luz también puede refractarse: se desvía cuando pasa de un material transparente a otro, por ejemplo del aire a una lente de vidrio. Estos dos comportamientos hacen posibles todos los instrumentos ópticos, desde los anteojos hasta los telescopios gigantes.
@@ -1284,17 +1292,17 @@ Las líneas oscuras en el espectro del Sol significan que algo entre nosotros y 
 ! Esa capa exterior no es tan distinta del resto del Sol, así que nos da una buena pista de qué está hecho todo el Sol.
 
 @ 4.23 | El elemento que se encontró primero en el Sol
-En 1860, el físico alemán Gustav Kirchhoff fue la primera persona en identificar un elemento en el Sol usando su espectro. Encontró la huella del gas sodio. Más tarde, el elemento helio se encontró primero en el Sol, a partir de su espectro, y solo después en la Tierra.
+En 1860, el físico alemán Gustav Kirchhoff fue la primera persona en identificar un elemento en el Sol usando su espectro. Encontró la huella del gas de sodio. Más tarde, el elemento helio se encontró primero en el Sol, a partir de su espectro, y solo después en la Tierra.
 ! La palabra "helio" viene de helios, el nombre griego del Sol.
 
 @ 17.6 | Tomar muestras de las estrellas
 Leer espectros es la clave de la astronomía moderna. Solo así podemos "tomar muestras" de las estrellas, que están demasiado lejos para visitarlas. Cuando los astrónomos entendieron de qué estaban hechas las estrellas, pudieron empezar a crear teorías sobre qué las hace brillar.
 
 @ 5.13 | Rojo por fuera
-La luz del Sol se desvía cuando entra en una gota de lluvia, y la luz azul y la violeta se desvían más que la roja. Parte de la luz rebota en el fondo de la gota y sale por el frente, separada en colores. De las gotas que están altas en el cielo, a tu ojo le llega la luz roja. De las gotas que están más abajo, le llega la luz violeta.
+La luz del Sol se desvía cuando entra en una gota de lluvia, y la luz azul y la violeta se desvían más que la roja. Parte de la luz rebota en la parte de atrás de la gota y sale por el frente, separada en colores. De las gotas que están altas en el cielo, a tu ojo le llega la luz roja. De las gotas que están más abajo, le llega la luz violeta.
 ! Por eso un arcoíris sencillo siempre tiene el rojo por fuera y el violeta por dentro.
 
-@ 5.15 | La primera pieza del átomo
+@ jj-thomson | La primera pieza del átomo
 La idea de que la materia está hecha de partículas diminutas llamadas átomos tiene al menos 25 siglos. La gente pensaba que los átomos eran duros y que no se podían dividir. Luego, en 1897, el físico británico J. J. Thomson descubrió una partícula más pequeña dentro del átomo: el electrón.
 ! Un flujo de electrones forma la corriente eléctrica, ya sea en un rayo o en el cable que llega a tu lámpara.
 
@@ -1314,7 +1322,7 @@ Los átomos de un mismo elemento no tienen todos el mismo número de neutrones. 
 ! Puedes pensar en los isótopos como hermanos de la misma "familia" de un elemento: muy parecidos, pero cada uno un poco distinto.
 
 @ 5.18 | La idea atrevida de Bohr
-Un electrón que da vueltas alrededor de un núcleo debería perder energía y caer en espiral hacia él. Entonces, ¿por qué los átomos no se derrumban? El físico danés Niels Bohr propuso que el electrón solo puede tener órbitas de ciertos tamaños. Mientras se quede en una de esas órbitas permitidas, no emite energía.
+Un electrón que da vueltas alrededor de un núcleo debería perder energía y caer en espiral hacia él, en unos 10⁻¹⁶ segundos. Escrito completo, eso es un punto decimal, 15 ceros y luego un 1. Entonces, ¿por qué los átomos no se derrumban? El físico danés Niels Bohr propuso que el electrón solo puede tener órbitas de ciertos tamaños. Mientras se quede en una de esas órbitas permitidas, no emite energía.
 ! Un historiador de la ciencia dijo que esta era una de las ideas más audaces que se han presentado en la física.
 
 @ 5.19 | Solo se permiten ciertas velocidades
@@ -1329,7 +1337,7 @@ Cuando un electrón salta a un nivel más alto, absorbe un fotón que tiene just
 ! Por eso los átomos absorben y emiten luz solo en ciertos colores exactos.
 
 @ 5.18 | Max Planck
-La energía de un fotón depende de la frecuencia de su onda. El número que une las dos cosas se llama constante de Planck. Lleva el nombre de Max Planck, el físico alemán que fue uno de los fundadores de la teoría cuántica.
+La energía de un fotón depende de la frecuencia de su onda. El número que une las dos cosas se llama constante de Planck. Lleva el nombre de Max Planck, el físico alemán que fue uno de los fundadores de la teoría cuántica. En unidades métricas, su valor es 6.626 × 10⁻³⁴ julios-segundo. Escrito completo, eso es un punto decimal, luego 33 ceros y luego 6626.
 ! Los fotones con más energía corresponden a ondas con una frecuencia más alta y una longitud de onda más corta.
 
 @ 5.20 | Cada átomo tiene su propia escalera
@@ -1337,7 +1345,7 @@ Cada tipo de átomo tiene su propio patrón de órbitas de electrones, y no hay 
 ! Así sabemos de qué están hechas incluso galaxias muy lejanas, galaxias cuya luz salió hacia nosotros mucho antes de que se formara la Tierra.
 
 @ 5.19 | Átomos excitados
-Normalmente un átomo tiene la energía más baja que puede tener. A esto se le llama su estado fundamental. Cuando absorbe energía, queda "excitado". No se queda así mucho tiempo. Después de un tiempo muy corto, normalmente más o menos una cienmillonésima de segundo, vuelve a bajar y emite luz.
+Normalmente un átomo tiene la energía más baja que puede tener. A esto se le llama su estado fundamental. Cuando absorbe energía, queda "excitado". No se queda así mucho tiempo. Después de un tiempo muy corto, por lo general más o menos una cienmillonésima de segundo, vuelve a bajar y emite luz.
 
 @ 5.21 | Por qué las líneas oscuras siguen oscuras
 Los átomos que absorben luz la vuelven a emitir casi de inmediato. Entonces, ¿por qué las líneas oscuras no se vuelven a llenar? Porque los átomos envían la luz otra vez en todas las direcciones. Solo una pequeña parte va en la misma dirección que el rayo original, hacia ti.
@@ -1370,7 +1378,7 @@ El efecto Doppler solo ocurre cuando algo se mueve hacia ti o se aleja de ti. Un
 A menos que una estrella se mueva a decenas de miles de kilómetros por segundo, no se ve claramente más azul ni más roja de lo normal. Pero las líneas oscuras de su espectro se pueden medir con exactitud. Su corrimiento es bastante fácil de detectar.
 
 @ 18.6 | El patrón sobrevive
-La mayoría de los objetos del universo se mueven con respecto al Sol, así que sus líneas están corridas. ¿Eso arruina el código de colores? No. Los astrónomos casi nunca identifican un elemento por una sola línea. Usan todo su patrón de líneas. El movimiento corre todo el patrón un poco hacia el rojo o hacia el azul, pero el patrón sigue siendo fácil de reconocer.
+La mayoría de los objetos del universo se mueven con respecto al Sol, así que sus líneas están desplazadas. ¿Eso arruina el código de colores? No. Los astrónomos casi nunca identifican un elemento por una sola línea. Usan todo su patrón de líneas. El movimiento desplaza todo el patrón un poco hacia el rojo o hacia el azul, pero el patrón sigue siendo fácil de reconocer.
 ! Y hay algo extra: el tamaño del corrimiento nos dice qué tan rápido se mueve el objeto hacia nosotros o alejándose de nosotros.
 
 @ 6.16 | Los descifradores de la luz

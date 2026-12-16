@@ -4707,7 +4707,7 @@
    "credit": "",
    "fig": "5.2",
    "sec": "5.2 The Behavior of Light",
-   "text": "James Clerk Maxwell fue un físico que nació y estudió en Escocia. Creó una teoría que describe tanto la electricidad como el magnetismo con solo unas pocas ecuaciones elegantes. Esa teoría nos ayuda a entender qué es la luz y cómo se comporta.",
+   "text": "James Clerk Maxwell fue un físico que nació y estudió en Escocia. Creó una teoría que describe tanto la electricidad como el magnetismo con solo unas pocas ecuaciones elegantes. Esa teoría nos ayuda mucho a entender qué es la luz y cómo se comporta.",
    "wow": "Su papel en el estudio de la electricidad y el magnetismo se compara con el papel de Newton en el estudio de la gravedad."
   },
   {
@@ -4729,14 +4729,14 @@
    "topic": 5,
    "type": "fact",
    "title": "¿Qué hace que algo sea un imán?",
-   "img": "5.2.jpg",
-   "w": 325,
-   "h": 338,
-   "imgTitle": "James Clerk Maxwell (1831–1879)",
-   "credit": "",
-   "fig": "5.2",
-   "sec": "5.2 The Behavior of Light",
-   "text": "La gente conocía el magnetismo desde hace gran parte de la historia escrita, pero su causa no se entendió hasta el siglo XIX. Los experimentos mostraron que el magnetismo viene de cargas eléctricas en movimiento.",
+   "img": "magnet.jpg",
+   "w": 471,
+   "h": 767,
+   "imgTitle": "Iron filings around a horseshoe magnet",
+   "credit": "Frank Eugene Austin (public domain)",
+   "src": "Wikimedia Commons",
+   "picOnly": true,
+   "text": "La gente conoció el magnetismo durante gran parte de la historia escrita, pero su causa no se entendió hasta el siglo XIX. Los experimentos mostraron que el magnetismo viene de cargas eléctricas en movimiento.",
    "wow": "En el tipo de imán que compras en una ferretería, muchos de los electrones dentro de los átomos giran más o menos en la misma dirección."
   },
   {
@@ -4788,13 +4788,13 @@
    "topic": 5,
    "type": "fact",
    "title": "Cómo funciona tu radio",
-   "img": "6.17.jpg",
-   "w": 487,
-   "h": 360,
-   "imgTitle": "First Radio Telescope",
-   "credit": "",
-   "fig": "6.17",
-   "sec": "6.5 Radio Telescopes",
+   "img": "radio-tower.jpg",
+   "w": 960,
+   "h": 1280,
+   "imgTitle": "AM radio tower",
+   "credit": "Robert Ashworth (CC BY 2.0)",
+   "src": "Wikimedia Commons",
+   "picOnly": true,
    "text": "En una estación de radio, los electrones que se mueven en una antena transmisora crean ondas electromagnéticas. Un poco después, esas ondas mueven a un grupo de electrones en la antena de la radio de un auto. Así es como te llegan las noticias y el pronóstico del tiempo."
   },
   {
@@ -4824,7 +4824,7 @@
    "credit": "credit: modification of work by \"vastateparksstaff\"/Flickr",
    "fig": "5.3",
    "sec": "5.2 The Behavior of Light",
-   "text": "La idea de que la luz pudiera cruzar el espacio vacío molestaba a los científicos del siglo XIX. Así que inventaron una sustancia que llenaba todo el espacio, solo para que las ondas de luz tuvieran algo por donde viajar. La llamaron el éter. No había ni una sola prueba de que existiera.",
+   "text": "La idea de que la luz pudiera cruzar el espacio vacío inquietaba a los científicos del siglo XIX. Así que inventaron una sustancia que llenaba todo el espacio, solo para que las ondas de luz tuvieran algo por donde viajar. La llamaron el éter. No había ni una sola prueba de que existiera.",
    "wow": "Hoy sabemos que el éter no existe."
   },
   {
@@ -4839,7 +4839,7 @@
    "credit": "",
    "fig": "5.4",
    "sec": "5.2 The Behavior of Light",
-   "text": "En el espacio vacío, todas las ondas electromagnéticas se mueven a la misma velocidad: la velocidad de la luz, unos 300,000 kilómetros por segundo. Resulta que es la velocidad más rápida posible en el universo.",
+   "text": "En el espacio vacío, todas las ondas electromagnéticas se mueven a la misma velocidad: la velocidad de la luz, unos 300,000 kilómetros por segundo. Resulta que es la velocidad más alta posible en el universo.",
    "wow": "No importa de dónde vengan las ondas ni de qué tipo sean: en el espacio vacío viajan a esta única velocidad."
   },
   {
@@ -4854,7 +4854,7 @@
    "credit": "",
    "fig": "5.10",
    "sec": "5.4 Spectroscopy in Astronomy",
-   "text": "Nuestros ojos ven las distintas longitudes de onda de la luz como colores distintos. El rojo es la longitud de onda más larga que podemos ver y el violeta es la más corta. Para recordar los colores principales en orden, piensa en el nombre ROY G BIV, que viene de los nombres de los colores en inglés: rojo, naranja, amarillo, verde, azul, añil, violeta."
+   "text": "Nuestros ojos ven las distintas longitudes de onda de la luz como colores distintos. El rojo es la longitud de onda más larga que podemos ver y el violeta es la más corta. Para recordar los colores principales en orden, piensa en el nombre ROY G BIV, que viene de las iniciales de los colores en inglés: Red (rojo), Orange (naranja), Yellow (amarillo), Green (verde), Blue (azul), Indigo (añil), Violet (violeta)."
   },
   {
    "id": "wavelength-vs-frequency",
@@ -4871,11 +4871,11 @@
    "sides": [
     {
      "name": "📏 Longitud de onda",
-     "text": "El largo de un ciclo completo de una onda. En las olas del mar, es la distancia desde la cima de una ola hasta la siguiente."
+     "text": "El largo de un ciclo completo de una onda. En las olas del mar, es la distancia desde la cresta de una ola hasta la siguiente."
     },
     {
      "name": "⏱️ Frecuencia",
-     "text": "El número de ciclos de onda que pasan cada segundo. Si pasan 10 cimas de ola cada segundo, la frecuencia es de 10 ciclos por segundo."
+     "text": "El número de ciclos de onda que pasan cada segundo. Si pasan 10 crestas de ola cada segundo, la frecuencia es de 10 ciclos por segundo."
     }
    ],
    "sum": "Todas las ondas electromagnéticas viajan a la misma velocidad. Por eso, las ondas con longitudes de onda más largas tienen frecuencias más bajas."
@@ -4885,13 +4885,13 @@
    "topic": 5,
    "type": "fact",
    "title": "¿Qué es un hercio?",
-   "img": "6.22.jpg",
-   "w": 487,
-   "h": 364,
-   "imgTitle": "Largest Radio and Radar Dish",
-   "credit": "credit: National Astronomy and Ionosphere Center, Cornell U., NSF",
-   "fig": "6.22",
-   "sec": "6.5 Radio Telescopes",
+   "img": "hertz.jpg",
+   "w": 960,
+   "h": 1255,
+   "imgTitle": "Heinrich Hertz",
+   "credit": "Robert Krewaldt (public domain)",
+   "src": "Wikimedia Commons",
+   "picOnly": true,
    "text": "Un ciclo de onda por segundo se llama hercio (hertz). Se llama así en honor a Heinrich Hertz, el físico que descubrió las ondas de radio. Cada estación de radio se conoce por su frecuencia, que normalmente se da en kilohercios (miles de hercios) o megahercios (millones de hercios)."
   },
   {
@@ -4914,13 +4914,13 @@
    "topic": 5,
    "type": "fact",
    "title": "Ondas de un lado a otro de una habitación",
-   "img": "6.19.jpg",
-   "w": 975,
-   "h": 418,
-   "imgTitle": "Robert C",
-   "credit": "credit: modification of work by “b3nscott”/Flickr",
-   "fig": "6.19",
-   "sec": "6.5 Radio Telescopes",
+   "img": "hertz.jpg",
+   "w": 960,
+   "h": 1255,
+   "imgTitle": "Heinrich Hertz",
+   "credit": "Robert Krewaldt (public domain)",
+   "src": "Wikimedia Commons",
+   "picOnly": true,
    "text": "En 1887, Heinrich Hertz creó ondas electromagnéticas invisibles en un lado de una habitación y las detectó en el otro lado. Hoy las llamamos ondas de radio.",
    "wow": "Con el tiempo, su experimento llevó a la televisión, los teléfonos celulares y las redes inalámbricas que hoy hay por todo el mundo."
   },
@@ -4960,7 +4960,7 @@
    "credit": "",
    "fig": "5.18",
    "sec": "5.5 The Structure of the Atom",
-   "text": "A comienzos del siglo XX, los experimentos mostraron que la luz se comporta de ciertas maneras que la idea de las ondas no puede explicar. Los físicos tuvieron que aceptar que la luz a veces actúa como un paquete de energía completo en sí mismo. A ese paquete lo llamamos fotón.",
+   "text": "A comienzos del siglo XX, los experimentos mostraron que la luz se comporta de ciertas maneras que la idea de las ondas no puede explicar. Los físicos tuvieron que aceptar que la luz a veces actúa como un paquete de energía independiente. A ese paquete lo llamamos fotón.",
    "wow": "El misterio de las ondas y las partículas se resolvió por fin con una teoría más complicada llamada mecánica cuántica."
   },
   {
@@ -5077,7 +5077,7 @@
    "credit": "credit: modification of work by NASA",
    "fig": "5.7",
    "sec": "5.3 The Electromagnetic Spectrum",
-   "text": "Este es un mapa del cielo hecho con ciertos tipos de rayos X, visto desde encima del aire de la Tierra por un satélite europeo llamado ROSAT. Los colores no son reales. Cada color muestra rayos X de una energía distinta.",
+   "text": "Este es un mapa del cielo hecho con ciertos tipos de rayos X, captado desde arriba del aire de la Tierra por un satélite europeo llamado ROSAT. Los colores no son reales. Cada color muestra rayos X de una energía distinta.",
    "wow": "El rojo muestra el brillo de una burbuja caliente de gas que nos rodea, inflada por una o más estrellas que explotaron en nuestra zona del espacio."
   },
   {
@@ -5143,13 +5143,13 @@
    "topic": 5,
    "type": "fact",
    "title": "Las microondas y tu té",
-   "img": "29.15.jpg",
-   "w": 732,
-   "h": 570,
-   "imgTitle": "Cosmic Microwave Background and Clouds Compared",
-   "credit": "credit: modification of work by NASA",
-   "fig": "29.15",
-   "sec": "29.5 The Cosmic Microwave Background",
+   "img": "microwave-oven.jpg",
+   "w": 817,
+   "h": 452,
+   "imgTitle": "Microwave oven",
+   "credit": "Wrightmt (public domain)",
+   "src": "Wikimedia Commons",
+   "picOnly": true,
    "text": "El agua absorbe las microondas, y por eso son buenas para calentar la comida. El té está lleno de agua, así que se calienta rápido en un horno de microondas. Una taza de cerámica, que perdió su agua en el horno cuando la fabricaron, se queda fría en comparación.",
    "wow": "\"Micro\" significa pequeño: las microondas son pequeñas comparadas con las ondas de radio, la siguiente banda del espectro."
   },
@@ -5195,7 +5195,7 @@
    "credit": "credit a: modification of work by Howard McCallon/NASA/IRAS; credit b: modification of work by Howard McCallon/NASA/IRAS; credit c: modification of work by Michael F. Corcoran",
    "fig": "6.2",
    "sec": "6.2 Telescopes",
-   "text": "La luz que nuestros ojos pueden ver es solo una parte diminuta de las ondas que se producen en el universo. Estudiar algo del espacio usando solo la luz visible es como esconderte debajo de la mesa en una gran cena con invitados y juzgar a todos los invitados solo por sus zapatos.",
+   "text": "La luz que nuestros ojos pueden ver es solo una parte diminuta de las ondas que se producen en el universo. Estudiar algo del espacio usando solo la luz visible es como esconderte debajo de la mesa en una gran cena y juzgar a todos los invitados solo por sus zapatos.",
    "wow": "En cada persona hay mucho más de lo que puedes ver desde debajo de la mesa."
   },
   {
@@ -5210,7 +5210,7 @@
    "credit": "credit: modification of work by Domenico Salvagnin",
    "fig": "30.7",
    "sec": "30.3 Astrobiology",
-   "text": "En el nivel más diminuto, todo en la naturaleza está en movimiento. En un sólido, los átomos y las moléculas vibran en su lugar. En un gas, vuelan libremente a gran velocidad y chocan unos con otros. Cuanto más caliente está algo, más rápido se mueven sus átomos y moléculas.",
+   "text": "En el nivel más pequeño, todo en la naturaleza está en movimiento. En un sólido, los átomos y las moléculas vibran en su lugar. En un gas, vuelan libremente a gran velocidad y chocan unos con otros. Cuanto más caliente está algo, más rápido se mueven sus átomos y moléculas.",
    "wow": "La temperatura es una medida de la energía de movimiento promedio de las partículas que forman algo."
   },
   {
@@ -5296,6 +5296,36 @@
    "sec": "5.3 The Electromagnetic Spectrum",
    "text": "Subir la temperatura de una estrella tiene un efecto enorme en la potencia que emite. Si el Sol fuera el doble de caliente, emitiría 16 veces más potencia que ahora.",
    "wow": "Triplicar la temperatura aumentaría la potencia 81 veces."
+  },
+  {
+   "id": "a-recipe-for-a-star-s-temperature",
+   "topic": 5,
+   "type": "fact",
+   "title": "Una receta para la temperatura de una estrella",
+   "img": "5.8.jpg",
+   "w": 896,
+   "h": 526,
+   "imgTitle": "Radiation Laws Illustrated",
+   "credit": "",
+   "fig": "5.8",
+   "sec": "5.3 The Electromagnetic Spectrum",
+   "text": "Cada estrella brilla más en una longitud de onda, y esa longitud de onda nos dice su temperatura. La regla se llama ley de Wien: divide 3 millones entre la longitud de onda, medida en nanómetros, y obtienes la temperatura en kelvin. Un nanómetro es una milmillonésima de metro. El Sol brilla más en unos 520 nanómetros.",
+   "wow": "Una estrella enana roja que brilla más en 1200 nanómetros tiene una temperatura de 2500 K."
+  },
+  {
+   "id": "a-light-for-every-temperature",
+   "topic": 5,
+   "type": "fact",
+   "title": "Una luz para cada temperatura",
+   "img": "5.6.jpg",
+   "w": 976,
+   "h": 861,
+   "imgTitle": "Radiation and Earth’s Atmosphere",
+   "credit": "credit: modification of work by STScI/JHU/NASA",
+   "fig": "5.6",
+   "sec": "5.3 The Electromagnetic Spectrum",
+   "text": "El tipo de luz que emite un objeto depende de qué tan caliente está. Los objetos más fríos que 10 K emiten microondas y ondas de radio. De 10 K a 1000 K, infrarrojo. De 1000 K a 10,000 K, luz visible. De 10,000 K a 1 millón de K, ultravioleta. De 1 millón de K a 100 millones de K, rayos X.",
+   "wow": "Los rayos gamma vienen de objetos a más de 100 millones de K."
   },
   {
    "id": "bounce-and-bend",
@@ -5428,7 +5458,7 @@
    "credit": "credit: modification of work by Lutfar Rahman Nirjhar",
    "fig": "4.23",
    "sec": "4.8 Eclipses of the Sun and Moon",
-   "text": "En 1860, el físico alemán Gustav Kirchhoff fue la primera persona en identificar un elemento en el Sol usando su espectro. Encontró la huella del gas sodio. Más tarde, el elemento helio se encontró primero en el Sol, a partir de su espectro, y solo después en la Tierra.",
+   "text": "En 1860, el físico alemán Gustav Kirchhoff fue la primera persona en identificar un elemento en el Sol usando su espectro. Encontró la huella del gas de sodio. Más tarde, el elemento helio se encontró primero en el Sol, a partir de su espectro, y solo después en la Tierra.",
    "wow": "La palabra \"helio\" viene de helios, el nombre griego del Sol."
   },
   {
@@ -5457,7 +5487,7 @@
    "credit": "",
    "fig": "5.13",
    "sec": "5.4 Spectroscopy in Astronomy",
-   "text": "La luz del Sol se desvía cuando entra en una gota de lluvia, y la luz azul y la violeta se desvían más que la roja. Parte de la luz rebota en el fondo de la gota y sale por el frente, separada en colores. De las gotas que están altas en el cielo, a tu ojo le llega la luz roja. De las gotas que están más abajo, le llega la luz violeta.",
+   "text": "La luz del Sol se desvía cuando entra en una gota de lluvia, y la luz azul y la violeta se desvían más que la roja. Parte de la luz rebota en la parte de atrás de la gota y sale por el frente, separada en colores. De las gotas que están altas en el cielo, a tu ojo le llega la luz roja. De las gotas que están más abajo, le llega la luz violeta.",
    "wow": "Por eso un arcoíris sencillo siempre tiene el rojo por fuera y el violeta por dentro."
   },
   {
@@ -5465,13 +5495,13 @@
    "topic": 5,
    "type": "fact",
    "title": "La primera pieza del átomo",
-   "img": "5.15.jpg",
-   "w": 276,
-   "h": 231,
-   "imgTitle": "Hydrogen Atom",
-   "credit": "",
-   "fig": "5.15",
-   "sec": "5.5 The Structure of the Atom",
+   "img": "jj-thomson.jpg",
+   "w": 960,
+   "h": 1321,
+   "imgTitle": "J. J. Thomson",
+   "credit": "Bain News Service, Library of Congress (public domain)",
+   "src": "Wikimedia Commons",
+   "picOnly": true,
    "text": "La idea de que la materia está hecha de partículas diminutas llamadas átomos tiene al menos 25 siglos. La gente pensaba que los átomos eran duros y que no se podían dividir. Luego, en 1897, el físico británico J. J. Thomson descubrió una partícula más pequeña dentro del átomo: el electrón.",
    "wow": "Un flujo de electrones forma la corriente eléctrica, ya sea en un rayo o en el cable que llega a tu lámpara."
   },
@@ -5546,7 +5576,7 @@
    "credit": "",
    "fig": "5.18",
    "sec": "5.5 The Structure of the Atom",
-   "text": "Un electrón que da vueltas alrededor de un núcleo debería perder energía y caer en espiral hacia él. Entonces, ¿por qué los átomos no se derrumban? El físico danés Niels Bohr propuso que el electrón solo puede tener órbitas de ciertos tamaños. Mientras se quede en una de esas órbitas permitidas, no emite energía.",
+   "text": "Un electrón que da vueltas alrededor de un núcleo debería perder energía y caer en espiral hacia él, en unos 10⁻¹⁶ segundos. Escrito completo, eso es un punto decimal, 15 ceros y luego un 1. Entonces, ¿por qué los átomos no se derrumban? El físico danés Niels Bohr propuso que el electrón solo puede tener órbitas de ciertos tamaños. Mientras se quede en una de esas órbitas permitidas, no emite energía.",
    "wow": "Un historiador de la ciencia dijo que esta era una de las ideas más audaces que se han presentado en la física."
   },
   {
@@ -5605,7 +5635,7 @@
    "credit": "",
    "fig": "5.18",
    "sec": "5.5 The Structure of the Atom",
-   "text": "La energía de un fotón depende de la frecuencia de su onda. El número que une las dos cosas se llama constante de Planck. Lleva el nombre de Max Planck, el físico alemán que fue uno de los fundadores de la teoría cuántica.",
+   "text": "La energía de un fotón depende de la frecuencia de su onda. El número que une las dos cosas se llama constante de Planck. Lleva el nombre de Max Planck, el físico alemán que fue uno de los fundadores de la teoría cuántica. En unidades métricas, su valor es 6.626 × 10⁻³⁴ julios-segundo. Escrito completo, eso es un punto decimal, luego 33 ceros y luego 6626.",
    "wow": "Los fotones con más energía corresponden a ondas con una frecuencia más alta y una longitud de onda más corta."
   },
   {
@@ -5635,7 +5665,7 @@
    "credit": "",
    "fig": "5.19",
    "sec": "5.6 Formation of Spectral Lines",
-   "text": "Normalmente un átomo tiene la energía más baja que puede tener. A esto se le llama su estado fundamental. Cuando absorbe energía, queda \"excitado\". No se queda así mucho tiempo. Después de un tiempo muy corto, normalmente más o menos una cienmillonésima de segundo, vuelve a bajar y emite luz."
+   "text": "Normalmente un átomo tiene la energía más baja que puede tener. A esto se le llama su estado fundamental. Cuando absorbe energía, queda \"excitado\". No se queda así mucho tiempo. Después de un tiempo muy corto, por lo general más o menos una cienmillonésima de segundo, vuelve a bajar y emite luz."
   },
   {
    "id": "why-the-dark-lines-stay-dark",
@@ -5775,7 +5805,7 @@
    "credit": "",
    "fig": "18.6",
    "sec": "18.3 Measuring Stellar Masses",
-   "text": "La mayoría de los objetos del universo se mueven con respecto al Sol, así que sus líneas están corridas. ¿Eso arruina el código de colores? No. Los astrónomos casi nunca identifican un elemento por una sola línea. Usan todo su patrón de líneas. El movimiento corre todo el patrón un poco hacia el rojo o hacia el azul, pero el patrón sigue siendo fácil de reconocer.",
+   "text": "La mayoría de los objetos del universo se mueven con respecto al Sol, así que sus líneas están desplazadas. ¿Eso arruina el código de colores? No. Los astrónomos casi nunca identifican un elemento por una sola línea. Usan todo su patrón de líneas. El movimiento desplaza todo el patrón un poco hacia el rojo o hacia el azul, pero el patrón sigue siendo fácil de reconocer.",
    "wow": "Y hay algo extra: el tamaño del corrimiento nos dice qué tan rápido se mueve el objeto hacia nosotros o alejándose de nosotros."
   },
   {
